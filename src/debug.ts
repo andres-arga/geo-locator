@@ -76,7 +76,7 @@ const { map, loaded } = createMap(document.getElementById("map")!, city, baseUrl
     const bearing = p.facadeBearing === null ? "—" : `${p.facadeBearing.toFixed(0)}°`;
     const src = p.bearingSource ? `<span class="sw ${p.bearingSource === "calculado" ? "calc" : "manual"}"></span>${p.bearingSource}` : "⚠️ falta";
     li.innerHTML = `<button><strong>${p.name}</strong></button>
-      <div><a href="https://www.openstreetmap.org/${p.osm}" target="_blank" rel="noopener">${p.osm}</a></div>
+      <div>${p.osm ? `<a href="https://www.openstreetmap.org/${p.osm}" target="_blank" rel="noopener">${p.osm}</a>` : "punto fijo"}</div>
       <div>Ø eq. ${p.eqDiameterM.toFixed(1)} m · simetría ${p.symmetry}</div>
       <div>Rumbo ${bearing} ${p.symmetry === "radial" ? "(no aplica)" : src}</div>
       <div>Tamaño ${p.modifiers.size ? "✔" : "✘"} · Orientación ${p.modifiers.orientation ? "✔" : "✘"}</div>`;

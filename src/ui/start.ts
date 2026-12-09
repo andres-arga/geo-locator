@@ -33,7 +33,7 @@ export function createStartScreen(
         <div class="start-card">
           <header class="start-head">
             <h1 id="start-title">Geo Locator</h1>
-            <p class="start-city">Lugares icónicos de ciudades argentinas</p>
+            <p class="start-city">Lugares icónicos de Argentina y del mundo</p>
           </header>
           <ul class="start-how">
             <li><span aria-hidden="true">📍</span><span>Arrastrá cada lugar icónico al mapa, donde creas que está.</span></li>

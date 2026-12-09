@@ -32,6 +32,11 @@ for (const city of CITY_LIST) {
       }
     });
 
+    it.runIf(city.kind === "world")("world places are position only", () => {
+      expect(data.places.length).toBeGreaterThanOrEqual(28);
+      for (const p of data.places) expect(p.modifiers, p.id).toEqual({ size: false, orientation: false });
+    });
+
     it("centroids lie inside the city bbox", () => {
       const [w, s, e, n] = city.bbox;
       for (const p of data.places) {

@@ -53,7 +53,11 @@ function meta(levels: MapLevel[], extra: Partial<GeoMeta> = {}): GeoMeta {
   return { "geo:levels": levels, ...extra };
 }
 
+const ATTRIBUTION =
+  '© <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap contributors</a> (ODbL) · <a href="https://protomaps.com" target="_blank">Protomaps</a>';
+
 export function buildStyle(city: CityConfig, baseUrl: string): StyleSpecification {
+  if (city.kind === "world") return buildWorldStyle(city, baseUrl);
   const abs = (p: string) => new URL(p, baseUrl).href;
   const hidden = city.hiddenStreetNames;
 
@@ -185,12 +189,93 @@ export function buildStyle(city: CityConfig, baseUrl: string): StyleSpecificatio
       osm: {
         type: "vector",
         url: `pmtiles://${abs(city.tiles)}`,
-        attribution:
-          '© <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap contributors</a> (ODbL) · <a href="https://protomaps.com" target="_blank">Protomaps</a>',
+        attribution: ATTRIBUTION,
       },
-      boundary: { type: "geojson", data: abs(city.boundary) },
-      "major-parks": { type: "geojson", data: abs(city.majorParks) },
+      boundary: { type: "geojson", data: city.boundary ? abs(city.boundary) : EMPTY },
+      "major-parks": { type: "geojson", data: city.majorParks ? abs(city.majorParks) : EMPTY },
     },
+    layers,
+  };
+}
+
+const EMPTY: GeoJSON.FeatureCollection = { type: "FeatureCollection", features: [] };
+
+/**
+ * World map (Protomaps extract up to z6): land, sea and lakes in every level,
+ * country borders in easy/medium and country names (Spanish) in easy only.
+ * Never cities, roads, regions or POIs: they would give places away.
+ */
+function buildWorldStyle(city: CityConfig, baseUrl: string): StyleSpecification {
+  const abs = (p: string) => new URL(p, baseUrl).href;
+  const EASY_MEDIUM: MapLevel[] = ["easy", "medium"];
+  const layers: GeoLayer[] = [
+    { id: "background", type: "background", paint: { "background-color": COLORS.water }, metadata: meta(ALL) },
+    {
+      id: "earth",
+      type: "fill",
+      source: "osm",
+      "source-layer": "earth",
+      paint: { "fill-color": COLORS.cityBlank },
+      metadata: meta(ALL),
+    },
+    {
+      id: "water",
+      type: "fill",
+      source: "osm",
+      "source-layer": "water",
+      filter: ["in", ["geometry-type"], ["literal", ["Polygon", "MultiPolygon"]]],
+      paint: { "fill-color": COLORS.water },
+      metadata: meta(ALL),
+    },
+    {
+      id: "rivers",
+      type: "line",
+      source: "osm",
+      "source-layer": "water",
+      filter: ["in", ["geometry-type"], ["literal", ["LineString", "MultiLineString"]]],
+      paint: { "line-color": COLORS.water, "line-width": ["interpolate", ["linear"], ["zoom"], 3, 0.5, 8, 1.6] },
+      metadata: meta(EASY_MEDIUM),
+    },
+    {
+      id: "country-borders",
+      type: "line",
+      source: "osm",
+      "source-layer": "boundaries",
+      filter: ["==", ["get", "kind"], "country"],
+      layout: { "line-join": "round" },
+      paint: {
+        "line-color": COLORS.boundary,
+        "line-opacity": 0.55,
+        "line-width": ["interpolate", ["linear"], ["zoom"], 1, 0.5, 6, 1.4],
+      },
+      metadata: meta(EASY_MEDIUM),
+    },
+    {
+      id: "country-names",
+      type: "symbol",
+      source: "osm",
+      "source-layer": "places",
+      filter: [
+        "all",
+        ["==", ["get", "kind"], "country"],
+        ["!", ["in", ["coalesce", ["get", "name:es"], ["get", "name"]], ["literal", city.hiddenStreetNames]]],
+        ["!", ["in", ["get", "name"], ["literal", city.hiddenStreetNames]]],
+      ],
+      layout: {
+        "text-field": ["coalesce", ["get", "name:es"], ["get", "name"]],
+        "text-font": ["Noto Sans Regular"],
+        "text-size": ["interpolate", ["linear"], ["zoom"], 2, 10, 6, 14],
+        "text-max-width": 7,
+        "symbol-sort-key": ["get", "sort_key"],
+      },
+      paint: { "text-color": COLORS.label, "text-halo-color": "#ffffff", "text-halo-width": 1.4 },
+      metadata: meta(EASY),
+    },
+  ];
+  return {
+    version: 8,
+    glyphs: `${abs("fonts/")}{fontstack}/{range}.pbf`,
+    sources: { osm: { type: "vector", url: `pmtiles://${abs(city.tiles)}`, attribution: ATTRIBUTION } },
     layers,
   };
 }

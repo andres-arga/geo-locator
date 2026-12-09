@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><title>Cataratas del Iguazú</title>
+<!-- jungle rim -->
+<path d="M4 46 Q14 34 26 40 Q36 30 48 38 Q60 30 72 38 Q84 30 96 38 Q108 32 116 42 V56 H4 Z" fill="#4f8a4a" stroke="#356634" stroke-width="1.2"/>
+<g fill="#62a057"><circle cx="16" cy="44" r="6"/><circle cx="40" cy="42" r="7"/><circle cx="66" cy="42" r="6"/><circle cx="92" cy="42" r="7"/><circle cx="108" cy="46" r="5"/></g>
+<!-- cliff (horseshoe: Garganta del Diablo) -->
+<path d="M4 56 H116 V70 Q90 64 60 66 Q30 64 4 70 Z" fill="#8b6b4e" stroke="#5f4630" stroke-width="1.2"/>
+<!-- falling water curtains -->
+<g fill="#e9f3f8" stroke="#a8cbdc" stroke-width="0.8">
+<path d="M8 56 H24 L23 92 H9 Z M30 56 H44 L45 94 H31 Z M50 56 H70 L72 96 H48 Z M76 56 H90 L89 94 H75 Z M96 56 H112 L111 92 H97 Z"/>
+</g>
+<g stroke="#bcd8e6" stroke-width="0.8"><path d="M13 60 V90 M18 60 V90 M35 60 V92 M40 60 V92 M55 60 V94 M60 60 V95 M65 60 V94 M80 60 V92 M85 60 V92 M101 60 V90 M106 60 V90"/></g>
+<!-- river + mist -->
+<rect x="4" y="90" width="112" height="14" fill="#8a9b7a"/>
+<g fill="#ffffff" opacity="0.85"><ellipse cx="60" cy="92" rx="18" ry="5"/><ellipse cx="22" cy="92" rx="12" ry="4"/><ellipse cx="96" cy="92" rx="12" ry="4"/></g>
+<path d="M14 99 h12 M44 101 h14 M78 99 h14" stroke="#b6c3a6" stroke-width="1"/>
+<rect x="6" y="104" width="108" height="6" rx="3" fill="#cfc6b3"/>
+</svg>

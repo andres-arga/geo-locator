@@ -30,10 +30,14 @@ export function createMap(container: HTMLElement, city: CityConfig, baseUrl: str
     zoom: city.zoom,
     minZoom: city.minZoom,
     maxZoom: city.maxZoom,
-    maxBounds: [
-      [w - 0.05, s - 0.04],
-      [e + 0.05, n + 0.04],
-    ],
+    ...(city.kind === "world"
+      ? {}
+      : {
+          maxBounds: [
+            [w - 0.05, s - 0.04],
+            [e + 0.05, n + 0.04],
+          ] as [[number, number], [number, number]],
+        }),
     // North always up: no rotation, no pitch, by any input.
     bearing: 0,
     pitch: 0,

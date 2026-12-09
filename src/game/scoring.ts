@@ -9,6 +9,8 @@ export interface GameOptions {
   orientation: boolean;
   /** Contrarreloj mode; omitted or "off" = no clock. */
   timer?: TimerMode;
+  /** Distance scale k of the position score in metres (the world map uses a much larger one). */
+  positionKMeters?: number;
 }
 
 /** What the player committed for one place. */
@@ -58,9 +60,8 @@ function linearFalloff(error: number, full: number, zero: number): number {
   return clamp01((zero - error) / (zero - full));
 }
 
-export function positionPoints(distanceM: number): number {
-  const { max, kMeters } = SCORING.position;
-  return max * Math.exp(-Math.max(0, distanceM) / kMeters);
+export function positionPoints(distanceM: number, kMeters: number = SCORING.position.kMeters): number {
+  return SCORING.position.max * Math.exp(-Math.max(0, distanceM) / kMeters);
 }
 
 export function sizeError(ratio: number): number {
@@ -100,7 +101,7 @@ function compensated(max: number, positionPts: number): ComponentScore {
 
 export function scorePlacement(place: Place, placement: Placement, options: GameOptions, secondsLeft?: number): ScoreBreakdown {
   const distanceM = distance(placement.center, place.centroid, { units: "meters" });
-  const posPts = positionPoints(distanceM);
+  const posPts = positionPoints(distanceM, options.positionKMeters);
   const result: ScoreBreakdown = {
     distanceM,
     position: { points: posPts, max: SCORING.position.max, compensated: false },

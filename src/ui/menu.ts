@@ -31,12 +31,26 @@ export function sameSettings(a: Settings, b: Settings): boolean {
   );
 }
 
+/** The world map is position only and has no place sets or street names. */
+export function isWorld(s: Settings): boolean {
+  return CITIES[s.city]?.kind === "world";
+}
+
+/**
+ * The options that actually apply to a game: in the world map size, orientation,
+ * place set and street names are ignored (the player's choices are kept for cities).
+ */
+export function effectiveSettings(s: Settings): Settings {
+  return isWorld(s) ? { ...s, size: false, orientation: false, placeSet: "all", streetNames: false } : s;
+}
+
 /** Places available per city and set (known once the data is loaded). */
 export type PlaceCounts = Record<string, Record<PlaceSet, number>> | null;
 
 export function roundsFor(s: Settings, counts: PlaceCounts): number {
   const c = counts?.[s.city];
   if (!c) return ROUNDS_PER_GAME;
+  s = effectiveSettings(s);
   return s.length === "full" ? c[s.placeSet] : Math.min(ROUNDS_PER_GAME, c[s.placeSet]);
 }
 
@@ -77,6 +91,12 @@ const LEVEL_HELP: Record<MapLevel, string> = {
   hard: "La ciudad en blanco: solo el contorno.",
 };
 
+const WORLD_LEVEL_HELP: Record<MapLevel, string> = {
+  easy: "Países con sus límites y nombres, mares, lagos y ríos.",
+  medium: "Límites de los países, sin nombres.",
+  hard: "Solo continentes y océanos.",
+};
+
 /**
  * The options form (level, street names, modifiers, max score). Shared by the
  * start screen and the in-game menu. Calls onChange with every edit.
@@ -96,9 +116,11 @@ export function mountSettingsForm(
 ) {
   let draft = { ...initial };
   const render = (focusName?: string, focusValue?: string) => {
+    const world = isWorld(draft);
+    const eff = effectiveSettings(draft);
     const levels = (Object.entries(MAP_LEVELS) as [MapLevel, { label: string; multiplier: number }][])
       .map(([id, l]) => `<label class="choice"><input type="radio" name="level" value="${id}" ${draft.level === id ? "checked" : ""}>
-          <span><strong>${l.label}</strong> <span class="muted">×${l.multiplier}</span><br><span class="muted">${LEVEL_HELP[id]}</span></span></label>`)
+          <span><strong>${l.label}</strong> <span class="muted">×${l.multiplier}</span><br><span class="muted">${(world ? WORLD_LEVEL_HELP : LEVEL_HELP)[id]}</span></span></label>`)
       .join("");
     const cityCounts = counts?.[draft.city];
     const sets = SETS.map((o) => `<label class="choice"><input type="radio" name="placeSet" value="${o.id}" ${draft.placeSet === o.id ? "checked" : ""}>
@@ -110,19 +132,19 @@ export function mountSettingsForm(
           <span><strong>${esc(c.name)}</strong>${unavailable ? ' <span class="muted">(próximamente)</span>' : ""}</span></label>`;
     }).join("");
     const rounds = roundsFor(draft, counts);
-    const record = best?.(draft);
+    const record = best?.(eff);
     root.innerHTML = `
-      <fieldset class="cities"><legend>Ciudad</legend>${cities}</fieldset>
-      <fieldset><legend>Lugares</legend>${sets}</fieldset>
+      <fieldset class="cities"><legend>Mapa</legend>${cities}</fieldset>
+      ${world ? "" : `<fieldset><legend>Lugares</legend>${sets}</fieldset>`}
       <fieldset><legend>Partida</legend>
         <label class="choice"><input type="radio" name="length" value="quick" ${draft.length === "quick" ? "checked" : ""}>
           <span><strong>Partida rápida</strong><br><span class="muted">${ROUNDS_PER_GAME} lugares al azar.</span></span></label>
         <label class="choice"><input type="radio" name="length" value="full" ${draft.length === "full" ? "checked" : ""}>
-          <span><strong>Partida completa</strong>${cityCounts ? ` <span class="muted">(${cityCounts[draft.placeSet]})</span>` : ""}<br><span class="muted">Todos los lugares de la selección, en orden al azar.</span></span></label>
+          <span><strong>Partida completa</strong>${cityCounts ? ` <span class="muted">(${cityCounts[eff.placeSet]})</span>` : ""}<br><span class="muted">Todos los lugares de la selección, en orden al azar.</span></span></label>
       </fieldset>
       <fieldset><legend>Dificultad del mapa</legend>${levels}
-        <label class="toggle ${draft.level !== "easy" ? "disabled" : ""}"><input type="checkbox" name="streetNames" ${draft.streetNames ? "checked" : ""} ${draft.level !== "easy" ? "disabled" : ""}>
-          Mostrar nombres de calles <span class="muted">(solo en Fácil)</span></label>
+        ${world ? "" : `<label class="toggle ${draft.level !== "easy" ? "disabled" : ""}"><input type="checkbox" name="streetNames" ${draft.streetNames ? "checked" : ""} ${draft.level !== "easy" ? "disabled" : ""}>
+          Mostrar nombres de calles <span class="muted">(solo en Fácil)</span></label>`}
       </fieldset>
       <fieldset><legend>Contrarreloj</legend>
         <div class="timer-choices">${(Object.entries(TIMER_MODES) as [TimerMode, (typeof TIMER_MODES)[TimerMode]][])
@@ -132,10 +154,11 @@ export function mountSettingsForm(
         <p class="muted fieldset-help">${draft.timer === "off" ? "Sin límite de tiempo." : "Tiempo por lugar. Lo que sobra suma hasta +20 %; si se acaba, la pieza se confirma donde esté (o vale 0 si no la soltaste)."}</p>
       </fieldset>
       <fieldset><legend>Modificadores</legend>
-        <label class="toggle"><input type="checkbox" name="size" ${draft.size ? "checked" : ""}> Acertar tamaño <span class="muted">+400 pts por lugar</span></label>
-        <label class="toggle"><input type="checkbox" name="orientation" ${draft.orientation ? "checked" : ""}> Acertar orientación <span class="muted">+400 pts por lugar</span></label>
+        <label class="toggle ${world ? "disabled" : ""}"><input type="checkbox" name="size" ${eff.size ? "checked" : ""} ${world ? "disabled" : ""}> Acertar tamaño <span class="muted">+400 pts por lugar</span></label>
+        <label class="toggle ${world ? "disabled" : ""}"><input type="checkbox" name="orientation" ${eff.orientation ? "checked" : ""} ${world ? "disabled" : ""}> Acertar orientación <span class="muted">+400 pts por lugar</span></label>
+        ${world ? `<p class="muted fieldset-help">En el mapa mundial solo cuenta la ubicación (el error se mide en km).</p>` : ""}
       </fieldset>
-      <p class="menu-max">Puntaje máximo: <strong>${formatPoints(maxPointsPerGame(draft, rounds))}</strong> pts
+      <p class="menu-max">Puntaje máximo: <strong>${formatPoints(maxPointsPerGame(eff, rounds))}</strong> pts
         <span class="muted">(${rounds} lugares por partida)</span></p>
       <p class="menu-best">${record
         ? `🏆 Tu récord con estas opciones: <strong>${formatPoints(record.score)}</strong> pts <span class="muted">(${new Date(record.date).toLocaleDateString("es-AR")})</span>`

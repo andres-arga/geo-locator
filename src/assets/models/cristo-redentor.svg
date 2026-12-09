@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><title>Cristo Redentor</title>
+<!-- Corcovado peak -->
+<path d="M4 104 Q20 96 34 84 Q46 74 54 72 H66 Q76 76 88 88 Q100 98 116 104 Z" fill="#6f9a5c" stroke="#4d7140" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M30 88 Q40 84 46 90 M74 86 Q84 84 92 94" stroke="#4d7140" stroke-width="1" fill="none"/>
+<!-- pedestal -->
+<rect x="53" y="64" width="14" height="9" fill="#d9d6cf" stroke="#8d8a83" stroke-width="1.2"/>
+<rect x="51" y="62" width="18" height="3" fill="#cbc7bf" stroke="#8d8a83" stroke-width="1"/>
+<!-- statue -->
+<g fill="#efede8" stroke="#8d8a83" stroke-width="1.2" stroke-linejoin="round">
+<path d="M52 62 L55 34 H65 L68 62 Z"/>
+<path d="M16 30 Q18 26.5 26 26.5 H94 Q102 26.5 104 30 Q102 33.5 94 33.5 H26 Q18 33.5 16 30 Z"/>
+<path d="M53 27 Q54 22 60 21 Q66 22 67 27 V36 H53 Z"/>
+<circle cx="60" cy="16" r="4.5"/>
+</g>
+<!-- robe folds -->
+<path d="M58 36 L57 62 M62 36 L63 62 M60 38 V62" stroke="#c9c6bf" stroke-width="0.8"/>
+<path d="M24 30 H48 M72 30 H96" stroke="#d6d3cc" stroke-width="0.8"/>
+<rect x="6" y="104" width="108" height="6" rx="3" fill="#cfc6b3"/>
+</svg>

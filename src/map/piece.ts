@@ -1,8 +1,9 @@
-import type { GeoJSONSource, Map as MlMap, MapMouseEvent } from "maplibre-gl";
+import { Marker, type GeoJSONSource, type Map as MlMap, type MapMouseEvent } from "maplibre-gl";
 import type { FeatureCollection } from "geojson";
 import type { Place } from "../cities/placeTypes";
 import { transformFootprint, vertices } from "../game/geometry";
 import { formatBearing } from "../ui/format";
+import { createPinElement } from "./overlays";
 
 /** Player-chosen equivalent diameter limits (metres). tests/data.test.ts checks every place fits with room to overshoot. */
 export const MIN_DIAMETER_M = 10;
@@ -28,6 +29,63 @@ export interface PieceOptions {
   onChange: (v: PieceValue) => void;
 }
 
+/** What the game needs from a piece on the map (silhouette in cities, pin in the world map). */
+export interface GamePiece {
+  getValue(): PieceValue;
+  diameter(): number;
+  setDiameter(m: number): void;
+  moveTo(center: [number, number]): void;
+  setBearing(deg: number): void;
+  setLocked(locked: boolean): void;
+  footprint(): ReturnType<typeof transformFootprint>;
+  remove(): void;
+}
+
+/**
+ * World map piece: a draggable pin with the illustration (a building is invisible at
+ * world scale). Position only; size and bearing stay as given.
+ */
+export class PinPiece implements GamePiece {
+  private value: PieceValue;
+  private marker: Marker;
+
+  constructor(private o: PieceOptions) {
+    this.value = { ...o.value };
+    const el = createPinElement(o.iconUrl, o.place.name);
+    el.title = o.place.name;
+    this.marker = new Marker({ element: el, anchor: "bottom", draggable: true }).setLngLat(this.value.center).addTo(o.map);
+    this.marker.on("drag", () => {
+      const ll = this.marker.getLngLat();
+      this.value = { ...this.value, center: [ll.lng, ll.lat] };
+      this.o.onChange(this.getValue());
+    });
+  }
+
+  getValue(): PieceValue {
+    return { ...this.value };
+  }
+  diameter(): number {
+    return this.value.sizeRatio * this.o.place.eqDiameterM;
+  }
+  setDiameter(): void {}
+  setBearing(): void {}
+  moveTo(center: [number, number]) {
+    this.value = { ...this.value, center };
+    this.marker.setLngLat(center);
+    this.o.onChange(this.getValue());
+  }
+  setLocked(locked: boolean) {
+    this.marker.setDraggable(!locked);
+    this.marker.getElement().classList.toggle("locked", locked);
+  }
+  footprint() {
+    return transformFootprint(this.o.place.footprint, this.o.place.centroid, this.value.center, 1, 0);
+  }
+  remove() {
+    this.marker.remove();
+  }
+}
+
 const SRC = "piece";
 const FILL = "piece-fill";
 const EMPTY: FeatureCollection = { type: "FeatureCollection", features: [] };
@@ -41,7 +99,7 @@ const EMPTY: FeatureCollection = { type: "FeatureCollection", features: [] };
  * is lifted; extra fingers join the piece gesture (pinch = resize). A pointer that
  * goes down elsewhere is left to the map.
  */
-export class SilhouettePiece {
+export class SilhouettePiece implements GamePiece {
   private value: PieceValue;
   private locked = false;
   private overlay: HTMLElement;

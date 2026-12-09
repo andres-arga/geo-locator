@@ -6,7 +6,7 @@ import { createMap } from "./map/createMap";
 import { applyLevel } from "./map/levels";
 import { addResultLayers, addReviewLayers } from "./map/overlays";
 import { GameController } from "./ui/game";
-import { createMenu, loadSettings, saveSettings, type PlaceCounts, type Settings } from "./ui/menu";
+import { createMenu, effectiveSettings, loadSettings, saveSettings, type PlaceCounts, type Settings } from "./ui/menu";
 import { countBySet, filterPlaces } from "./game/state";
 import { getBest, recordKey } from "./game/records";
 import { createStartScreen } from "./ui/start";
@@ -56,7 +56,7 @@ function showCity(cityId: string): CityMap {
   const ready = loaded.then(() => {
     addResultLayers(map);
     addReviewLayers(map);
-    applyLevel(map, { level: settings.level, streetNames: settings.streetNames });
+    applyLevel(map, { level: settings.level, streetNames: effectiveSettings(settings).streetNames });
   });
   current = { city, map, el, ready };
   // Exposed for automated checks (Playwright).
@@ -69,19 +69,21 @@ async function start() {
   await cm.ready;
   game?.destroy();
   cm.map.jumpTo({ center: cm.city.center, zoom: cm.city.zoom });
-  const { level, size, orientation, timer } = settings;
-  const places = filterPlaces(placesByCity[cm.city.id] ?? [], settings.placeSet);
-  const rounds = settings.length === "full" ? places.length : undefined;
-  game = new GameController(cm.map, cm.el, gameEl, cm.city, places, { level, size, orientation, timer }, recordKey(cm.city.id, settings), rounds);
+  const eff = effectiveSettings(settings);
+  const { level, size, orientation, timer } = eff;
+  const places = filterPlaces(placesByCity[cm.city.id] ?? [], eff.placeSet);
+  const rounds = eff.length === "full" ? places.length : undefined;
+  const options = { level, size, orientation, timer, positionKMeters: cm.city.positionKMeters };
+  game = new GameController(cm.map, cm.el, gameEl, cm.city, places, options, recordKey(cm.city.id, eff), rounds);
 }
 
 function useSettings(s: Settings) {
   settings = s;
   saveSettings(s);
-  if (current?.city.id === s.city) applyLevel(current.map, { level: s.level, streetNames: s.streetNames });
+  if (current?.city.id === s.city) applyLevel(current.map, { level: s.level, streetNames: effectiveSettings(s).streetNames });
 }
 
-const best = (s: Settings) => getBest(recordKey(s.city, s));
+const best = (s: Settings) => getBest(recordKey(s.city, effectiveSettings(s)));
 
 const startScreen = createStartScreen(app, (s) => {
   useSettings(s);

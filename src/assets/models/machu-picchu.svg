@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><title>Machu Picchu</title>
+<!-- Huayna Picchu peak -->
+<path d="M58 104 Q66 60 78 30 Q84 14 90 12 Q96 16 100 34 Q108 64 118 104 Z" fill="#5f8a55" stroke="#3f6438" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M82 30 Q88 40 86 56 M94 30 Q98 46 104 70" stroke="#3f6438" stroke-width="0.9" fill="none"/>
+<!-- far mountain -->
+<path d="M2 80 Q14 56 30 50 Q42 48 54 64 L58 80 Z" fill="#8aa6b8" stroke="#6a8597" stroke-width="1"/>
+<!-- grassy ridge with terraces -->
+<path d="M2 104 V84 Q20 74 40 74 Q62 72 80 80 Q96 86 116 90 V104 Z" fill="#8fbf6e" stroke="#5e8e45" stroke-width="1.2"/>
+<g stroke="#c9b48a" stroke-width="1.6" fill="none"><path d="M6 96 Q20 88 34 88 M8 100 Q22 93 38 93 M84 92 Q96 94 112 98 M86 97 Q98 99 112 102"/></g>
+<!-- stone ruins (roofless houses with gables) -->
+<g fill="#cfc4ad" stroke="#857a62" stroke-width="1" stroke-linejoin="round">
+<path d="M30 84 V76 L34 72 L38 76 V84 Z M40 84 V77 H50 V84 Z M52 84 V75 L56 71 L60 75 V84 Z M62 85 V78 H72 V85 Z"/>
+<path d="M44 92 V86 H56 V92 Z M58 93 V87 L62 84 L66 87 V93 Z M68 93 V88 H78 V93 Z"/>
+</g>
+<g fill="#6e644f"><rect x="33" y="78" width="2" height="3"/><rect x="44" y="79" width="2" height="3"/><rect x="55" y="77" width="2" height="3"/><rect x="66" y="80" width="2" height="3"/><rect x="49" y="88" width="2" height="2.5"/><rect x="71" y="89" width="2" height="2.5"/></g>
+<!-- clouds -->
+<g fill="#ffffff" opacity="0.9"><ellipse cx="22" cy="42" rx="12" ry="4"/><ellipse cx="106" cy="50" rx="10" ry="3.5"/></g>
+<rect x="6" y="104" width="108" height="6" rx="3" fill="#cfc6b3"/>
+</svg>

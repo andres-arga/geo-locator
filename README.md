@@ -2,7 +2,8 @@
 
 Minijuego web de geografía urbana: arrastrá lugares icónicos de una ciudad al mapa, donde
 creas que están. Opcionalmente, acertá también su **tamaño** y hacia dónde mira su
-**fachada**. Ciudades: Buenos Aires (CABA) y Córdoba, con 25 lugares cada una.
+**fachada**. Mapas: Buenos Aires (CABA) y Córdoba, con 25 lugares cada una, y el
+**Mundo**, con 28 maravillas y lugares famosos.
 
 **Jugar:** https://andres-arga.github.io/geo-locator/ · **Revisión de datos:** [`/debug.html`](https://andres-arga.github.io/geo-locator/debug.html)
 
@@ -10,7 +11,10 @@ Sitio 100 % estático (Vite + TypeScript + MapLibre GL JS + turf.js), sin backen
 
 ## Cómo se juega
 
-- Ciudades: **Buenos Aires (CABA)** y **Córdoba**.
+- Mapas: **Buenos Aires (CABA)**, **Córdoba** y **Mundo**. En el Mundo solo cuenta la
+  ubicación: la pieza es un marcador y el error se mide en km (`1000 · exp(−d / 500 km)`);
+  los niveles muestran países con nombres (Fácil), solo límites (Medio) o solo
+  continentes (Difícil).
 - **Partida rápida** (7 lugares al azar) o **partida completa** (todos los lugares de la
   selección), eligiendo entre todos los lugares, solo estadios (**Modo Fútbol**) o
   lugares icónicos sin estadios.
@@ -42,9 +46,9 @@ npm run build      # sitio estático en dist/
 
 | Comando | Qué hace | Requiere |
 |---|---|---|
-| `npm run tiles` | Extrae CABA del mapa base diario de Protomaps → `public/tiles/caba.pmtiles` (~14 MB) | CLI [`pmtiles`](https://github.com/protomaps/go-pmtiles) (`go install github.com/protomaps/go-pmtiles@latest`) y acceso a `build.protomaps.com` |
+| `npm run tiles [-- <ciudad>]` | Extrae la ciudad del mapa base diario de Protomaps → `public/tiles/<ciudad>.pmtiles` (CABA ~14 MB; `mundo`: todo el planeta hasta zoom 6, ~45 MB) | CLI [`pmtiles`](https://github.com/protomaps/go-pmtiles) (`go install github.com/protomaps/go-pmtiles@latest`) y acceso a `build.protomaps.com` |
 | `npm run fonts` | Descarga los glifos Noto Sans (OFL) para los nombres de calles → `public/fonts/` | acceso a `raw.githubusercontent.com` |
-| `npm run data` | Límite de la ciudad, parques grandes y los lugares desde OpenStreetMap (Overpass) → `public/data/cities/caba/` y el informe `scripts/reports/caba.md` | acceso a un servidor Overpass |
+| `npm run data [-- <ciudad>]` | Límite de la ciudad, parques grandes y los lugares desde OpenStreetMap (Overpass) → `public/data/cities/<ciudad>/` y el informe `scripts/reports/<ciudad>.md` | acceso a un servidor Overpass |
 
 `npm run data` guarda cada respuesta de Overpass en `scripts/cache/` (no versionado), así
 que una segunda corrida no usa la red y genera exactamente el mismo resultado. Si un
@@ -69,6 +73,9 @@ Todo se define en [`scripts/sources/caba.places.json`](scripts/sources/caba.plac
   la Mujer), `containingBuilding` (lugares mapeados como punto: usa el edificio que lo
   contiene), `excludeSize` (huella que no representa el lugar completo),
   `bridgeWidthM`.
+- Mundo (`scripts/sources/mundo.places.json`, con `"world": true` y `"positionOnly": true`):
+  cada lugar lleva un `bbox` chico propio para el selector, y `point` para lugares sin
+  elemento en OSM.
 - La ilustración va en `src/assets/models/<id>.svg` (o `.png`/`.webp`, mismo id).
 
 Después: `npm run data`, revisar `scripts/reports/caba.md` y la página `/debug.html`
@@ -84,7 +91,8 @@ Crear `src/cities/<ciudad>.ts` (bbox, vista inicial, rutas de datos) y registrar
 
 Todos los parámetros están en [`src/config/scoring.ts`](src/config/scoring.ts):
 
-- Posición: `1000 · exp(−d / 1000 m)`.
+- Posición: `1000 · exp(−d / 1000 m)` en las ciudades y `1000 · exp(−d / 500 km)` en el
+  Mundo (`positionKMeters` de cada mapa).
 - Tamaño (diámetro equivalente = √área): 400 pts si `|log2(jugador/real)| ≤ 0,15`,
   bajando linealmente hasta 0 en 1,5. Lugares con huella menor a 20 m quedan excluidos.
 - Orientación: 400 pts con error ≤ 15°, bajando linealmente hasta 0 en 90°.
@@ -102,7 +110,7 @@ Source* tiene que estar en **GitHub Actions**.
 **Vercel (alternativa):** importar el repo; framework *Vite*, build `npm run build`,
 output `dist`. No hace falta `BASE_PATH` (se sirve desde la raíz).
 
-Ambos sirven `caba.pmtiles` con *range requests*, que es lo que necesita PMTiles.
+Ambos sirven los `.pmtiles` con *range requests*, que es lo que necesita PMTiles.
 
 ## Estructura
 

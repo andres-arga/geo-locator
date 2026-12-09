@@ -1,6 +1,6 @@
 import type { GeoJSONSource, Map as MlMap } from "maplibre-gl";
 import type { Feature, FeatureCollection, MultiPolygon, Polygon } from "geojson";
-import { destination } from "@turf/turf";
+import { destination, distance, greatCircle } from "@turf/turf";
 import type { Place } from "../cities/placeTypes";
 
 /** DOM for a map pin with the place illustration; the tip is the anchor point. */
@@ -13,6 +13,14 @@ export function createPinElement(imgUrl: string | undefined, label: string): HTM
 }
 
 const EMPTY: FeatureCollection = { type: "FeatureCollection", features: [] };
+
+/** Error line from the player's point to the real one: a great circle over long distances. */
+function errorLine(from: [number, number], to: [number, number], kind: string): Feature {
+  if (distance(from, to, { units: "kilometers" }) > 200) {
+    return { ...greatCircle(from, to, { npoints: 64 }), properties: { kind } };
+  }
+  return { type: "Feature", properties: { kind }, geometry: { type: "LineString", coordinates: [from, to] } };
+}
 
 /** Layers that reveal the real place after confirming. Added once, data swapped per round. */
 export function addResultLayers(map: MlMap) {
@@ -52,7 +60,7 @@ export function showResult(map: MlMap, place: Place, placed: [number, number] | 
       ...facade,
       { ...place.footprint, properties: { kind: "footprint" } },
       ...(placed
-        ? [{ type: "Feature" as const, properties: { kind: "error" }, geometry: { type: "LineString" as const, coordinates: [placed, place.centroid] } }]
+        ? [errorLine(placed, place.centroid, "error")]
         : []),
       { type: "Feature", properties: { kind: "real" }, geometry: { type: "Point", coordinates: place.centroid } },
     ],
@@ -108,7 +116,7 @@ export function showReview(map: MlMap, items: ReviewItem[]) {
     features.push({ ...it.place.footprint, properties: { kind: "real-fp" } });
     if (it.playerFootprint) features.push({ ...it.playerFootprint, properties: { kind: "mine-fp" } });
     if (it.placed) {
-      features.push({ type: "Feature", properties: { kind: "error" }, geometry: { type: "LineString", coordinates: [it.placed, it.place.centroid] } });
+      features.push(errorLine(it.placed, it.place.centroid, "error"));
       features.push({ type: "Feature", properties: { kind: "mine-pt" }, geometry: { type: "Point", coordinates: it.placed } });
     }
     features.push({ type: "Feature", properties: { kind: "real-pt", label: String(it.index) }, geometry: { type: "Point", coordinates: it.place.centroid } });

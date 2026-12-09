@@ -5,6 +5,7 @@
  *   npm run data                    # CABA (default), uses scripts/cache when present
  *   npm run data -- cordoba         # another city: scripts/sources/<city>.places.json
  *   npm run data -- caba --refresh  # ignore the cache and query Overpass again
+ *   npm run data -- mundo           # world mode: no boundary/parks, position only
  *   OVERPASS_URL=https://... npm run data
  *
  * Raw Overpass responses are cached in scripts/cache/ (keyed by query hash), so a
@@ -35,9 +36,14 @@ const ENDPOINTS = process.env.OVERPASS_URL
 interface PlaceSource {
   id: string;
   name: string;
-  select: string;
+  /** Overpass selector, evaluated in the city bbox (or the place's own `bbox`). */
+  select?: string;
   osm?: string;
-  symmetry: Symmetry;
+  /** Search area for `select` (world mode: a small box around the place). */
+  bbox?: [number, number, number, number];
+  /** No OSM element (e.g. the Titanic wreck): a fixed [lon, lat]. */
+  point?: [number, number];
+  symmetry?: Symmetry;
   category?: "stadium";
   facadeBearing?: number;
   /** Pin which entrance=main node defines the facade, e.g. "node/123". */
@@ -55,8 +61,11 @@ interface PlaceSource {
 interface CitySource {
   city: string;
   bbox: [number, number, number, number];
-  boundary: { select: string; osm?: string };
-  majorParks: { minAreaHa: number };
+  /** Cities only: limit and big parks. */
+  boundary?: { select: string; osm?: string };
+  majorParks?: { minAreaHa: number };
+  /** World mode: places are only scored by position (no size/orientation). */
+  positionOnly?: boolean;
   places: PlaceSource[];
 }
 interface OsmElement {
@@ -236,6 +245,8 @@ async function main() {
   const report: string[] = [`# Datos de ${src.city}`, "", "Generado por `npm run data`. Revisar los valores marcados.", ""];
 
   // Boundary ------------------------------------------------------------
+  let boundary: Feature | undefined;
+  if (src.boundary) {
   console.log("Boundary");
   let bRef = src.boundary.osm;
   if (!bRef) {
@@ -246,13 +257,15 @@ async function main() {
     }
     bRef = `relation/${bIds.elements[0].id}`;
   }
-  const boundary = (await geometryOf(bRef)).features.find(isArea);
+  boundary = (await geometryOf(bRef)).features.find(isArea);
   if (!boundary) throw new Error("Boundary has no area geometry");
   writeJson(join(outDir, "boundary.geojson"), {
     type: "FeatureCollection",
     features: [{ type: "Feature", properties: { osm: bRef }, geometry: roundGeometry(boundary.geometry) }],
   });
-  report.push(`- Límite: \`${bRef}\`, ${(turf.area(boundary) / 1e6).toFixed(1)} km²`, "", "## Lugares", "");
+  report.push(`- Límite: \`${bRef}\`, ${(turf.area(boundary) / 1e6).toFixed(1)} km²`);
+  }
+  report.push("", "## Lugares", "");
 
   // Places ----------------------------------------------------------------
   const places: Place[] = [];
@@ -260,10 +273,28 @@ async function main() {
     try {
       console.log(`Place ${p.id}`);
       const lines: string[] = [`### ${p.name} (\`${p.id}\`)`];
+      const symmetry: Symmetry = p.symmetry ?? 1;
 
-      const candidates = (await overpass(`${header()}(${p.select}${bb};);out tags center;`)).elements.sort(
-        (a, b) => rank[a.type] - rank[b.type] || a.id - b.id,
-      );
+      if (p.point) {
+        // Fixed point, no OSM element: position only.
+        lines.push(`- Punto fijo ${p.point.join(", ")} (sin elemento OSM)`, "- Modificadores: solo posición", "");
+        report.push(...lines);
+        places.push({
+          id: p.id, name: p.name, category: p.category ?? "landmark", osm: "",
+          centroid: roundCoords(p.point),
+          footprint: { type: "Feature", properties: {}, geometry: roundGeometry(turf.circle(p.point, 50, { units: "meters", steps: 16 }).geometry) },
+          eqDiameterM: 0, facadeBearing: null, bearingSource: null, symmetry,
+          modifiers: { size: false, orientation: false },
+        });
+        continue;
+      }
+      if (!p.select && !p.osm) throw new Error(`${p.id}: needs select, osm or point`);
+
+      const candidates = p.select
+        ? (await overpass(`${header()}(${p.select}${p.bbox ? bboxFilter(p.bbox) : bb};);out tags center;`)).elements.sort(
+            (a, b) => rank[a.type] - rank[b.type] || a.id - b.id,
+          )
+        : [];
       if (!candidates.length && !p.osm) {
         lines.push("- ❌ Sin resultados para el selector; corregir `select` o fijar `osm`.", "");
         report.push(...lines);
@@ -327,6 +358,21 @@ async function main() {
       const centroid = turf.centerOfMass(footprint).geometry.coordinates as [number, number];
       const eqDiameterM = Math.sqrt(turf.area(footprint));
 
+      if (src.positionOnly) {
+        // Only the position counts: keep a light footprint (shown on the result).
+        const light = turf.simplify(footprint, { tolerance: 0.00003, highQuality: true });
+        lines.push(`- Centroide: ${roundCoords(centroid).join(", ")} · Ø eq. ${eqDiameterM.toFixed(0)} m`, "- Modificadores: solo posición", "");
+        report.push(...lines);
+        places.push({
+          id: p.id, name: p.name, category: p.category ?? "landmark", osm: ref,
+          centroid: roundCoords(centroid),
+          footprint: { type: "Feature", properties: {}, geometry: roundGeometry(light.geometry) },
+          eqDiameterM: round(eqDiameterM, 1), facadeBearing: null, bearingSource: null, symmetry,
+          modifiers: { size: false, orientation: false },
+        });
+        continue;
+      }
+
       // Facade orientation: entrance=main on the outline, else manual value.
       const [type, id] = ref.split("/");
       const wayScope = type === "relation" ? `way(r);` : type === "way" ? `way(${id});` : "";
@@ -363,28 +409,28 @@ async function main() {
           facadeBearing = options.reduce((a, b) => (diff(b) < diff(a) ? b : a));
           lines.push(`- Rumbo: ${facadeBearing.toFixed(0)}° manual ⚠️ revisar (pista ${p.facadeHint}° ajustada al lado más cercano del rectángulo mínimo: fachada curva)`);
         }
-      } else if (p.symmetry === 2 || p.symmetry === 4) {
+      } else if (symmetry === 2 || symmetry === 4) {
         const rect = footprintRectangle(footprint);
-        facadeBearing = p.symmetry === 4 ? rect.normal : rect.longAxis;
+        facadeBearing = symmetry === 4 ? rect.normal : rect.longAxis;
         bearingSource = "calculado";
         lines.push(
-          `- Rumbo: ${facadeBearing.toFixed(0)}° calculado (${p.symmetry === 4 ? "lados" : "eje largo"} del rectángulo mínimo; simetría ${p.symmetry})`,
+          `- Rumbo: ${facadeBearing.toFixed(0)}° calculado (${symmetry === 4 ? "lados" : "eje largo"} del rectángulo mínimo; simetría ${symmetry})`,
         );
       } else if (p.facadeBearing !== undefined) {
         facadeBearing = p.facadeBearing;
         bearingSource = "manual";
         lines.push(`- Rumbo: ${facadeBearing}° manual ⚠️ revisar`);
-      } else if (p.symmetry !== "radial") {
+      } else if (symmetry !== "radial") {
         lines.push("- Rumbo: ⚠️ FALTA (no hay entrance=main; cargar `facadeBearing` manual)");
       }
 
       if (p.excludeSize) lines.push(`- Excluido de tamaño a mano: ${p.excludeSize}`);
       const modifiers = {
         size: eqDiameterM >= SCORING.minSizeDiameterM && !p.excludeSize,
-        orientation: p.symmetry !== "radial" && facadeBearing !== null,
+        orientation: symmetry !== "radial" && facadeBearing !== null,
       };
       lines.push(
-        `- Diámetro equivalente: ${eqDiameterM.toFixed(1)} m · simetría ${p.symmetry}`,
+        `- Diámetro equivalente: ${eqDiameterM.toFixed(1)} m · simetría ${symmetry}`,
         `- Modificadores: tamaño ${modifiers.size ? "✔" : "✘ (excluido)"} · orientación ${modifiers.orientation ? "✔" : "✘ (excluido)"}`,
         "",
       );
@@ -400,7 +446,7 @@ async function main() {
         eqDiameterM: round(eqDiameterM, 1),
         facadeBearing: facadeBearing === null ? null : round(facadeBearing, 1),
         bearingSource,
-        symmetry: p.symmetry,
+        symmetry,
         modifiers,
       });
     } catch (e) {
@@ -414,9 +460,10 @@ async function main() {
   writeJson(join(outDir, "places.json"), file);
   console.log(`\n${places.length}/${src.places.length} places written.`);
 
-  report.push("## Capas auxiliares", "");
   // Major parks (medium level) -------------------------------------------
-  await (async () => {
+  const parksSrc = src.majorParks;
+  if (parksSrc && boundary) await (async () => {
+    report.push("## Capas auxiliares", "");
     console.log("Major parks");
     // Non-fatal: this is the heaviest query; the medium level just lacks big parks if it fails.
     let parksRaw: { elements: OsmElement[] };
@@ -430,7 +477,7 @@ async function main() {
     const parks = (osmtogeojson(parksRaw, { flatProperties: true }) as FeatureCollection).features
       .filter(isArea)
       .filter((f) => turf.booleanIntersects(f, boundary))
-      .filter((f) => turf.area(f) >= src.majorParks.minAreaHa * 1e4)
+      .filter((f) => turf.area(f) >= parksSrc.minAreaHa * 1e4)
       .sort((a, b) => String(a.id).localeCompare(String(b.id)))
       .map((f) => ({
         type: "Feature" as const,
@@ -438,7 +485,7 @@ async function main() {
         geometry: roundGeometry(turf.simplify(f, { tolerance: 0.00002 }).geometry),
       }));
     writeJson(join(outDir, "parks-major.geojson"), { type: "FeatureCollection", features: parks });
-    report.push(`- Parques grandes (≥ ${src.majorParks.minAreaHa} ha): ${parks.length}`);
+    report.push(`- Parques grandes (≥ ${parksSrc.minAreaHa} ha): ${parks.length}`);
   })();
   writeFileSync(join(ROOT, `scripts/reports/${src.city}.md`), report.join("\n") + "\n");
   console.log(`Review scripts/reports/${src.city}.md`);

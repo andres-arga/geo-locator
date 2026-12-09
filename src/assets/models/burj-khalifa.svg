@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><title>Burj Khalifa</title>
+<!-- stepped Y-plan setbacks, silver glass -->
+<g stroke="#6f8091" stroke-width="1.1" stroke-linejoin="round">
+<path d="M42 104 V74 H46 V58 H50 V42 H53 V28 H55.5 V16 H57.5 V8 H59 L60 1 L61 8 H62.5 V16 H64.5 V28 H67 V42 H70 V58 H74 V74 H78 V104 Z" fill="#c9d6e2"/>
+<path d="M60 104 V8 L61 8 H62.5 V16 H64.5 V28 H67 V42 H70 V58 H74 V74 H78 V104 Z" fill="#a9bccd" stroke="none"/>
+<path d="M42 104 V74 H46 V58 H50 V42 H53 V28 H55.5 V16 H57.5 V8 H59 L60 1 L61 8 H62.5 V16 H64.5 V28 H67 V42 H70 V58 H74 V74 H78 V104 Z" fill="none"/>
+</g>
+<!-- floor bands -->
+<g stroke="#e8eef4" stroke-width="0.6">
+<path d="M43 80 H77 M43 86 H77 M43 92 H77 M43 98 H77 M47 62 H73 M47 68 H73 M51 46 H69 M51 52 H69 M54 32 H66 M54 37 H66 M56 20 H64 M56 24 H64"/>
+</g>
+<path d="M60 8 V104" stroke="#8a9db0" stroke-width="0.8"/>
+<!-- low podium and palms -->
+<rect x="30" y="98" width="60" height="6" fill="#d8d2c4" stroke="#8f887a" stroke-width="1"/>
+<g stroke="#7a5c3c" stroke-width="1.5"><path d="M18 104 V90 M102 104 V90"/></g>
+<g fill="none" stroke="#5a8f4e" stroke-width="1.6" stroke-linecap="round"><path d="M18 90 q-6 -2 -9 3 M18 90 q-4 -6 -9 -6 M18 90 q4 -6 9 -6 M18 90 q6 -2 9 3 M102 90 q-6 -2 -9 3 M102 90 q-4 -6 -9 -6 M102 90 q4 -6 9 -6 M102 90 q6 -2 9 3"/></g>
+<rect x="6" y="104" width="108" height="6" rx="3" fill="#e2cf9f"/>
+</svg>

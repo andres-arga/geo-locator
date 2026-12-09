@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><title>Torres Petronas</title>
+<defs><g id="pt-tower">
+<path d="M-12 104 V40 H-10 V32 H-8 V24 H-6 V16 H-3 V10 H3 V16 H6 V24 H8 V32 H10 V40 H12 V104 Z" fill="#cdd5dc" stroke="#6f7d8a" stroke-width="1.1" stroke-linejoin="round"/>
+<path d="M0 10 V104 M12 104 V40 H10 V32 H8 V24 H6 V16 H3 V10 H0 V104 Z" fill="#aebac5" stroke="none"/>
+<path d="M-12 104 V40 H-10 V32 H-8 V24 H-6 V16 H-3 V10 H3 V16 H6 V24 H8 V32 H10 V40 H12 V104 Z" fill="none" stroke="#6f7d8a" stroke-width="1.1" stroke-linejoin="round"/>
+<path d="M-1.5 10 L0 -2 L1.5 10 Z" fill="#8c9aa6" stroke="#6f7d8a" stroke-width="0.8"/>
+<g stroke="#eef2f5" stroke-width="0.6"><path d="M-11 48 H11 M-11 56 H11 M-11 64 H11 M-11 72 H11 M-11 80 H11 M-11 88 H11 M-11 96 H11 M-9 36 H9 M-7 28 H7 M-5 20 H5"/></g>
+<g stroke="#8394a3" stroke-width="0.6"><path d="M-6 40 V104 M6 40 V104"/></g>
+</g></defs>
+<use href="#pt-tower" x="40"/><use href="#pt-tower" x="80"/>
+<!-- skybridge with legs -->
+<rect x="52" y="58" width="16" height="4" fill="#9fadba" stroke="#6f7d8a" stroke-width="1"/>
+<path d="M54 62 L60 74 L66 62" fill="none" stroke="#6f7d8a" stroke-width="1"/>
+<rect x="6" y="104" width="108" height="6" rx="3" fill="#cfc6b3"/>
+</svg>

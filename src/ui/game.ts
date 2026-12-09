@@ -8,7 +8,7 @@ import {
   confirmPiece, currentRound, newGame, nextRound, placePiece, timeOut, totalScore, type GameState,
 } from "../game/state";
 import { clearResult, clearReview, createPinElement, showResult, showReview, type ReviewItem } from "../map/overlays";
-import { MAX_DIAMETER_M, MIN_DIAMETER_M, SilhouettePiece } from "../map/piece";
+import { MAX_DIAMETER_M, MIN_DIAMETER_M, PinPiece, SilhouettePiece, type GamePiece } from "../map/piece";
 import { transformFootprint, vertices } from "../game/geometry";
 import { enableDrag } from "./dnd";
 import { esc, formatBearing, formatDistance, formatPoints } from "./format";
@@ -21,7 +21,7 @@ import { recordScore, type BestScore } from "../game/records";
  */
 export class GameController {
   private state: GameState;
-  private piece: SilhouettePiece | null = null;
+  private piece: GamePiece | null = null;
   private offKeys: (() => void) | null = null;
   private recordResult: { previous: BestScore | null; isRecord: boolean } | null = null;
   private disposeDrag: (() => void) | null = null;
@@ -112,6 +112,16 @@ export class GameController {
     this.showRoundResult();
   }
 
+  /** World map: position only, pin piece, km-scale views. */
+  private get world() {
+    return this.city.kind === "world";
+  }
+
+  /** Closest zoom when framing results (a building in a city, a region in the world). */
+  private get fitMaxZoom() {
+    return this.world ? 5 : 16.5;
+  }
+
   /** The current place can be rotated (orientation modifier on and place not excluded). */
   private get rotatable() {
     const { place } = currentRound(this.state);
@@ -152,7 +162,8 @@ export class GameController {
     // Random starting bearing so the drop does not give the answer away.
     const bearing = this.rotatable ? Math.floor(Math.random() * 360) : (place.facadeBearing ?? 0);
     this.state = placePiece(this.state, { center, sizeRatio, bearing });
-    this.piece = new SilhouettePiece({
+    const Piece = this.world ? PinPiece : SilhouettePiece;
+    this.piece = new Piece({
       map: this.map,
       mapEl: this.mapEl,
       place,
@@ -230,7 +241,7 @@ export class GameController {
     if (placed) pts.push(placed);
     if (this.piece) pts.push(...(vertices(this.piece.footprint()) as [number, number][]));
     const [w, s, e, n] = bounds(pts);
-    this.map.fitBounds([[w, s], [e, n]], { padding: 80, maxZoom: 16.5, duration: motion(900) });
+    this.map.fitBounds([[w, s], [e, n]], { padding: 80, maxZoom: this.fitMaxZoom, duration: motion(900) });
     this.render();
   }
 
@@ -274,7 +285,7 @@ export class GameController {
       ...(it.playerFootprint ? (vertices(it.playerFootprint) as [number, number][]) : []),
     ]);
     const [w, s, e, n] = bounds(pts);
-    this.map.fitBounds([[w, s], [e, n]], { padding: 60, maxZoom: 16.5, duration: motion(800) });
+    this.map.fitBounds([[w, s], [e, n]], { padding: 60, maxZoom: this.fitMaxZoom, duration: motion(800) });
     this.panel.querySelectorAll<HTMLElement>("[data-review]").forEach((row) =>
       row.classList.toggle("selected", index !== null && Number(row.dataset.review) === index),
     );
@@ -324,7 +335,7 @@ export class GameController {
     }
     if (s.phase === "adjusting") {
       return `${card}
-        <p class="hint">Arrastrá la silueta (o el ícono) para moverla. Podés acomodarla hasta confirmar.</p>
+        <p class="hint">${this.world ? "Arrastrá el marcador para moverlo. Podés hacer zoom y acomodarlo hasta confirmar." : "Arrastrá la silueta (o el ícono) para moverla. Podés acomodarla hasta confirmar."}</p>
         <button class="btn link" data-action="recenter" title="Mové el mapa (con el mouse o las flechas) y traé la pieza a su centro">Traer al centro del mapa</button>
         ${this.sizeControls()}
         ${this.rotationControls()}

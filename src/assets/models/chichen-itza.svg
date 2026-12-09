@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><title>Chichén Itzá</title>
+<!-- El Castillo: nine stepped terraces, central stair, temple on top -->
+<g fill="#d9c8a3" stroke="#8f7c58" stroke-width="1.2" stroke-linejoin="round">
+<path d="M8 104 V96 H112 V104 Z"/>
+<path d="M13 96 V88 H107 V96 Z"/>
+<path d="M18 88 V80 H102 V88 Z"/>
+<path d="M23 80 V72 H97 V80 Z"/>
+<path d="M28 72 V64 H92 V72 Z"/>
+<path d="M33 64 V56 H87 V64 Z"/>
+<path d="M38 56 V48 H82 V56 Z"/>
+<path d="M43 48 V40 H77 V48 Z"/>
+<path d="M48 40 V34 H72 V40 Z"/>
+</g>
+<!-- shaded right half -->
+<path d="M60 34 H72 V40 H77 V48 H82 V56 H87 V64 H92 V72 H97 V80 H102 V88 H107 V96 H112 V104 H60 Z" fill="#b9a67f" opacity="0.45"/>
+<!-- temple -->
+<rect x="48" y="18" width="24" height="16" fill="#e4d5b2" stroke="#8f7c58" stroke-width="1.2"/>
+<rect x="46" y="15" width="28" height="4" fill="#cdbb93" stroke="#8f7c58" stroke-width="1"/>
+<g fill="#5e4e36"><rect x="52" y="24" width="4" height="10"/><rect x="58" y="24" width="4" height="10"/><rect x="64" y="24" width="4" height="10"/></g>
+<!-- central staircase with serpent balustrades -->
+<path d="M52 104 L54 34 H66 L68 104 Z" fill="#e8dcc0" stroke="#8f7c58" stroke-width="1.1"/>
+<g stroke="#b8a682" stroke-width="0.6"><path d="M53 96 H67 M53 88 H67 M53.5 80 H66.5 M53.5 72 H66.5 M54 64 H66 M54 56 H66 M54 48 H66 M54 40 H66"/></g>
+<g fill="#7c6a4a"><path d="M49 104 l3 -4 v4 z M71 104 l-3 -4 v4 z"/></g>
+<rect x="6" y="104" width="108" height="6" rx="3" fill="#9cbf78"/>
+</svg>
