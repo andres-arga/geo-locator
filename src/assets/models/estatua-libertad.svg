@@ -1,22 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><title>Estatua de la Libertad</title>
-<!-- star fort base + pedestal -->
-<path d="M18 104 L26 96 H94 L102 104 Z" fill="#cbbfa8" stroke="#8f8370" stroke-width="1.3" stroke-linejoin="round"/>
-<path d="M44 96 V70 H76 V96 Z" fill="#d9cdb4" stroke="#8f8370" stroke-width="1.3"/>
-<rect x="41" y="66" width="38" height="5" fill="#cbbfa8" stroke="#8f8370" stroke-width="1.1"/>
-<rect x="48" y="62" width="24" height="4" fill="#d9cdb4" stroke="#8f8370" stroke-width="1"/>
-<g fill="#8f8370"><rect x="50" y="76" width="4" height="10"/><rect x="58" y="76" width="4" height="10"/><rect x="66" y="76" width="4" height="10"/></g>
-<!-- statue (verdigris copper) -->
-<g fill="#7fbfa6" stroke="#4d8a73" stroke-width="1.2" stroke-linejoin="round">
-<path d="M51 62 Q51 46 54 36 L56 26 H64 L66 36 Q70 48 69 62 Z"/>
-<path d="M63 28 L71 12 L74 13 L68 30 Z"/>
-<path d="M52 36 Q47 40 48 46 L53 45 Z"/>
-<circle cx="60" cy="22" r="4.5"/>
-<path d="M68 9 Q72 2 75 9 Q73 12 70.5 12 Q68.5 11.5 68 9 Z" fill="#e3b54b" stroke="#a87e22"/>
+<!-- star fort base -->
+<path d="M18 104 L26 96 H94 L102 104 Z" fill="#cbc3b3" stroke="#8f887b" stroke-width="1"/>
+<!-- granite pedestal -->
+<path d="M44 96 V74 H76 V96 Z" fill="#d8cfbe" stroke="#8f887b" stroke-width="1.1"/>
+<rect x="42" y="72" width="36" height="4" fill="#cbc3b3" stroke="#8f887b" stroke-width="1"/>
+<rect x="47" y="64" width="26" height="8" fill="#d8cfbe" stroke="#8f887b" stroke-width="1"/>
+<rect x="45" y="62" width="30" height="3" fill="#cbc3b3" stroke="#8f887b" stroke-width="1"/>
+<g fill="#b3a996"><rect x="49" y="80" width="4" height="10"/><rect x="58" y="80" width="4" height="10"/><rect x="67" y="80" width="4" height="10"/></g>
+<!-- statue (copper green); torch in her RIGHT hand = viewer's left -->
+<g fill="#7fbfa8" stroke="#3f7d68" stroke-width="1" stroke-linejoin="round">
+<!-- robe -->
+<path d="M52 62 Q51 46 54 36 Q57 32 60 32 Q64 32 67 36 Q70 46 69 62 Z"/>
+<!-- raised right arm -->
+<path d="M55 37 Q51 28 49 18 L52.5 17 Q55 26 58.5 34 Z"/>
+<!-- left arm holding the tablet -->
+<path d="M65 38 Q70 42 70 48 L67 49 Q66 44 63 41 Z"/>
+<path d="M66 40 L72 38 L74 52 L68 54 Z" fill="#9fd1bf"/>
+<!-- head -->
+<circle cx="60.5" cy="28.5" r="3.6"/>
 </g>
-<!-- crown rays -->
-<path d="M60 17 V13 M56 18 L54 15 M64 18 L66 15 M53 21 L50 20 M67 21 L70 20" stroke="#4d8a73" stroke-width="1.2" stroke-linecap="round"/>
-<!-- robe folds and tablet -->
-<path d="M57 40 L55 61 M61 38 L61 61 M65 40 L66 61" stroke="#5f9f87" stroke-width="0.8"/>
-<rect x="47" y="42" width="5" height="7" fill="#a9d6c4" stroke="#4d8a73" stroke-width="0.9" transform="rotate(-12 49.5 45.5)"/>
+<!-- crown with seven rays -->
+<path d="M57 26.5 L53 22 M58.2 25.4 L56 20 M59.6 25 L59.4 19.2 M61 25 L62.6 19.4 M62.4 25.5 L65.6 20.6 M63.6 26.6 L67.6 23" stroke="#3f7d68" stroke-width="1.1" stroke-linecap="round"/>
+<!-- torch with golden flame -->
+<rect x="48" y="14" width="5" height="4" fill="#7fbfa8" stroke="#3f7d68" stroke-width="0.9"/>
+<path d="M50.5 4 Q47 9 48.5 13 H52.5 Q54 9 50.5 4 Z" fill="#f2c14e" stroke="#c48a1e" stroke-width="0.9"/>
+<!-- robe folds -->
+<path d="M57 42 Q56 52 56.5 61 M61 40 V61 M65 44 Q65.5 53 65 61" stroke="#5c9c86" stroke-width="0.8" fill="none"/>
 <rect x="6" y="104" width="108" height="6" rx="3" fill="#cfc6b3"/>
 </svg>

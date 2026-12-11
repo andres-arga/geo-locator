@@ -1,24 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><title>Torre de Pisa</title>
-<!-- whole tower leans ~5.5° -->
-<g transform="rotate(5.5 60 104)">
-<g fill="#f3efe6" stroke="#9c9586" stroke-width="1.3" stroke-linejoin="round">
-<rect x="44" y="84" width="32" height="20"/>
-<rect x="45" y="70" width="30" height="14"/><rect x="45" y="56" width="30" height="14"/>
-<rect x="45" y="42" width="30" height="14"/><rect x="45" y="28" width="30" height="14"/>
-<rect x="45" y="14" width="30" height="14"/>
-<rect x="49" y="4" width="22" height="10"/>
+<g transform="rotate(5 60 104)">
+<!-- body -->
+<rect x="44" y="22" width="32" height="82" fill="#f2eee5" stroke="#8f887b" stroke-width="1.2"/>
+<!-- belfry (narrower top storey) -->
+<rect x="48" y="11" width="24" height="11" fill="#f2eee5" stroke="#8f887b" stroke-width="1.2"/>
+<path d="M47 11 H73" stroke="#8f887b" stroke-width="1.6"/>
+<g fill="#b8b0a1"><path d="M51 21 V16 Q53 13.5 55 16 V21 Z M58 21 V16 Q60 13.5 62 16 V21 Z M65 21 V16 Q67 13.5 69 16 V21 Z"/></g>
+<!-- 6 galleries of columns -->
+<g stroke="#a89f90" stroke-width="1">
+<path d="M43 22 H77 M43 34 H77 M43 46 H77 M43 58 H77 M43 70 H77 M43 82 H77"/>
 </g>
-<!-- galleries: arcade of small arches on every storey -->
-<g fill="#b7b0a1">
-<path d="M47 82 V75 A1.8 1.8 0 0 1 50.6 75 V82 Z M52.6 82 V75 A1.8 1.8 0 0 1 56.2 75 V82 Z M58.2 82 V75 A1.8 1.8 0 0 1 61.8 75 V82 Z M63.8 82 V75 A1.8 1.8 0 0 1 67.4 75 V82 Z M69.4 82 V75 A1.8 1.8 0 0 1 73 75 V82 Z"/>
-<path d="M47 68 V61 A1.8 1.8 0 0 1 50.6 61 V68 Z M52.6 68 V61 A1.8 1.8 0 0 1 56.2 61 V68 Z M58.2 68 V61 A1.8 1.8 0 0 1 61.8 61 V68 Z M63.8 68 V61 A1.8 1.8 0 0 1 67.4 61 V68 Z M69.4 68 V61 A1.8 1.8 0 0 1 73 61 V68 Z"/>
-<path d="M47 54 V47 A1.8 1.8 0 0 1 50.6 47 V54 Z M52.6 54 V47 A1.8 1.8 0 0 1 56.2 47 V54 Z M58.2 54 V47 A1.8 1.8 0 0 1 61.8 47 V54 Z M63.8 54 V47 A1.8 1.8 0 0 1 67.4 47 V54 Z M69.4 54 V47 A1.8 1.8 0 0 1 73 47 V54 Z"/>
-<path d="M47 40 V33 A1.8 1.8 0 0 1 50.6 33 V40 Z M52.6 40 V33 A1.8 1.8 0 0 1 56.2 33 V40 Z M58.2 40 V33 A1.8 1.8 0 0 1 61.8 33 V40 Z M63.8 40 V33 A1.8 1.8 0 0 1 67.4 33 V40 Z M69.4 40 V33 A1.8 1.8 0 0 1 73 33 V40 Z"/>
-<path d="M47 26 V19 A1.8 1.8 0 0 1 50.6 19 V26 Z M52.6 26 V19 A1.8 1.8 0 0 1 56.2 19 V26 Z M58.2 26 V19 A1.8 1.8 0 0 1 61.8 19 V26 Z M63.8 26 V19 A1.8 1.8 0 0 1 67.4 19 V26 Z M69.4 26 V19 A1.8 1.8 0 0 1 73 19 V26 Z"/>
-<path d="M52 12 V8 A2 2 0 0 1 56 8 V12 Z M58 12 V8 A2 2 0 0 1 62 8 V12 Z M64 12 V8 A2 2 0 0 1 68 8 V12 Z"/>
-<path d="M47 102 V91 A2.6 2.6 0 0 1 52.2 91 V102 Z M55.4 102 V91 A2.6 2.6 0 0 1 60.6 91 V102 Z M63.8 102 V91 A2.6 2.6 0 0 1 69 91 V102 Z M70 102 V91 A2.6 2.6 0 0 1 73.2 91 V102 Z"/>
+<g fill="#c9c1b2">
+<path d="M46 33 V27 Q47.5 24.5 49 27 V33 Z M51.5 33 V27 Q53 24.5 54.5 27 V33 Z M57 33 V27 Q58.5 24.5 60 27 V33 Z M62.5 33 V27 Q64 24.5 65.5 27 V33 Z M68 33 V27 Q69.5 24.5 71 27 V33 Z M73 33 V27 Q74.2 24.8 75 27 V33 Z"/>
+<path d="M46 45 V39 Q47.5 36.5 49 39 V45 Z M51.5 45 V39 Q53 36.5 54.5 39 V45 Z M57 45 V39 Q58.5 36.5 60 39 V45 Z M62.5 45 V39 Q64 36.5 65.5 39 V45 Z M68 45 V39 Q69.5 36.5 71 39 V45 Z M73 45 V39 Q74.2 36.8 75 39 V45 Z"/>
+<path d="M46 57 V51 Q47.5 48.5 49 51 V57 Z M51.5 57 V51 Q53 48.5 54.5 51 V57 Z M57 57 V51 Q58.5 48.5 60 51 V57 Z M62.5 57 V51 Q64 48.5 65.5 51 V57 Z M68 57 V51 Q69.5 48.5 71 51 V57 Z M73 57 V51 Q74.2 48.8 75 51 V57 Z"/>
+<path d="M46 69 V63 Q47.5 60.5 49 63 V69 Z M51.5 69 V63 Q53 60.5 54.5 63 V69 Z M57 69 V63 Q58.5 60.5 60 63 V69 Z M62.5 69 V63 Q64 60.5 65.5 63 V69 Z M68 69 V63 Q69.5 60.5 71 63 V69 Z M73 69 V63 Q74.2 60.8 75 63 V69 Z"/>
+<path d="M46 81 V75 Q47.5 72.5 49 75 V81 Z M51.5 81 V75 Q53 72.5 54.5 75 V81 Z M57 81 V75 Q58.5 72.5 60 75 V81 Z M62.5 81 V75 Q64 72.5 65.5 75 V81 Z M68 81 V75 Q69.5 72.5 71 75 V81 Z M73 81 V75 Q74.2 72.8 75 75 V81 Z"/>
 </g>
-<g stroke="#9c9586" stroke-width="1"><path d="M44 84 H76 M44 70 H76 M44 56 H76 M44 42 H76 M44 28 H76 M44 14 H76"/></g>
+<!-- ground storey: tall blind arches -->
+<g fill="#ddd6c9" stroke="#a89f90" stroke-width="0.8"><path d="M46 104 V91 Q49 86 52 91 V104 Z M54 104 V91 Q57 86 60 91 V104 Z M62 104 V91 Q65 86 68 91 V104 Z M70 104 V91 Q72.5 86.5 75 91 V104 Z"/></g>
+<rect x="56" y="96" width="5" height="8" fill="#6f675b"/>
+<!-- shading on the right side to give volume -->
+<rect x="68" y="22" width="8" height="82" fill="#8f887b" opacity=".15"/>
 </g>
+<path d="M4 104 Q40 100 116 104 Z" fill="#8fae6a"/>
 <rect x="6" y="104" width="108" height="6" rx="3" fill="#cfc6b3"/>
 </svg>

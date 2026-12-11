@@ -1,20 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><title>Stonehenge</title>
-<!-- grassy plain -->
-<path d="M4 104 V88 Q60 80 116 88 V104 Z" fill="#9cbf78" stroke="#6f924f" stroke-width="1.2"/>
-<g fill="#a7a197" stroke="#6e685e" stroke-width="1.3" stroke-linejoin="round">
-<!-- back ring (smaller, lighter) -->
-<path d="M38 86 V60 H46 V86 Z M52 86 V60 H60 V86 Z M36 60 V55 H62 V60 Z" fill="#b8b2a8"/>
-<path d="M70 86 V62 H77 V86 Z" fill="#b8b2a8"/>
-<!-- front trilithons -->
-<path d="M8 98 V54 L18 53 L19 98 Z M26 98 L27 54 H36 V98 Z"/>
-<path d="M6 54 V46 L38 47 V55 Z"/>
-<path d="M84 98 V56 H94 V98 Z M100 98 L101 58 H110 L111 98 Z"/>
-<path d="M82 57 V49 H112 L111 58 Z"/>
-<!-- fallen / leaning stones -->
-<path d="M48 98 L52 72 L60 73 L58 98 Z"/>
-<path d="M62 100 L64 92 L82 94 L80 101 Z"/>
+<path d="M4 104 V86 Q60 78 116 86 V104 Z" fill="#7fa85e"/>
+<g fill="#a39d90" stroke="#6b665c" stroke-width="1" stroke-linejoin="round">
+<!-- back stones of the ring (smaller, farther) -->
+<path d="M30 84 V66 H36 V84 Z M38 84 V66 H44 V84 Z"/><rect x="29" y="63" width="16" height="3.6" rx="0.8"/>
+<path d="M70 84 V64 H76 V84 Z M78 84 V64 H84 V84 Z"/><rect x="69" y="61" width="16" height="3.6" rx="0.8"/>
+<!-- great trilithon (tallest, centre) -->
+<path d="M50 86 V46 L52 44 H57 V86 Z"/><path d="M61 86 V44 H66 L68 46 V86 Z" transform="rotate(4 64 86)"/>
+<rect x="48" y="40" width="22" height="5" rx="1"/>
+<!-- outer sarsen circle, front: uprights with continuous lintels -->
+<path d="M8 98 V62 Q9 60 12 60 H17 V98 Z"/><path d="M21 98 V62 H29 V98 Z"/>
+<rect x="7" y="57" width="23" height="5" rx="1"/>
+<path d="M90 98 V62 H98 V98 Z"/><path d="M102 98 V60 H109 Q112 60 112 62 V98 Z"/>
+<rect x="89" y="57" width="24" height="5" rx="1"/>
+<!-- leaning and fallen stones -->
+<path d="M33 100 L38 70 L44 71 L40 100 Z"/>
+<path d="M72 100 L74 82 L80 82 L80 100 Z"/>
+<path d="M44 100 L48 94 L68 95 L66 100 Z"/>
 </g>
-<!-- weathering -->
-<g stroke="#8a847a" stroke-width="0.7" fill="none"><path d="M12 62 V90 M31 64 L30 92 M89 64 V92 M105 66 V94 M54 78 L53 94 M14 49 H30 M88 52 H106"/></g>
+<!-- weathering / lichen -->
+<g fill="#8c8678"><rect x="11" y="70" width="2" height="6"/><rect x="24" y="76" width="2" height="8"/><rect x="53" y="56" width="2" height="10"/><rect x="93" y="72" width="2" height="7"/><rect x="105" y="66" width="2" height="9"/></g>
 <rect x="6" y="104" width="108" height="6" rx="3" fill="#cfc6b3"/>
 </svg>

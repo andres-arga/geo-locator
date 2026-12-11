@@ -1,24 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><title>Torre Eiffel</title>
-<g fill="#8a6a4f" stroke="#5e4532" stroke-width="1.2" stroke-linejoin="round">
-<!-- legs and the big lower arch -->
-<path d="M26 104 Q40 78 49 58 H71 Q80 78 94 104 H82 Q72 86 60 86 Q48 86 38 104 Z"/>
+<g fill="#8a6a4f" stroke="#5c4433" stroke-width="1" stroke-linejoin="round">
+<!-- legs: concave splay down to the ground, big arch between them -->
+<path d="M14 104 Q30 82 38 68 H82 Q90 82 106 104 H92 Q86 92 78 84 Q60 74 42 84 Q34 92 28 104 Z"/>
 <!-- first platform -->
-<rect x="40" y="56" width="40" height="5" fill="#9b7a5d"/>
-<!-- middle section -->
-<path d="M47 56 Q52 40 54 30 H66 Q68 40 73 56 H66 Q63 46 60 46 Q57 46 54 56 Z"/>
-<rect x="50" y="28" width="20" height="4" fill="#9b7a5d"/>
-<!-- top section -->
-<path d="M55 28 Q57 16 58.5 8 H61.5 Q63 16 65 28 Z"/>
-<rect x="57" y="7" width="6" height="3" fill="#9b7a5d"/>
+<rect x="35" y="64" width="50" height="5"/>
+<!-- second stage -->
+<path d="M40 64 Q46 54 49 46 H71 Q74 54 80 64 H70 Q64 56 60 56 Q56 56 50 64 Z"/>
+<rect x="46" y="43" width="28" height="4"/>
+<!-- upper shaft tapering to the top -->
+<path d="M50 43 Q55 28 57.5 14 H62.5 Q65 28 70 43 Z"/>
+<rect x="56" y="12" width="8" height="3"/>
 </g>
-<path d="M60 7 V2" stroke="#5e4532" stroke-width="1.2"/>
-<!-- lattice -->
-<g stroke="#5e4532" stroke-width="0.6" fill="none" opacity="0.8">
-<path d="M33 96 L46 70 M38 88 L49 64 M87 96 L74 70 M82 88 L71 64"/>
-<path d="M30 100 L44 74 L48 82 M90 100 L76 74 L72 82"/>
-<path d="M51 52 L56 38 M69 52 L64 38 M53 46 L67 46"/>
-<path d="M57 24 L59 12 M63 24 L61 12 M57.5 18 H62.5"/>
+<path d="M60 12 V3" stroke="#5c4433" stroke-width="1.4"/>
+<!-- lattice hints -->
+<g stroke="#b59276" stroke-width="0.6" fill="none">
+<path d="M22 96 L34 84 M26 90 L36 80 M32 80 L38 72 M98 96 L86 84 M94 90 L84 80 M88 80 L82 72"/>
+<path d="M44 60 L50 50 M76 60 L70 50 M53 40 L57 24 M67 40 L63 24 M53 40 L62 30 M67 40 L58 30"/>
+<path d="M38 66 H82 M48 45 H72"/>
 </g>
-<path d="M44 66 H76 M50 40 H70" stroke="#5e4532" stroke-width="1"/>
 <rect x="6" y="104" width="108" height="6" rx="3" fill="#cfc6b3"/>
 </svg>

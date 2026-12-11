@@ -1,15 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><title>Torres Petronas</title>
-<defs><g id="pt-tower">
-<path d="M-12 104 V40 H-10 V32 H-8 V24 H-6 V16 H-3 V10 H3 V16 H6 V24 H8 V32 H10 V40 H12 V104 Z" fill="#cdd5dc" stroke="#6f7d8a" stroke-width="1.1" stroke-linejoin="round"/>
-<path d="M0 10 V104 M12 104 V40 H10 V32 H8 V24 H6 V16 H3 V10 H0 V104 Z" fill="#aebac5" stroke="none"/>
-<path d="M-12 104 V40 H-10 V32 H-8 V24 H-6 V16 H-3 V10 H3 V16 H6 V24 H8 V32 H10 V40 H12 V104 Z" fill="none" stroke="#6f7d8a" stroke-width="1.1" stroke-linejoin="round"/>
-<path d="M-1.5 10 L0 -2 L1.5 10 Z" fill="#8c9aa6" stroke="#6f7d8a" stroke-width="0.8"/>
-<g stroke="#eef2f5" stroke-width="0.6"><path d="M-11 48 H11 M-11 56 H11 M-11 64 H11 M-11 72 H11 M-11 80 H11 M-11 88 H11 M-11 96 H11 M-9 36 H9 M-7 28 H7 M-5 20 H5"/></g>
-<g stroke="#8394a3" stroke-width="0.6"><path d="M-6 40 V104 M6 40 V104"/></g>
-</g></defs>
-<use href="#pt-tower" x="40"/><use href="#pt-tower" x="80"/>
-<!-- skybridge with legs -->
-<rect x="52" y="58" width="16" height="4" fill="#9fadba" stroke="#6f7d8a" stroke-width="1"/>
-<path d="M54 62 L60 74 L66 62" fill="none" stroke="#6f7d8a" stroke-width="1"/>
+<defs>
+<!-- one tower: stepped setbacks, rounded crown, pinnacle -->
+<g id="pt-tower" stroke="#6f7e8d" stroke-width="1" stroke-linejoin="round">
+<path d="M0 104 V40 H2 V30 H4 V22 H6 V16 L8 12 L8.6 2 L9.4 2 L10 12 L12 16 V22 H14 V30 H16 V40 H18 V104 Z" fill="#d6dee6"/>
+<path d="M9 104 V12 L10 12 L12 16 V22 H14 V30 H16 V40 H18 V104 Z" fill="#b4c0cc"/>
+<path d="M0 50 H18 M0 62 H18 M0 74 H18 M0 86 H18 M2 36 H16 M4 26 H14" stroke="#9eacb9" stroke-width="0.6"/>
+<path d="M3 44 V102 M6 44 V102 M12 44 V102 M15 44 V102" stroke="#e8eef3" stroke-width="0.6"/>
+</g>
+</defs>
+<use href="#pt-tower" x="28"/>
+<use href="#pt-tower" x="74"/>
+<!-- skybridge (floors 41-42) with its Λ-shaped support legs -->
+<rect x="46" y="58" width="28" height="4" fill="#c9d3dc" stroke="#6f7e8d" stroke-width="0.9"/>
+<path d="M60 62 L47 76 M60 62 L73 76" stroke="#6f7e8d" stroke-width="1.6" stroke-linecap="round"/>
+<!-- podium (Suria KLCC) -->
+<path d="M18 104 V96 H102 V104 Z" fill="#c8cfd6" stroke="#8b97a3" stroke-width="0.9"/>
 <rect x="6" y="104" width="108" height="6" rx="3" fill="#cfc6b3"/>
 </svg>

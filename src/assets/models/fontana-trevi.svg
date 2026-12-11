@@ -1,25 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><title>Fontana di Trevi</title>
-<!-- palace facade behind -->
-<g fill="#ece2cc" stroke="#9a8d72" stroke-width="1.2" stroke-linejoin="round">
-<rect x="6" y="20" width="108" height="60"/>
-<rect x="4" y="16" width="112" height="5"/>
-<rect x="38" y="8" width="44" height="9"/>
-<!-- central triumphal arch niche -->
-<rect x="44" y="21" width="32" height="50" fill="#e4d8bd"/>
+<!-- Palazzo Poli façade -->
+<rect x="6" y="24" width="108" height="58" fill="#efe5cf" stroke="#8f8468" stroke-width="1.1"/>
+<rect x="4" y="22" width="112" height="4" fill="#e3d8bd" stroke="#8f8468" stroke-width="0.9"/>
+<!-- attic with the papal coat of arms and statue group -->
+<rect x="34" y="12" width="52" height="11" fill="#e8dec5" stroke="#8f8468" stroke-width="1"/>
+<path d="M54 12 Q60 3 66 12 Z" fill="#e3d8bd" stroke="#8f8468" stroke-width="0.9"/>
+<circle cx="60" cy="9.5" r="2" fill="#cfc3a6"/>
+<g fill="#cfc3a6"><rect x="38" y="8" width="3" height="4" rx="1"/><rect x="47" y="8" width="3" height="4" rx="1"/><rect x="70" y="8" width="3" height="4" rx="1"/><rect x="79" y="8" width="3" height="4" rx="1"/></g>
+<!-- central triumphal arch with columns -->
+<path d="M44 82 V26 H76 V82 Z" fill="#f4ecd9" stroke="#8f8468" stroke-width="0.9"/>
+<g fill="#fbf6ea" stroke="#a89b7c" stroke-width="0.8"><rect x="45" y="30" width="4" height="52"/><rect x="71" y="30" width="4" height="52"/><rect x="30" y="30" width="3.5" height="52"/><rect x="86.5" y="30" width="3.5" height="52"/></g>
+<path d="M51 74 V46 Q51 36 60 34 Q69 36 69 46 V74 Z" fill="#c9bd9f" stroke="#8f8468" stroke-width="0.9"/>
+<!-- Oceanus -->
+<circle cx="60" cy="47" r="2.6" fill="#f8f4ea" stroke="#8f8468" stroke-width="0.7"/>
+<path d="M56 64 Q55 54 60 50 Q65 54 64 64 L66 70 H54 Z" fill="#f8f4ea" stroke="#8f8468" stroke-width="0.7"/>
+<!-- side niches with statues (Abundance, Health) and windows -->
+<g fill="#d8cdb0" stroke="#8f8468" stroke-width="0.7">
+<path d="M35 62 V52 Q38 48 41 52 V62 Z"/><path d="M79 62 V52 Q82 48 85 52 V62 Z"/>
 </g>
-<path d="M48 71 V44 A12 12 0 0 1 72 44 V71 Z" fill="#c9bb9a" stroke="#9a8d72" stroke-width="1.1"/>
-<!-- columns -->
-<g fill="#f4ecd9" stroke="#a89b80" stroke-width="0.8"><rect x="40" y="21" width="4" height="50"/><rect x="76" y="21" width="4" height="50"/><rect x="18" y="21" width="3" height="50"/><rect x="99" y="21" width="3" height="50"/></g>
-<!-- windows -->
-<g fill="#7a6e58"><rect x="24" y="28" width="6" height="8"/><rect x="31" y="28" width="6" height="8"/><rect x="84" y="28" width="6" height="8"/><rect x="91" y="28" width="6" height="8"/><rect x="24" y="48" width="6" height="9"/><rect x="31" y="48" width="6" height="9"/><rect x="84" y="48" width="6" height="9"/><rect x="91" y="48" width="6" height="9"/></g>
-<!-- Oceanus statue -->
-<g fill="#f7f2e6" stroke="#9a8d72" stroke-width="0.9"><path d="M56 70 V54 Q56 48 60 48 Q64 48 64 54 V70 Z"/><circle cx="60" cy="45" r="3"/></g>
-<!-- rocky cascade (scogli) -->
-<path d="M10 84 Q20 74 32 78 Q40 70 50 74 L54 70 H66 L70 74 Q80 70 88 78 Q100 74 110 84 Z" fill="#d3c9b2" stroke="#9a8d72" stroke-width="1.1"/>
-<path d="M50 74 L46 84 M70 74 L74 84 M60 72 V84" stroke="#9fc8dc" stroke-width="2.2"/>
+<g fill="#f8f4ea"><rect x="37" y="53" width="2" height="8" rx="1"/><rect x="81" y="53" width="2" height="8" rx="1"/></g>
+<g fill="#8b806a"><rect x="10" y="32" width="5" height="8"/><rect x="20" y="32" width="5" height="8"/><rect x="95" y="32" width="5" height="8"/><rect x="105" y="32" width="5" height="8"/><rect x="10" y="48" width="5" height="8"/><rect x="20" y="48" width="5" height="8"/><rect x="95" y="48" width="5" height="8"/><rect x="105" y="48" width="5" height="8"/><rect x="36" y="36" width="4" height="6"/><rect x="80" y="36" width="4" height="6"/></g>
+<!-- rocky scogliera with tritons and sea horses -->
+<path d="M6 92 Q14 78 26 80 Q34 74 44 78 Q52 70 60 74 Q68 70 76 78 Q86 74 94 80 Q106 78 114 92 Z" fill="#d6ccb4" stroke="#8f8468" stroke-width="1" stroke-linejoin="round"/>
+<path d="M40 86 Q42 80 48 80 L50 84 M80 86 Q78 80 72 80 L70 84" stroke="#8f8468" stroke-width="1.1" fill="#ece5d4"/>
+<!-- cascades -->
+<path d="M56 74 Q55 82 54 92 M60 74 V92 M64 74 Q65 82 66 92" stroke="#9cd0e4" stroke-width="1.6"/>
 <!-- basin -->
-<path d="M4 104 V88 Q60 82 116 88 V104 Z" fill="#7fb8d2" stroke="#4d86a3" stroke-width="1.2"/>
-<path d="M14 94 h12 M40 97 h14 M70 94 h12 M92 97 h12" stroke="#c9e3ef" stroke-width="1.1"/>
-<path d="M4 88 Q60 82 116 88" stroke="#e6dcc4" stroke-width="2.2" fill="none"/>
+<path d="M4 104 V92 H116 V104 Z" fill="#7cc4d4" stroke="#4f97a8" stroke-width="1"/>
+<path d="M14 97 h12 M44 99 h14 M78 97 h14" stroke="#c8ecf3" stroke-width="1"/>
 <rect x="6" y="104" width="108" height="6" rx="3" fill="#cfc6b3"/>
 </svg>

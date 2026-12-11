@@ -1,17 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><title>Cataratas del Iguazú</title>
-<!-- jungle rim -->
-<path d="M4 46 Q14 34 26 40 Q36 30 48 38 Q60 30 72 38 Q84 30 96 38 Q108 32 116 42 V56 H4 Z" fill="#4f8a4a" stroke="#356634" stroke-width="1.2"/>
-<g fill="#62a057"><circle cx="16" cy="44" r="6"/><circle cx="40" cy="42" r="7"/><circle cx="66" cy="42" r="6"/><circle cx="92" cy="42" r="7"/><circle cx="108" cy="46" r="5"/></g>
-<!-- cliff (horseshoe: Garganta del Diablo) -->
-<path d="M4 56 H116 V70 Q90 64 60 66 Q30 64 4 70 Z" fill="#8b6b4e" stroke="#5f4630" stroke-width="1.2"/>
-<!-- falling water curtains -->
-<g fill="#e9f3f8" stroke="#a8cbdc" stroke-width="0.8">
-<path d="M8 56 H24 L23 92 H9 Z M30 56 H44 L45 94 H31 Z M50 56 H70 L72 96 H48 Z M76 56 H90 L89 94 H75 Z M96 56 H112 L111 92 H97 Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><title>Garganta del Diablo (Iguazú)</title>
+<!-- jungle behind -->
+<path d="M4 40 Q12 30 22 34 Q30 26 40 30 Q50 24 60 28 Q70 24 80 30 Q90 26 98 34 Q108 30 116 38 V52 H4 Z" fill="#4f8a43"/>
+<g fill="#62a055"><circle cx="12" cy="38" r="6"/><circle cx="28" cy="33" r="6"/><circle cx="92" cy="33" r="6"/><circle cx="108" cy="38" r="6"/></g>
+<!-- U-shaped throat: left wall, back wall, right wall (rock rims on top) -->
+<!-- back curtain -->
+<path d="M34 48 Q60 44 86 48 L84 80 Q60 78 36 80 Z" fill="#e9f2f4"/>
+<!-- left side curtain (closer, larger) -->
+<path d="M4 50 L34 48 L36 80 L4 94 Z" fill="#f4f8f9"/>
+<!-- right side curtain -->
+<path d="M86 48 L116 50 V94 L84 80 Z" fill="#dfeaee"/>
+<!-- cascade streaks -->
+<g stroke="#b4cdd6" stroke-width="1.2">
+<path d="M10 52 V90 M16 51 V88 M22 50 V85 M28 49 V83 M40 48 V79 M46 47 V79 M52 46.5 V78 M58 46 V78 M64 46 V78 M70 46.5 V78 M76 47 V79 M82 48 V79 M92 49 V83 M98 50 V85 M104 51 V88 M110 52 V90"/>
 </g>
-<g stroke="#bcd8e6" stroke-width="0.8"><path d="M13 60 V90 M18 60 V90 M35 60 V92 M40 60 V92 M55 60 V94 M60 60 V95 M65 60 V94 M80 60 V92 M85 60 V92 M101 60 V90 M106 60 V90"/></g>
-<!-- river + mist -->
-<rect x="4" y="90" width="112" height="14" fill="#8a9b7a"/>
-<g fill="#ffffff" opacity="0.85"><ellipse cx="60" cy="92" rx="18" ry="5"/><ellipse cx="22" cy="92" rx="12" ry="4"/><ellipse cx="96" cy="92" rx="12" ry="4"/></g>
-<path d="M14 99 h12 M44 101 h14 M78 99 h14" stroke="#b6c3a6" stroke-width="1"/>
+<!-- rock rims at the lip -->
+<path d="M4 50 L34 48 Q60 44 86 48 L116 50 V53 L86 51 Q60 47 34 51 L4 53 Z" fill="#7a6a52"/>
+<!-- tan river water above the lip -->
+<path d="M4 50 L34 48 Q60 44 86 48 L116 50 V46 Q60 38 4 46 Z" fill="#b9a277"/>
+<!-- mist plume rising from the throat -->
+<g fill="#ffffff">
+<ellipse cx="60" cy="80" rx="30" ry="8"/><ellipse cx="52" cy="70" rx="12" ry="8" opacity=".85"/><ellipse cx="68" cy="66" rx="12" ry="9" opacity=".8"/><ellipse cx="58" cy="56" rx="10" ry="7" opacity=".6"/><ellipse cx="66" cy="44" rx="9" ry="6" opacity=".45"/>
+</g>
+<!-- pool -->
+<path d="M4 94 L36 80 Q60 78 84 80 L116 94 V104 H4 Z" fill="#a8946a"/>
+<path d="M30 92 Q60 86 90 92" stroke="#e9f2f4" stroke-width="2" fill="none" opacity=".8"/>
+<!-- the walkway (pasarela) out to the viewpoint -->
+<path d="M6 104 L34 88 H42 L16 104 Z" fill="#8a8f96" stroke="#5c6168" stroke-width="0.8"/>
+<path d="M34 88 V84 H42 V88" fill="none" stroke="#5c6168" stroke-width="0.9"/>
+<path d="M8 101 L35 86 M15 104 L41 89" stroke="#5c6168" stroke-width="0.7"/>
 <rect x="6" y="104" width="108" height="6" rx="3" fill="#cfc6b3"/>
 </svg>

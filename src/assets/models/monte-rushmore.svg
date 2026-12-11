@@ -1,23 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><title>Monte Rushmore</title>
-<!-- granite cliff -->
-<path d="M4 104 V58 Q10 40 22 30 Q40 18 60 20 Q84 18 100 30 Q112 42 116 58 V104 Z" fill="#c4bdb2" stroke="#857d72" stroke-width="1.3" stroke-linejoin="round"/>
-<!-- talus slope -->
-<path d="M4 104 V88 Q30 80 60 84 Q90 80 116 88 V104 Z" fill="#b0a898"/>
-<!-- pine trees -->
-<g fill="#4f7a4a"><path d="M8 104 L12 90 L16 104 Z M16 104 L20 94 L24 104 Z M96 104 L100 92 L104 104 Z M104 104 L108 88 L112 104 Z"/></g>
-<!-- four faces -->
-<g fill="#d9d3c9" stroke="#857d72" stroke-width="1.1" stroke-linejoin="round">
-<path d="M14 72 Q12 50 22 42 Q32 38 36 48 Q38 62 32 74 Q22 80 14 72 Z"/>
-<path d="M38 70 Q34 44 46 36 Q58 32 62 44 Q64 60 56 72 Q46 78 38 70 Z"/>
-<path d="M64 62 Q62 46 70 42 Q78 40 80 50 Q81 60 76 66 Q70 70 64 62 Z"/>
-<path d="M84 74 Q80 48 92 40 Q104 38 106 52 Q107 66 100 76 Q90 82 84 74 Z"/>
+<!-- granite outcrop with jagged ridge -->
+<path d="M4 104 V54 L8 44 L14 40 L18 30 L26 24 L34 26 L40 20 L52 22 L58 28 L66 26 L74 32 L84 28 L92 30 L100 26 L108 34 L112 46 L116 52 V104 Z" fill="#c9c2b6" stroke="#857d72" stroke-width="1.2" stroke-linejoin="round"/>
+<!-- rock cracks/shading -->
+<path d="M62 30 L64 46 L60 60 M78 34 L80 50 M108 40 L104 58 L108 72 M10 50 L12 68" stroke="#a39b8e" stroke-width="1" fill="none"/>
+<path d="M76 40 Q72 54 76 70 L82 72 Q80 56 82 40 Z" fill="#a8a093" opacity=".7"/>
+<!-- talus and pines -->
+<path d="M4 104 V86 Q20 80 34 86 Q50 82 66 86 Q86 80 116 86 V104 Z" fill="#b3aa9b"/>
+<g fill="#3f6a45">
+<path d="M6 104 L10 88 L14 104 Z M13 104 L17 92 L21 104 Z M26 104 L29 94 L32 104 Z M44 104 L47 95 L50 104 Z M62 104 L65 93 L68 104 Z M84 104 L88 90 L92 104 Z M93 104 L97 94 L101 104 Z M104 104 L108 88 L112 104 Z"/>
 </g>
-<!-- features -->
-<g stroke="#6f675d" stroke-width="1" fill="none" stroke-linecap="round">
-<path d="M19 54 h4 M28 54 h4 M24 56 v7 M21 67 q4 2 8 0"/>
-<path d="M43 50 h5 M53 50 h5 M50 52 v8 M46 64 q4 2 8 0"/>
-<path d="M68 51 h3 M74 51 h3 M72 53 v5 M70 61 q2 1.5 5 0"/>
-<path d="M89 54 h4 M98 54 h4 M95 56 v8 M91 68 q4 2 8 0"/>
+<!-- Washington (front left, largest, with coat collar) -->
+<path d="M14 84 Q16 76 22 74 L34 74 Q42 76 44 84 Z" fill="#d6cfc3" stroke="#857d72" stroke-width="0.9"/>
+<path d="M16 52 Q15 36 26 32 Q38 30 41 42 Q43 54 40 64 Q36 75 28 76 Q19 74 17 64 Z" fill="#e3ddd2"/>
+<path d="M30 33 Q40 34 41 44 Q42 56 39 65 Q36 74 29 76 Q34 64 33 52 Q32 40 30 33 Z" fill="#c2baad"/>
+<path d="M17 44 Q18 34 27 32 Q22 34 20 42 Z" fill="#c2baad"/>
+<!-- Jefferson (head tilted, behind Washington) -->
+<path d="M42 50 Q42 38 50 34 Q60 32 62 42 Q63 52 60 60 Q56 68 50 68 Q44 64 43 56 Z" fill="#ddd6ca"/>
+<path d="M54 34 Q62 36 62 44 Q63 54 59 61 Q56 67 51 68 Q57 58 56 48 Q56 40 54 34 Z" fill="#bdb5a8"/>
+<!-- Roosevelt (recessed, between Jefferson and Lincoln) -->
+<path d="M64 50 Q64 42 70 40 Q77 40 78 48 Q78 58 75 64 Q71 69 67 66 Q64 60 64 54 Z" fill="#cbc4b8"/>
+<path d="M66 54 Q70 56 75 54" stroke="#8a8275" stroke-width="1.4" fill="none"/>
+<!-- Lincoln (right, bearded) -->
+<path d="M84 48 Q84 34 94 32 Q104 32 106 44 Q107 56 104 66 Q100 76 94 77 Q87 75 86 66 Q84 58 84 48 Z" fill="#e0d9ce"/>
+<path d="M98 33 Q106 36 106 46 Q107 58 103 67 Q99 76 94 77 Q100 64 100 52 Q100 40 98 33 Z" fill="#c2baad"/>
+<path d="M87 64 Q90 76 95 77 Q101 76 103 66 Q99 70 95 70 Q90 70 87 64 Z" fill="#b5ad9f"/>
+<!-- facial features: brows, eye sockets, noses, mouths -->
+<g fill="#857d72">
+<ellipse cx="23" cy="49" rx="2.6" ry="1.8"/><ellipse cx="33" cy="49" rx="2.6" ry="1.8"/>
+<ellipse cx="48" cy="46" rx="2.1" ry="1.5"/><ellipse cx="56" cy="45.5" rx="2.1" ry="1.5"/>
+<ellipse cx="68" cy="49" rx="1.7" ry="1.3"/><ellipse cx="74.5" cy="49" rx="1.7" ry="1.3"/>
+<ellipse cx="90" cy="48" rx="2.3" ry="1.7"/><ellipse cx="99" cy="48" rx="2.3" ry="1.7"/>
+</g>
+<g stroke="#7a7266" stroke-width="1" fill="none" stroke-linecap="round">
+<path d="M20 46 Q23 44 26 45.5 M30 45.5 Q33 44 36 46"/>
+<path d="M28 50 L27 59 Q28 60.5 30 60"/><path d="M24 66 Q28 68 33 66"/>
+<path d="M52 47 L51.5 55 Q52.5 56 54 55.5"/><path d="M49 61 Q52.5 62.5 56 60.5"/>
+<path d="M71 50 L70.8 55"/>
+<path d="M87 45 Q90 43 93 44.5 M96 44.5 Q99 43 102 45"/>
+<path d="M95 49 L94.5 58 Q95.5 59.5 97 59"/><path d="M91 64 Q95 65.5 99 63.5"/>
 </g>
 <rect x="6" y="104" width="108" height="6" rx="3" fill="#cfc6b3"/>
 </svg>

@@ -1,23 +1,109 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><title>Coliseo</title>
-<g stroke="#8a7350" stroke-width="1.5" stroke-linejoin="round">
-<!-- outer wall: full height on the left, ruined (stepped) on the right -->
-<path d="M6 104 V40 Q30 32 62 32 Q78 32 84 34 V46 L92 48 V60 L100 62 V76 L108 78 V104 Z" fill="#e4cfa4"/>
-<!-- inner ring seen through the broken side -->
-<path d="M84 46 Q98 50 108 58 V78 L100 76 V62 L92 60 V48 Z" fill="#cdb489"/>
-<!-- attic band -->
-<path d="M6 40 Q30 32 62 32 Q78 32 84 34 V42 Q74 40 62 40 Q30 40 6 48 Z" fill="#d8c193"/>
+<defs><clipPath id="col-c"><path d="M6 104 V24 H64 L68 28 L71 36 L77 40 L80 50 L86 54 L89 64 L95 68 L98 78 H114 V104 Z"/></clipPath></defs>
+<path d="M60 44 H114 V104 H60 Z" fill="#c9b48e"/>
+<path d="M60 44 H114 V48 H60 Z" fill="#b59f78"/>
+<path d="M74.6 66 V55.5 A3.5 3.5 0 0 1 81.6 55.5 V66 Z" fill="#7a6650"/>
+<path d="M74.6 86 V73.5 A3.5 3.5 0 0 1 81.6 73.5 V86 Z" fill="#7a6650"/>
+<path d="M87 66 V55.1 A3.1 3.1 0 0 1 93.3 55.1 V66 Z" fill="#7a6650"/>
+<path d="M87 86 V73.1 A3.1 3.1 0 0 1 93.3 73.1 V86 Z" fill="#7a6650"/>
+<path d="M97.9 66 V54.5 A2.5 2.5 0 0 1 103 54.5 V66 Z" fill="#7a6650"/>
+<path d="M97.9 86 V72.5 A2.5 2.5 0 0 1 103 72.5 V86 Z" fill="#7a6650"/>
+<path d="M106.6 66 V53.8 A1.8 1.8 0 0 1 110.2 53.8 V66 Z" fill="#7a6650"/>
+<path d="M106.6 86 V71.8 A1.8 1.8 0 0 1 110.2 71.8 V86 Z" fill="#7a6650"/>
+<path d="M112.6 66 V53 A1 1 0 0 1 114.5 53 V66 Z" fill="#7a6650"/>
+<path d="M112.6 86 V71 A1 1 0 0 1 114.5 71 V86 Z" fill="#7a6650"/>
+<path d="M60 68 H114 M60 88 H114" stroke="#a48d68" stroke-width="1"/>
+<g clip-path="url(#col-c)">
+<rect x="6" y="24" width="108" height="80" fill="#e2cfa6"/>
+<path d="M5.4 103 V83.7 A1.2 1.2 0 0 1 7.9 83.7 V103 Z" fill="#5e4c3a"/>
+<path d="M5.4 79 V63.7 A1.2 1.2 0 0 1 7.9 63.7 V79 Z" fill="#5e4c3a"/>
+<path d="M5.4 59 V45.7 A1.2 1.2 0 0 1 7.9 45.7 V59 Z" fill="#5e4c3a"/>
+<rect x="6" y="30" width="1.2" height="5" fill="#6d5a45"/>
+<line x1="4.6" y1="80" x2="4.6" y2="104" stroke="#b9a17a" stroke-width="0.5"/>
+<line x1="4.6" y1="60" x2="4.6" y2="80" stroke="#b9a17a" stroke-width="0.5"/>
+<line x1="4.6" y1="42" x2="4.6" y2="60" stroke="#b9a17a" stroke-width="0.5"/>
+<line x1="4.6" y1="24" x2="4.6" y2="42" stroke="#b9a17a" stroke-width="0.5"/>
+<path d="M10 103 V84.8 A2.3 2.3 0 0 1 14.6 84.8 V103 Z" fill="#5e4c3a"/>
+<path d="M10 79 V64.8 A2.3 2.3 0 0 1 14.6 64.8 V79 Z" fill="#5e4c3a"/>
+<path d="M10 59 V46.8 A2.3 2.3 0 0 1 14.6 46.8 V59 Z" fill="#5e4c3a"/>
+<line x1="8.6" y1="80" x2="8.6" y2="104" stroke="#b9a17a" stroke-width="0.9"/>
+<line x1="8.6" y1="60" x2="8.6" y2="80" stroke="#b9a17a" stroke-width="0.9"/>
+<line x1="8.6" y1="42" x2="8.6" y2="60" stroke="#b9a17a" stroke-width="0.9"/>
+<line x1="8.6" y1="24" x2="8.6" y2="42" stroke="#b9a17a" stroke-width="0.9"/>
+<path d="M18 103 V85.7 A3.2 3.2 0 0 1 24.4 85.7 V103 Z" fill="#5e4c3a"/>
+<path d="M18 79 V65.7 A3.2 3.2 0 0 1 24.4 65.7 V79 Z" fill="#5e4c3a"/>
+<path d="M18 59 V47.7 A3.2 3.2 0 0 1 24.4 47.7 V59 Z" fill="#5e4c3a"/>
+<rect x="19.6" y="30" width="3.1" height="5" fill="#6d5a45"/>
+<line x1="16" y1="80" x2="16" y2="104" stroke="#b9a17a" stroke-width="1.2"/>
+<line x1="16" y1="60" x2="16" y2="80" stroke="#b9a17a" stroke-width="1.2"/>
+<line x1="16" y1="42" x2="16" y2="60" stroke="#b9a17a" stroke-width="1.2"/>
+<line x1="16" y1="24" x2="16" y2="42" stroke="#b9a17a" stroke-width="1.2"/>
+<path d="M28.7 103 V86.4 A3.9 3.9 0 0 1 36.5 86.4 V103 Z" fill="#5e4c3a"/>
+<path d="M28.7 79 V66.4 A3.9 3.9 0 0 1 36.5 66.4 V79 Z" fill="#5e4c3a"/>
+<path d="M28.7 59 V48.4 A3.9 3.9 0 0 1 36.5 48.4 V59 Z" fill="#5e4c3a"/>
+<line x1="26.3" y1="80" x2="26.3" y2="104" stroke="#b9a17a" stroke-width="1.5"/>
+<line x1="26.3" y1="60" x2="26.3" y2="80" stroke="#b9a17a" stroke-width="1.5"/>
+<line x1="26.3" y1="42" x2="26.3" y2="60" stroke="#b9a17a" stroke-width="1.5"/>
+<line x1="26.3" y1="24" x2="26.3" y2="42" stroke="#b9a17a" stroke-width="1.5"/>
+<path d="M41.5 103 V86.8 A4.3 4.3 0 0 1 50.1 86.8 V103 Z" fill="#5e4c3a"/>
+<path d="M41.5 79 V66.8 A4.3 4.3 0 0 1 50.1 66.8 V79 Z" fill="#5e4c3a"/>
+<path d="M41.5 59 V48.8 A4.3 4.3 0 0 1 50.1 48.8 V59 Z" fill="#5e4c3a"/>
+<rect x="43.7" y="30" width="4.2" height="5" fill="#6d5a45"/>
+<line x1="38.9" y1="80" x2="38.9" y2="104" stroke="#b9a17a" stroke-width="1.7"/>
+<line x1="38.9" y1="60" x2="38.9" y2="80" stroke="#b9a17a" stroke-width="1.7"/>
+<line x1="38.9" y1="42" x2="38.9" y2="60" stroke="#b9a17a" stroke-width="1.7"/>
+<line x1="38.9" y1="24" x2="38.9" y2="42" stroke="#b9a17a" stroke-width="1.7"/>
+<path d="M55.5 103 V87 A4.5 4.5 0 0 1 64.5 87 V103 Z" fill="#5e4c3a"/>
+<path d="M55.5 79 V67 A4.5 4.5 0 0 1 64.5 67 V79 Z" fill="#5e4c3a"/>
+<path d="M55.5 59 V49 A4.5 4.5 0 0 1 64.5 49 V59 Z" fill="#5e4c3a"/>
+<line x1="52.8" y1="80" x2="52.8" y2="104" stroke="#b9a17a" stroke-width="1.7"/>
+<line x1="52.8" y1="60" x2="52.8" y2="80" stroke="#b9a17a" stroke-width="1.7"/>
+<line x1="52.8" y1="42" x2="52.8" y2="60" stroke="#b9a17a" stroke-width="1.7"/>
+<line x1="52.8" y1="24" x2="52.8" y2="42" stroke="#b9a17a" stroke-width="1.7"/>
+<path d="M69.9 103 V86.8 A4.3 4.3 0 0 1 78.5 86.8 V103 Z" fill="#5e4c3a"/>
+<path d="M69.9 79 V66.8 A4.3 4.3 0 0 1 78.5 66.8 V79 Z" fill="#5e4c3a"/>
+<path d="M69.9 59 V48.8 A4.3 4.3 0 0 1 78.5 48.8 V59 Z" fill="#5e4c3a"/>
+<rect x="72.1" y="30" width="4.2" height="5" fill="#6d5a45"/>
+<line x1="67.2" y1="80" x2="67.2" y2="104" stroke="#b9a17a" stroke-width="1.7"/>
+<line x1="67.2" y1="60" x2="67.2" y2="80" stroke="#b9a17a" stroke-width="1.7"/>
+<line x1="67.2" y1="42" x2="67.2" y2="60" stroke="#b9a17a" stroke-width="1.7"/>
+<line x1="67.2" y1="24" x2="67.2" y2="42" stroke="#b9a17a" stroke-width="1.7"/>
+<path d="M83.5 103 V86.4 A3.9 3.9 0 0 1 91.3 86.4 V103 Z" fill="#5e4c3a"/>
+<path d="M83.5 79 V66.4 A3.9 3.9 0 0 1 91.3 66.4 V79 Z" fill="#5e4c3a"/>
+<path d="M83.5 59 V48.4 A3.9 3.9 0 0 1 91.3 48.4 V59 Z" fill="#5e4c3a"/>
+<line x1="81.1" y1="80" x2="81.1" y2="104" stroke="#b9a17a" stroke-width="1.5"/>
+<line x1="81.1" y1="60" x2="81.1" y2="80" stroke="#b9a17a" stroke-width="1.5"/>
+<line x1="81.1" y1="42" x2="81.1" y2="60" stroke="#b9a17a" stroke-width="1.5"/>
+<line x1="81.1" y1="24" x2="81.1" y2="42" stroke="#b9a17a" stroke-width="1.5"/>
+<path d="M95.6 103 V85.7 A3.2 3.2 0 0 1 102 85.7 V103 Z" fill="#5e4c3a"/>
+<path d="M95.6 79 V65.7 A3.2 3.2 0 0 1 102 65.7 V79 Z" fill="#5e4c3a"/>
+<path d="M95.6 59 V47.7 A3.2 3.2 0 0 1 102 47.7 V59 Z" fill="#5e4c3a"/>
+<rect x="97.3" y="30" width="3.1" height="5" fill="#6d5a45"/>
+<line x1="93.7" y1="80" x2="93.7" y2="104" stroke="#b9a17a" stroke-width="1.2"/>
+<line x1="93.7" y1="60" x2="93.7" y2="80" stroke="#b9a17a" stroke-width="1.2"/>
+<line x1="93.7" y1="42" x2="93.7" y2="60" stroke="#b9a17a" stroke-width="1.2"/>
+<line x1="93.7" y1="24" x2="93.7" y2="42" stroke="#b9a17a" stroke-width="1.2"/>
+<path d="M105.4 103 V84.8 A2.3 2.3 0 0 1 110 84.8 V103 Z" fill="#5e4c3a"/>
+<path d="M105.4 79 V64.8 A2.3 2.3 0 0 1 110 64.8 V79 Z" fill="#5e4c3a"/>
+<path d="M105.4 59 V46.8 A2.3 2.3 0 0 1 110 46.8 V59 Z" fill="#5e4c3a"/>
+<line x1="104" y1="80" x2="104" y2="104" stroke="#b9a17a" stroke-width="0.9"/>
+<line x1="104" y1="60" x2="104" y2="80" stroke="#b9a17a" stroke-width="0.9"/>
+<line x1="104" y1="42" x2="104" y2="60" stroke="#b9a17a" stroke-width="0.9"/>
+<line x1="104" y1="24" x2="104" y2="42" stroke="#b9a17a" stroke-width="0.9"/>
+<path d="M112.1 103 V83.7 A1.2 1.2 0 0 1 114.6 83.7 V103 Z" fill="#5e4c3a"/>
+<path d="M112.1 79 V63.7 A1.2 1.2 0 0 1 114.6 63.7 V79 Z" fill="#5e4c3a"/>
+<path d="M112.1 59 V45.7 A1.2 1.2 0 0 1 114.6 45.7 V59 Z" fill="#5e4c3a"/>
+<rect x="112.8" y="30" width="1.2" height="5" fill="#6d5a45"/>
+<line x1="111.4" y1="80" x2="111.4" y2="104" stroke="#b9a17a" stroke-width="0.5"/>
+<line x1="111.4" y1="60" x2="111.4" y2="80" stroke="#b9a17a" stroke-width="0.5"/>
+<line x1="111.4" y1="42" x2="111.4" y2="60" stroke="#b9a17a" stroke-width="0.5"/>
+<line x1="111.4" y1="24" x2="111.4" y2="42" stroke="#b9a17a" stroke-width="0.5"/>
+<rect x="6" y="24" width="108" height="2.4" fill="#c7b088"/>
+<rect x="6" y="42" width="108" height="2.4" fill="#c7b088"/>
+<rect x="6" y="60" width="108" height="2.4" fill="#c7b088"/>
+<rect x="6" y="80" width="108" height="2.4" fill="#c7b088"/>
+<rect x="6" y="24" width="10" height="80" fill="#8a7454" opacity=".25"/><rect x="104" y="24" width="10" height="80" fill="#8a7454" opacity=".25"/>
 </g>
-<!-- storey cornices -->
-<path d="M6 60 Q40 54 92 58 M6 80 Q50 75 100 78" stroke="#8a7350" stroke-width="1.5" fill="none"/>
-<!-- arches: three storeys -->
-<g fill="#5e4a32">
-<path d="M10 101 V91 A3.5 3.5 0 0 1 17 91 V101 Z M22 101 V91 A3.5 3.5 0 0 1 29 91 V101 Z M34 101 V91 A3.5 3.5 0 0 1 41 91 V101 Z M46 101 V91 A3.5 3.5 0 0 1 53 91 V101 Z M58 101 V91 A3.5 3.5 0 0 1 65 91 V101 Z M70 101 V91 A3.5 3.5 0 0 1 77 91 V101 Z M82 101 V91 A3.5 3.5 0 0 1 89 91 V101 Z M94 101 V91 A3.5 3.5 0 0 1 101 91 V101 Z"/>
-<path d="M10 77 V69 A3.5 3.5 0 0 1 17 69 V77 Z M22 76 V68 A3.5 3.5 0 0 1 29 68 V76 Z M34 75.5 V67.5 A3.5 3.5 0 0 1 41 67.5 V75.5 Z M46 75 V67 A3.5 3.5 0 0 1 53 67 V75 Z M58 75 V67 A3.5 3.5 0 0 1 65 67 V75 Z M70 75.5 V67.5 A3.5 3.5 0 0 1 77 67.5 V75.5 Z M82 76 V68 A3.5 3.5 0 0 1 89 68 V76 Z"/>
-<path d="M10 57 V50 A3.5 3.5 0 0 1 17 50 V57 Z M22 55 V48 A3.5 3.5 0 0 1 29 48 V55 Z M34 54 V47 A3.5 3.5 0 0 1 41 47 V54 Z M46 53.5 V46.5 A3.5 3.5 0 0 1 53 46.5 V53.5 Z M58 53.5 V46.5 A3.5 3.5 0 0 1 65 46.5 V53.5 Z M70 54 V47 A3.5 3.5 0 0 1 77 47 V54 Z"/>
-</g>
-<!-- attic windows -->
-<g fill="#8a7350"><rect x="14" y="40" width="4" height="3"/><rect x="30" y="37" width="4" height="3"/><rect x="46" y="35" width="4" height="3"/><rect x="62" y="35" width="4" height="3"/><rect x="76" y="36" width="4" height="3"/></g>
-<!-- inner arches on the ruined side -->
-<g fill="#7a6444"><path d="M95 72 V66 A2 2 0 0 1 99 66 V72 Z M102 75 V69 A2 2 0 0 1 106 69 V75 Z M88 58 V53 A2 2 0 0 1 92 53 V58 Z"/></g>
+<path d="M6 104 V24 H64 L68 28 L71 36 L77 40 L80 50 L86 54 L89 64 L95 68 L98 78 H114 V104 Z" fill="none" stroke="#7d6a4f" stroke-width="1.2" stroke-linejoin="round"/>
 <rect x="6" y="104" width="108" height="6" rx="3" fill="#cfc6b3"/>
 </svg>

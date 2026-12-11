@@ -1,19 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><title>Machu Picchu</title>
-<!-- Huayna Picchu peak -->
-<path d="M58 104 Q66 60 78 30 Q84 14 90 12 Q96 16 100 34 Q108 64 118 104 Z" fill="#5f8a55" stroke="#3f6438" stroke-width="1.3" stroke-linejoin="round"/>
-<path d="M82 30 Q88 40 86 56 M94 30 Q98 46 104 70" stroke="#3f6438" stroke-width="0.9" fill="none"/>
-<!-- far mountain -->
-<path d="M2 80 Q14 56 30 50 Q42 48 54 64 L58 80 Z" fill="#8aa6b8" stroke="#6a8597" stroke-width="1"/>
-<!-- grassy ridge with terraces -->
-<path d="M2 104 V84 Q20 74 40 74 Q62 72 80 80 Q96 86 116 90 V104 Z" fill="#8fbf6e" stroke="#5e8e45" stroke-width="1.2"/>
-<g stroke="#c9b48a" stroke-width="1.6" fill="none"><path d="M6 96 Q20 88 34 88 M8 100 Q22 93 38 93 M84 92 Q96 94 112 98 M86 97 Q98 99 112 102"/></g>
-<!-- stone ruins (roofless houses with gables) -->
-<g fill="#cfc4ad" stroke="#857a62" stroke-width="1" stroke-linejoin="round">
-<path d="M30 84 V76 L34 72 L38 76 V84 Z M40 84 V77 H50 V84 Z M52 84 V75 L56 71 L60 75 V84 Z M62 85 V78 H72 V85 Z"/>
-<path d="M44 92 V86 H56 V92 Z M58 93 V87 L62 84 L66 87 V93 Z M68 93 V88 H78 V93 Z"/>
+<!-- distant Andes -->
+<path d="M4 70 L16 50 L26 58 L38 40 L50 54 L58 46 L66 56 V80 H4 Z M80 52 L92 38 L104 50 L112 44 L116 48 V80 H80 Z" fill="#9fb1c2" stroke="#7a8ea2" stroke-width="1" stroke-linejoin="round"/>
+<!-- Huayna Picchu: steep sugarloaf peak -->
+<path d="M50 84 Q56 70 62 52 Q66 34 74 22 Q78 18 81 22 Q86 32 88 46 Q92 62 100 74 Q106 82 112 86 Z" fill="#4f7d45" stroke="#355a2f" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M76 24 Q73 36 74 50 M82 30 Q86 46 92 60 M68 44 Q64 58 62 70" stroke="#3c6534" stroke-width="1.1" fill="none"/>
+<path d="M78 21 Q80 26 79 34 Q83 28 81 22 Z" fill="#8a8a7a"/>
+<!-- the ridge with the citadel -->
+<path d="M4 104 V86 Q14 78 30 76 Q52 74 72 78 Q94 80 116 88 V104 Z" fill="#7aa85e" stroke="#4d7a3e" stroke-width="1.2"/>
+<!-- agricultural terraces (left slope) -->
+<g stroke="#4d7a3e" stroke-width="1" fill="none">
+<path d="M6 90 Q16 84 28 83 M6 95 Q18 89 30 88 M6 100 Q18 94 32 93 M8 104 Q20 99 34 98"/>
 </g>
-<g fill="#6e644f"><rect x="33" y="78" width="2" height="3"/><rect x="44" y="79" width="2" height="3"/><rect x="55" y="77" width="2" height="3"/><rect x="66" y="80" width="2" height="3"/><rect x="49" y="88" width="2" height="2.5"/><rect x="71" y="89" width="2" height="2.5"/></g>
-<!-- clouds -->
-<g fill="#ffffff" opacity="0.9"><ellipse cx="22" cy="42" rx="12" ry="4"/><ellipse cx="106" cy="50" rx="10" ry="3.5"/></g>
+<g stroke="#a8a294" stroke-width="1.1" fill="none">
+<path d="M6 88.5 Q16 82.5 28 81.5 M6 93.5 Q18 87.5 30 86.5 M6 98.5 Q18 92.5 32 91.5"/>
+</g>
+<!-- stone ruins: roofless houses with gable walls -->
+<g fill="#b9b2a2" stroke="#7d7667" stroke-width="0.9" stroke-linejoin="round">
+<path d="M36 84 V78 L40 74 L44 78 V84 Z"/><path d="M46 84 V79 H58 V84 Z"/>
+<path d="M60 86 V79 L64 75 L68 79 V86 Z"/><path d="M70 87 V81 H84 V87 Z"/>
+<path d="M44 92 V86 L48 82 L52 86 V92 Z"/><path d="M54 93 V87 H68 V93 Z"/>
+<path d="M72 94 V88 L76 84 L80 88 V94 Z"/><path d="M82 95 V89 H96 V95 Z"/>
+<path d="M38 99 V94 H50 V99 Z"/><path d="M60 100 V95 L64 91 L68 95 V100 Z"/><path d="M86 101 V96 H100 V101 Z"/>
+</g>
+<g fill="#6d6758"><rect x="39" y="79" width="2" height="3"/><rect x="63" y="80" width="2" height="3"/><rect x="47" y="87" width="2" height="3"/><rect x="75" y="89" width="2" height="3"/><rect x="63" y="96" width="2" height="3"/></g>
+<!-- main plaza -->
+<path d="M52 98 Q60 96 76 97 L78 100 Q62 101 52 101 Z" fill="#9bc77c"/>
 <rect x="6" y="104" width="108" height="6" rx="3" fill="#cfc6b3"/>
 </svg>

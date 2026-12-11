@@ -1,22 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><title>Ciudad Prohibida</title>
-<!-- marble terraces -->
-<g fill="#f1eee6" stroke="#a39d90" stroke-width="1.2"><rect x="10" y="92" width="100" height="12"/><rect x="16" y="84" width="88" height="8"/></g>
-<g stroke="#c7c1b4" stroke-width="0.8"><path d="M14 92 V104 M22 92 V104 M30 92 V104 M90 92 V104 M98 92 V104 M106 92 V104 M20 84 V92 M100 84 V92"/></g>
-<path d="M52 104 V84 H68 V104" fill="#e6e1d6" stroke="#a39d90" stroke-width="1"/>
-<!-- red hall -->
-<rect x="22" y="56" width="76" height="28" fill="#b8352b" stroke="#7d1f18" stroke-width="1.2"/>
-<g fill="#e3b14a" stroke="#9a7420" stroke-width="0.6"><rect x="26" y="60" width="8" height="20"/><rect x="38" y="60" width="8" height="20"/><rect x="50" y="60" width="8" height="20"/><rect x="62" y="60" width="8" height="20"/><rect x="74" y="60" width="8" height="20"/><rect x="86" y="60" width="8" height="20"/></g>
-<g stroke="#9a7420" stroke-width="0.5"><path d="M26 66 H34 M38 66 H46 M50 66 H58 M62 66 H70 M74 66 H82 M86 66 H94 M26 72 H34 M38 72 H46 M50 72 H58 M62 72 H70 M74 72 H82 M86 72 H94"/></g>
-<!-- painted eaves -->
-<rect x="20" y="52" width="80" height="4" fill="#2f6b6b" stroke="#1f4a4a" stroke-width="0.8"/>
-<!-- double hip roof with upturned eaves, golden tiles -->
-<g fill="#e2b13f" stroke="#a47a1d" stroke-width="1.2" stroke-linejoin="round">
-<path d="M8 54 Q18 50 26 44 H94 Q102 50 112 54 Q100 52 94 52 H26 Q20 52 8 54 Z"/>
-<path d="M30 44 V40 H90 V44 Z" fill="#b8352b" stroke="#7d1f18"/>
-<path d="M18 40 Q28 36 36 26 H84 Q92 36 102 40 Q92 38 86 38 H34 Q28 38 18 40 Z"/>
+<!-- three-tier white marble terrace with balustrades -->
+<path d="M4 104 V96 H116 V104 Z" fill="#efede6" stroke="#9c988c" stroke-width="1"/>
+<path d="M10 96 V89 H110 V96 Z" fill="#f4f2ec" stroke="#9c988c" stroke-width="1"/>
+<path d="M16 89 V82 H104 V89 Z" fill="#efede6" stroke="#9c988c" stroke-width="1"/>
+<g stroke="#b9b5a9" stroke-width="0.7"><path d="M8 98 H112 M13 91 H107 M19 84 H101"/><path d="M14 96 V98 M24 96 V98 M34 96 V98 M86 96 V98 M96 96 V98 M106 96 V98 M20 89 V91 M30 89 V91 M90 89 V91 M100 89 V91"/></g>
+<!-- central ramp/stair -->
+<path d="M52 104 V82 H68 V104 Z" fill="#e2dfd6" stroke="#9c988c" stroke-width="0.8"/>
+<path d="M56 84 H64 V102 H56 Z" fill="#d6d2c6"/>
+<!-- hall body: red columns and lattice doors -->
+<rect x="22" y="56" width="76" height="26" fill="#b8342a" stroke="#7d2019" stroke-width="1"/>
+<g fill="#d9a441" stroke="#9b7426" stroke-width="0.5">
+<rect x="27" y="62" width="8" height="20"/><rect x="38" y="62" width="8" height="20"/><rect x="49" y="62" width="9" height="20"/><rect x="62" y="62" width="9" height="20"/><rect x="74" y="62" width="8" height="20"/><rect x="85" y="62" width="8" height="20"/>
 </g>
-<path d="M36 26 H84" stroke="#a47a1d" stroke-width="2"/>
-<g stroke="#c6952a" stroke-width="0.6"><path d="M40 28 L36 37 M48 28 L46 37 M56 28 L55 37 M64 28 L65 37 M72 28 L74 37 M80 28 L84 37"/></g>
-<path d="M34 26 l-3 -3 M86 26 l3 -3" stroke="#a47a1d" stroke-width="1.4" stroke-linecap="round"/>
+<g stroke="#9b7426" stroke-width="0.5"><path d="M27 68 H93 M27 74 H93"/></g>
+<!-- painted bracket band (blue-green) -->
+<rect x="20" y="52" width="80" height="4" fill="#3f7f86" stroke="#28555a" stroke-width="0.6"/>
+<!-- lower eave: wide, upturned ends -->
+<path d="M8 52 Q18 50 24 44 H96 Q102 50 112 52 Q100 54 60 53 Q20 54 8 52 Z" fill="#e3b23c" stroke="#a87a1e" stroke-width="1" stroke-linejoin="round"/>
+<!-- upper storey -->
+<rect x="32" y="36" width="56" height="8" fill="#b8342a" stroke="#7d2019" stroke-width="0.9"/>
+<rect x="30" y="34" width="60" height="3" fill="#3f7f86"/>
+<!-- upper hip roof with ridge and dragon ends -->
+<path d="M14 34 Q26 32 32 22 H88 Q94 32 106 34 Q90 36 60 35.5 Q30 36 14 34 Z" fill="#e8b843" stroke="#a87a1e" stroke-width="1" stroke-linejoin="round"/>
+<path d="M32 22 H88" stroke="#a87a1e" stroke-width="2"/>
+<path d="M32 22 Q30 17 34 16 M88 22 Q90 17 86 16" stroke="#a87a1e" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<!-- roof tile lines -->
+<g stroke="#c9952c" stroke-width="0.6"><path d="M40 24 L36 34 M50 24 L48 34 M60 24 V34 M70 24 L72 34 M80 24 L84 34 M34 46 L28 52 M46 46 L44 52 M60 46 V52 M74 46 L76 52 M86 46 L92 52"/></g>
 <rect x="6" y="104" width="108" height="6" rx="3" fill="#cfc6b3"/>
 </svg>
