@@ -205,6 +205,7 @@ export class HeatGameController {
     return `${card}
       <p class="heat-points"><strong>${formatPoints(s.points)}</strong> <span class="muted">/ ${formatPoints(HEAT_SCORING.maxPoints)} pts</span></p>
       <p class="heat-where">${where}</p>
+      ${r.question.note ? `<p class="heat-note">💡 ${esc(r.question.note)}</p>` : ""}
       ${this.ranking(r)}
       <p class="heat-source muted">${esc(r.question.unit)} · Fuente: ${esc(r.question.source)}</p>
       <button class="btn primary" data-action="next">${last ? "Ver resultado final" : "Siguiente pregunta"}</button>`;

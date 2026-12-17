@@ -33,6 +33,8 @@ export interface HeatQuestion {
   unit: string;
   perCapita?: boolean;
   source: string;
+  /** Optional fact shown with the answer (e.g. why a tricky question is tricky). */
+  note?: string;
   /** kind "countries": value per country code (Natural Earth ADM0_A3). */
   values?: Record<string, number>;
   /** kind "zones": weighted circles. */

@@ -3,7 +3,7 @@
 Generado por `scripts/build-heat.ts` a partir de `scripts/sources/heat.questions.json`.
 Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país, intensidad = √(valor / máximo).
 
-## 🐾 ¿Dónde viven más elefantes?
+## 🐾 ¿Dónde viven más elefantes salvajes?
 
 - Tipo: por zonas · densidad relativa de población
 - Fuente: UICN, African Elephant Status Report (2016) y estimaciones de elefante asiático (UICN/WWF)
@@ -31,7 +31,7 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 | 19 | Sumatra | 150 km | 150 |
 | 20 | Borneo | 120 km | 150 |
 
-## 🐾 ¿Dónde viven los tigres salvajes?
+## 🐾 ¿Dónde viven más tigres salvajes?
 
 - Tipo: por zonas · densidad relativa de población
 - Fuente: Global Tiger Forum / WWF, estimación mundial 2022 (~5.500 tigres); censo de India 2022
@@ -92,6 +92,143 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 | 6 | Svalbard y mar de Barents | 550 km | 450 |
 | 7 | Mares de Kara y Láptev | 900 km | 400 |
 | 8 | Este de Groenlandia | 600 km | 350 |
+
+## 🐾 ¿Dónde se encuentran más tiburones?
+
+- Tipo: por zonas · diversidad y abundancia relativa de tiburones
+- Fuente: Lucifora, García y Worm (2011), hotspots de diversidad de tiburones; Global FinPrint (MacNeil et al., Nature 2020)
+
+| # | Zona | Radio | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Gran Barrera y Australia oriental | 600 km | 1000 |
+| 2 | Indonesia (mar de Banda y Célebes) | 650 km | 850 |
+| 3 | Australia occidental | 450 km | 800 |
+| 4 | Sudáfrica y Mozambique | 500 km | 750 |
+| 5 | Taiwán y sur de Japón | 450 km | 700 |
+| 6 | Bahamas y Florida | 400 km | 600 |
+| 7 | Galápagos y Coco | 450 km | 600 |
+| 8 | Nueva Caledonia y Fiyi | 500 km | 500 |
+| 9 | Canal de Mozambique y Madagascar | 400 km | 500 |
+| 10 | Mar Rojo | 400 km | 450 |
+| 11 | Golfo de California | 300 km | 450 |
+
+## 🐾 ¿Dónde se encuentran más orcas salvajes?
+
+- Tipo: por zonas · densidad relativa de población
+- Fuente: Forney y Wade (2006), abundancia mundial de orcas (~50.000, más de la mitad en aguas antárticas); NOAA
+
+| # | Zona | Radio | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Península Antártica y mar de Weddell | 800 km | 1000 |
+| 2 | Mar de Ross | 700 km | 850 |
+| 3 | Antártida oriental | 800 km | 600 |
+| 4 | Norte de Noruega | 350 km | 600 |
+| 5 | Golfo de Alaska y Aleutianas | 650 km | 550 |
+| 6 | Kamchatka y Comandante | 400 km | 450 |
+| 7 | Columbia Británica y mar de Salish | 300 km | 400 |
+| 8 | Islandia | 300 km | 350 |
+| 9 | Islas Crozet | 300 km | 300 |
+| 10 | Nueva Zelanda | 350 km | 150 |
+| 11 | Península Valdés | 200 km | 150 |
+
+## 🐾 ¿Dónde viven más osos salvajes?
+
+- Tipo: por país · miles de osos (todas las especies)
+- Fuente: UICN, grupo de especialistas en osos; censos nacionales (oso negro americano ~900.000, oso pardo ~200.000); aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Canadá | 500 | 1000 |
+| 2 | Estados Unidos | 450 | 949 |
+| 3 | Rusia | 140 | 529 |
+| 4 | Japón | 55 | 332 |
+| 5 | China | 25 | 224 |
+| 6 | India | 15 | 173 |
+| 7 | Rumania | 7 | 118 |
+| 8 | Perú | 5 | 100 |
+| 9 | Turquía | 4 | 89 |
+| 10 | México | 3 | 77 |
+| 11 | Groenlandia | 3 | 77 |
+| 12 | Suecia | 3 | 77 |
+| 13 | Indonesia | 3 | 77 |
+| 14 | Finlandia | 2,3 | 68 |
+| 15 | Bolivia | 2 | 63 |
+| 16 | Ecuador | 2 | 63 |
+| 17 | Colombia | 2 | 63 |
+| 18 | Malasia | 2 | 63 |
+| 19 | Irán | 1,5 | 55 |
+| 20 | Eslovaquia | 1,2 | 49 |
+| 21 | Croacia | 1 | 45 |
+| 22 | Eslovenia | 1 | 45 |
+| 23 | Georgia | 1 | 45 |
+| 24 | Venezuela | 1 | 45 |
+| 25 | Mongolia | 1 | 45 |
+| 26 | Estonia | 0,7 | 37 |
+| 27 | Bulgaria | 0,6 | 35 |
+| 28 | Ucrania | 0,4 | 28 |
+| 29 | España | 0,4 | 28 |
+| 30 | Grecia | 0,4 | 28 |
+| 31 | Noruega | 0,15 | 17 |
+| 32 | Polonia | 0,15 | 17 |
+| 33 | Italia | 0,1 | 14 |
+
+## 🐾 ¿Dónde se encuentran más grandes simios salvajes?
+
+- Tipo: por zonas · densidad relativa de población (gorilas, chimpancés, bonobos y orangutanes)
+- Fuente: UICN Lista Roja; Strindberg et al. (2018), gorilas y chimpancés del oeste; Voigt et al. (2018), orangutanes de Borneo
+
+| # | Zona | Radio | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Norte del Congo, sureste de Camerún y Centroafricana | 500 km | 1000 |
+| 2 | Gabón | 320 km | 800 |
+| 3 | Borneo (orangutanes) | 450 km | 650 |
+| 4 | Cuenca central del Congo (bonobos) | 450 km | 450 |
+| 5 | Este del Congo, Uganda y Ruanda | 300 km | 400 |
+| 6 | Guinea, Sierra Leona y Liberia | 400 km | 350 |
+| 7 | Norte de Sumatra (orangutanes) | 200 km | 350 |
+| 8 | Oeste de Tanzania | 200 km | 200 |
+
+## 🐾 ¿Dónde viven más pumas salvajes?
+
+- Tipo: por zonas · densidad relativa (estimada)
+- Fuente: UICN Lista Roja (Puma concolor, 2015); Panthera; estudios de densidad en Torres del Paine y el oeste de EE. UU.
+
+| # | Zona | Radio | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Montañas Rocosas y oeste de EE. UU. | 900 km | 1000 |
+| 2 | Torres del Paine y Patagonia austral | 350 km | 800 |
+| 3 | Columbia Británica | 350 km | 750 |
+| 4 | Patagonia argentino-chilena | 550 km | 600 |
+| 5 | Pantanal | 400 km | 500 |
+| 6 | Sierra Madre Occidental | 500 km | 500 |
+| 7 | Gran Chaco | 450 km | 400 |
+| 8 | Andes centrales | 500 km | 300 |
+| 9 | Amazonía | 900 km | 250 |
+
+## 🐾 ¿Dónde viven más camellos salvajes?
+
+- Tipo: por zonas · densidad relativa de población
+- Fuente: Australian Feral Camel Management Project (~300.000 dromedarios cimarrones); UICN (Camelus ferus, ~1.000 en el Gobi)
+
+| # | Zona | Radio | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Desiertos del centro de Australia | 900 km | 1000 |
+| 2 | Desiertos de Australia occidental | 550 km | 800 |
+| 3 | Desierto de Gobi (camello bactriano salvaje) | 400 km | 70 |
+
+## 🐾 ¿Dónde viven más caballos salvajes?
+
+- Tipo: por país · miles de caballos cimarrones
+- Fuente: Parks Australia y relevamientos de los Alpes australianos; Bureau of Land Management (EE. UU.); aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Australia | 400 | 1000 |
+| 2 | Estados Unidos | 85 | 461 |
+| 3 | Canadá | 1,5 | 61 |
+| 4 | Mongolia | 1 | 50 |
+| 5 | Namibia | 0,2 | 22 |
+| 6 | Nueva Zelanda | 0,2 | 22 |
 
 ## 🍽️ ¿Dónde se produce más café?
 
@@ -324,6 +461,529 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 | 22 | Ghana | 70 | 106 |
 | 23 | Surinam | 60 | 98 |
 
+## 🍽️ ¿Dónde se produce más cerveza?
+
+- Tipo: por país · millones de hectolitros (2022)
+- Fuente: Kirin Holdings, Global Beer Production by Country (2022); aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | China | 360 | 1000 |
+| 2 | Estados Unidos | 194 | 734 |
+| 3 | Brasil | 150 | 645 |
+| 4 | México | 145 | 635 |
+| 5 | Alemania | 88 | 494 |
+| 6 | Rusia | 76 | 459 |
+| 7 | Japón | 48 | 365 |
+| 8 | Vietnam | 45 | 354 |
+| 9 | Reino Unido | 41 | 337 |
+| 10 | España | 41 | 337 |
+| 11 | Polonia | 38 | 325 |
+| 12 | Sudáfrica | 30 | 289 |
+| 13 | Colombia | 25 | 264 |
+| 14 | India | 25 | 264 |
+| 15 | Países Bajos | 24 | 258 |
+| 16 | Nigeria | 23 | 253 |
+| 17 | Bélgica | 22 | 247 |
+| 18 | Tailandia | 22 | 247 |
+| 19 | República Checa | 21 | 242 |
+| 20 | Argentina | 21 | 242 |
+| 21 | Canadá | 21 | 242 |
+| 22 | Francia | 21 | 242 |
+| 23 | Filipinas | 18 | 224 |
+| 24 | Corea del Sur | 18 | 224 |
+| 25 | Italia | 18 | 224 |
+| 26 | Ucrania | 17 | 217 |
+| 27 | Rumania | 17 | 217 |
+| 28 | Australia | 16 | 211 |
+| 29 | Perú | 15 | 204 |
+| 30 | Venezuela | 12 | 183 |
+| 31 | Turquía | 9 | 158 |
+
+## 🍽️ ¿Dónde se toma más cerveza por persona?
+
+- Tipo: por país · litros por persona por año · por persona
+- Fuente: Kirin Holdings, Global Beer Consumption by Country (2022); aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | República Checa | 184 | 1000 |
+| 2 | Austria | 107 | 763 |
+| 3 | Polonia | 99 | 734 |
+| 4 | Rumania | 97 | 726 |
+| 5 | Alemania | 92 | 707 |
+| 6 | Lituania | 89 | 695 |
+| 7 | España | 88 | 692 |
+| 8 | Croacia | 85 | 680 |
+| 9 | Namibia | 85 | 680 |
+| 10 | Irlanda | 80 | 659 |
+| 11 | Letonia | 80 | 659 |
+| 12 | Eslovaquia | 80 | 659 |
+| 13 | Estonia | 78 | 651 |
+| 14 | Hungría | 77 | 647 |
+| 15 | Eslovenia | 76 | 643 |
+| 16 | Bulgaria | 75 | 638 |
+| 17 | Panamá | 75 | 638 |
+| 18 | Gabón | 75 | 638 |
+| 19 | Finlandia | 72 | 626 |
+| 20 | Estados Unidos | 72 | 626 |
+| 21 | Australia | 71 | 621 |
+| 22 | Países Bajos | 70 | 617 |
+| 23 | Reino Unido | 68 | 608 |
+| 24 | México | 68 | 608 |
+| 25 | Bélgica | 67 | 603 |
+| 26 | Brasil | 63 | 585 |
+| 27 | Nueva Zelanda | 60 | 571 |
+| 28 | Canadá | 60 | 571 |
+| 29 | Sudáfrica | 60 | 571 |
+| 30 | Venezuela | 60 | 571 |
+| 31 | Dinamarca | 60 | 571 |
+| 32 | Portugal | 58 | 561 |
+| 33 | Rusia | 52 | 532 |
+| 34 | Perú | 50 | 521 |
+| 35 | Suecia | 50 | 521 |
+| 36 | Colombia | 48 | 511 |
+| 37 | Argentina | 45 | 495 |
+| 38 | Chile | 45 | 495 |
+| 39 | Vietnam | 45 | 495 |
+| 40 | Corea del Sur | 35 | 436 |
+| 41 | Japón | 35 | 436 |
+| 42 | Italia | 35 | 436 |
+| 43 | Francia | 33 | 423 |
+| 44 | China | 25 | 369 |
+| 45 | Turquía | 11 | 245 |
+| 46 | India | 2 | 104 |
+
+## 🍽️ ¿Dónde se toma más café por persona?
+
+- Tipo: por país · kg de café por persona por año · por persona
+- Fuente: Organización Internacional del Café (OIC) y Statista; aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Finlandia | 12 | 1000 |
+| 2 | Noruega | 9,9 | 908 |
+| 3 | Islandia | 9 | 866 |
+| 4 | Dinamarca | 8,7 | 851 |
+| 5 | Países Bajos | 8,4 | 837 |
+| 6 | Suecia | 8,2 | 827 |
+| 7 | Suiza | 7,9 | 811 |
+| 8 | Bélgica | 6,8 | 753 |
+| 9 | Luxemburgo | 6,5 | 736 |
+| 10 | Canadá | 6,5 | 736 |
+| 11 | Bosnia y Herzegovina | 6,2 | 719 |
+| 12 | Austria | 6,1 | 713 |
+| 13 | Brasil | 6 | 707 |
+| 14 | Italia | 5,9 | 701 |
+| 15 | Eslovenia | 5,8 | 695 |
+| 16 | Alemania | 5,5 | 677 |
+| 17 | Grecia | 5,4 | 671 |
+| 18 | Francia | 5,4 | 671 |
+| 19 | Croacia | 5,1 | 652 |
+| 20 | Líbano | 4,8 | 632 |
+| 21 | Estonia | 4,5 | 612 |
+| 22 | España | 4,5 | 612 |
+| 23 | Portugal | 4,3 | 599 |
+| 24 | Estados Unidos | 4,2 | 592 |
+| 25 | Japón | 3,6 | 548 |
+| 26 | Polonia | 3 | 500 |
+| 27 | Australia | 3 | 500 |
+| 28 | Reino Unido | 2,8 | 483 |
+| 29 | Etiopía | 2,4 | 447 |
+| 30 | Corea del Sur | 2,3 | 438 |
+| 31 | Colombia | 2 | 408 |
+| 32 | Rusia | 1,8 | 387 |
+| 33 | México | 1,5 | 354 |
+| 34 | Argentina | 1 | 289 |
+| 35 | Chile | 1 | 289 |
+| 36 | Uruguay | 0,5 | 204 |
+| 37 | China | 0,1 | 91 |
+| 38 | India | 0,1 | 91 |
+
+## 🍽️ ¿Dónde se produce más vodka?
+
+- Tipo: por país · millones de litros por año (estimación)
+- Fuente: Rosstat; IWSR; datos de productores (Absolut, Finlandia, Grey Goose); estimación
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Rusia | 800 | 1000 |
+| 2 | Polonia | 260 | 570 |
+| 3 | Estados Unidos | 250 | 559 |
+| 4 | Ucrania | 120 | 387 |
+| 5 | Suecia | 110 | 371 |
+| 6 | Bielorrusia | 90 | 335 |
+| 7 | Kazajistán | 60 | 274 |
+| 8 | Reino Unido | 60 | 274 |
+| 9 | Alemania | 40 | 224 |
+| 10 | Finlandia | 30 | 194 |
+| 11 | Francia | 30 | 194 |
+| 12 | Letonia | 25 | 177 |
+| 13 | Lituania | 15 | 137 |
+| 14 | Países Bajos | 15 | 137 |
+| 15 | Canadá | 15 | 137 |
+| 16 | Mongolia | 10 | 112 |
+| 17 | Estonia | 10 | 112 |
+
+## 🍽️ ¿Dónde se toma más vodka por persona?
+
+- Tipo: por país · litros de vodka por persona por año (estimación) · por persona
+- Fuente: OMS (consumo de destilados por país) e IWSR; estimación
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Rusia | 6 | 1000 |
+| 2 | Bielorrusia | 5,5 | 957 |
+| 3 | Ucrania | 3,5 | 764 |
+| 4 | Polonia | 3,5 | 764 |
+| 5 | Kazajistán | 3 | 707 |
+| 6 | Letonia | 3 | 707 |
+| 7 | Lituania | 3 | 707 |
+| 8 | Estonia | 2,5 | 645 |
+| 9 | Mongolia | 2,5 | 645 |
+| 10 | Estados Unidos | 2 | 577 |
+| 11 | Moldavia | 1,5 | 500 |
+| 12 | Finlandia | 1,5 | 500 |
+| 13 | Kirguistán | 1,5 | 500 |
+| 14 | Canadá | 1,2 | 447 |
+| 15 | Reino Unido | 1 | 408 |
+| 16 | República Checa | 1 | 408 |
+| 17 | Eslovaquia | 1 | 408 |
+| 18 | Armenia | 1 | 408 |
+| 19 | Suecia | 0,8 | 365 |
+| 20 | Irlanda | 0,8 | 365 |
+| 21 | Noruega | 0,8 | 365 |
+| 22 | Georgia | 0,8 | 365 |
+| 23 | Bulgaria | 0,8 | 365 |
+| 24 | Alemania | 0,6 | 316 |
+| 25 | Australia | 0,6 | 316 |
+| 26 | Nueva Zelanda | 0,6 | 316 |
+| 27 | Francia | 0,5 | 289 |
+| 28 | Israel | 0,5 | 289 |
+
+## 🍽️ ¿Dónde se toman más bebidas alcohólicas por persona?
+
+- Tipo: por país · litros de alcohol puro por persona mayor de 15 años · por persona
+- Fuente: OMS, Global status report on alcohol and health (datos 2019); aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Rumania | 17 | 1000 |
+| 2 | Georgia | 14,5 | 924 |
+| 3 | República Checa | 14,4 | 920 |
+| 4 | Letonia | 13,2 | 881 |
+| 5 | Moldavia | 12,9 | 871 |
+| 6 | Lituania | 12,8 | 868 |
+| 7 | España | 12,7 | 864 |
+| 8 | Luxemburgo | 12,6 | 861 |
+| 9 | Alemania | 12,2 | 847 |
+| 10 | Uganda | 12,2 | 847 |
+| 11 | Francia | 12,2 | 847 |
+| 12 | Bulgaria | 12,2 | 847 |
+| 13 | Portugal | 12,1 | 844 |
+| 14 | Irlanda | 12 | 840 |
+| 15 | Austria | 11,9 | 837 |
+| 16 | Eslovaquia | 11,6 | 826 |
+| 17 | Polonia | 11,6 | 826 |
+| 18 | Hungría | 11,5 | 822 |
+| 19 | Bélgica | 11,1 | 808 |
+| 20 | Croacia | 11 | 804 |
+| 21 | Estonia | 11 | 804 |
+| 22 | Eslovenia | 11 | 804 |
+| 23 | Reino Unido | 11 | 804 |
+| 24 | Rusia | 10,5 | 786 |
+| 25 | Suiza | 10,5 | 786 |
+| 26 | Australia | 10,4 | 782 |
+| 27 | Dinamarca | 10 | 767 |
+| 28 | Finlandia | 10 | 767 |
+| 29 | Nueva Zelanda | 10 | 767 |
+| 30 | Estados Unidos | 9,8 | 759 |
+| 31 | Sudáfrica | 9,5 | 748 |
+| 32 | Países Bajos | 9,4 | 744 |
+| 33 | Nigeria | 9,4 | 744 |
+| 34 | Chile | 9,3 | 740 |
+| 35 | Uruguay | 9 | 728 |
+| 36 | Canadá | 8,9 | 724 |
+| 37 | Corea del Sur | 8,7 | 715 |
+| 38 | Vietnam | 8,6 | 711 |
+| 39 | Argentina | 8 | 686 |
+| 40 | Japón | 7,9 | 682 |
+| 41 | Brasil | 7,7 | 673 |
+| 42 | Italia | 7,7 | 673 |
+| 43 | Tailandia | 7,1 | 646 |
+| 44 | Perú | 6,3 | 609 |
+| 45 | China | 6 | 594 |
+| 46 | Colombia | 5,6 | 574 |
+| 47 | México | 5,5 | 569 |
+| 48 | India | 4,9 | 537 |
+| 49 | Turquía | 1,4 | 287 |
+| 50 | Irán | 1 | 243 |
+| 51 | Pakistán | 0,3 | 133 |
+| 52 | Arabia Saudita | 0,2 | 108 |
+| 53 | Egipto | 0,2 | 108 |
+| 54 | Indonesia | 0,1 | 77 |
+
+## 🍽️ ¿De dónde se exportan más kiwis?
+
+- Tipo: por país · miles de toneladas exportadas por año
+- Fuente: FAOSTAT e ITC Trade Map (≈2022); aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Nueva Zelanda | 600 | 1000 |
+| 2 | Italia | 330 | 742 |
+| 3 | Grecia | 260 | 658 |
+| 4 | Chile | 160 | 516 |
+| 5 | Bélgica | 140 | 483 |
+| 6 | Irán | 120 | 447 |
+| 7 | Países Bajos | 110 | 428 |
+| 8 | Francia | 60 | 316 |
+| 9 | España | 40 | 258 |
+| 10 | Portugal | 25 | 204 |
+| 11 | Estados Unidos | 20 | 183 |
+| 12 | Turquía | 15 | 158 |
+
+## 🍽️ ¿De dónde se exportan más sandías?
+
+- Tipo: por país · miles de toneladas exportadas por año
+- Fuente: ITC Trade Map y FAOSTAT (≈2022); aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | España | 900 | 1000 |
+| 2 | México | 850 | 972 |
+| 3 | Irán | 400 | 667 |
+| 4 | Vietnam | 300 | 577 |
+| 5 | Grecia | 250 | 527 |
+| 6 | Brasil | 230 | 506 |
+| 7 | Marruecos | 200 | 471 |
+| 8 | Países Bajos | 200 | 471 |
+| 9 | Guatemala | 160 | 422 |
+| 10 | Italia | 150 | 408 |
+| 11 | Estados Unidos | 150 | 408 |
+| 12 | Malasia | 120 | 365 |
+| 13 | Turquía | 80 | 298 |
+| 14 | Panamá | 80 | 298 |
+| 15 | Honduras | 60 | 258 |
+| 16 | Kazajistán | 60 | 258 |
+| 17 | Uzbekistán | 50 | 236 |
+| 18 | Costa Rica | 40 | 211 |
+
+## 🍽️ ¿De dónde se exportan más frutillas (fresas)?
+
+- Tipo: por país · miles de toneladas de fruta fresca exportadas por año
+- Fuente: ITC Trade Map (fresas frescas, ≈2022); aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | España | 300 | 1000 |
+| 2 | México | 200 | 816 |
+| 3 | Estados Unidos | 120 | 632 |
+| 4 | Grecia | 70 | 483 |
+| 5 | Países Bajos | 60 | 447 |
+| 6 | Egipto | 50 | 408 |
+| 7 | Marruecos | 40 | 365 |
+| 8 | Bélgica | 40 | 365 |
+| 9 | Turquía | 20 | 258 |
+| 10 | Italia | 15 | 224 |
+| 11 | Alemania | 15 | 224 |
+| 12 | Francia | 15 | 224 |
+| 13 | China | 15 | 224 |
+| 14 | Polonia | 10 | 183 |
+| 15 | Portugal | 10 | 183 |
+
+## 🍽️ ¿Dónde se come más arroz por persona?
+
+- Tipo: por país · kg por persona por año · por persona
+- Fuente: FAOSTAT, disponibilidad alimentaria (arroz elaborado); aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Laos | 185 | 1000 |
+| 2 | Bangladés | 180 | 986 |
+| 3 | Camboya | 175 | 973 |
+| 4 | Birmania | 170 | 959 |
+| 5 | Vietnam | 150 | 900 |
+| 6 | Indonesia | 140 | 870 |
+| 7 | Filipinas | 130 | 838 |
+| 8 | Tailandia | 115 | 788 |
+| 9 | Sierra Leona | 110 | 771 |
+| 10 | Sri Lanka | 110 | 771 |
+| 11 | Madagascar | 110 | 771 |
+| 12 | Nepal | 100 | 735 |
+| 13 | Guinea | 100 | 735 |
+| 14 | Liberia | 100 | 735 |
+| 15 | Malasia | 80 | 658 |
+| 16 | China | 80 | 658 |
+| 17 | India | 70 | 615 |
+| 18 | Senegal | 70 | 615 |
+| 19 | Corea del Sur | 60 | 569 |
+| 20 | Costa de Marfil | 60 | 569 |
+| 21 | Cuba | 60 | 569 |
+| 22 | Panamá | 60 | 569 |
+| 23 | Japón | 50 | 520 |
+| 24 | Malí | 50 | 520 |
+| 25 | Perú | 50 | 520 |
+| 26 | Costa Rica | 50 | 520 |
+| 27 | Ecuador | 45 | 493 |
+| 28 | Egipto | 40 | 465 |
+| 29 | Colombia | 40 | 465 |
+| 30 | Brasil | 35 | 435 |
+| 31 | Irán | 35 | 435 |
+| 32 | Estados Unidos | 10 | 232 |
+| 33 | España | 10 | 232 |
+| 34 | Italia | 9 | 221 |
+| 35 | Argentina | 8 | 208 |
+
+## 🍽️ ¿Dónde se come más pasta por persona?
+
+- Tipo: por país · kg por persona por año · por persona
+- Fuente: International Pasta Organisation, World Pasta Industry Survey (≈2021); aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Italia | 23,1 | 1000 |
+| 2 | Túnez | 17 | 858 |
+| 3 | Grecia | 12,2 | 727 |
+| 4 | Venezuela | 12 | 721 |
+| 5 | Perú | 9,5 | 641 |
+| 6 | Suiza | 9 | 624 |
+| 7 | Estados Unidos | 9 | 624 |
+| 8 | Chile | 9 | 624 |
+| 9 | Suecia | 9 | 624 |
+| 10 | Argentina | 9 | 624 |
+| 11 | Irán | 8,5 | 607 |
+| 12 | Francia | 8,3 | 599 |
+| 13 | Uruguay | 8 | 588 |
+| 14 | Alemania | 8 | 588 |
+| 15 | Rusia | 7 | 550 |
+| 16 | Austria | 7 | 550 |
+| 17 | Croacia | 7 | 550 |
+| 18 | Estonia | 7 | 550 |
+| 19 | Canadá | 6,5 | 530 |
+| 20 | Turquía | 6,5 | 530 |
+| 21 | Brasil | 6 | 510 |
+| 22 | Hungría | 6 | 510 |
+| 23 | Eslovenia | 6 | 510 |
+| 24 | Ecuador | 6 | 510 |
+| 25 | Portugal | 6 | 510 |
+| 26 | España | 5 | 465 |
+| 27 | Países Bajos | 5 | 465 |
+| 28 | Bolivia | 5 | 465 |
+| 29 | México | 4 | 416 |
+| 30 | Australia | 4 | 416 |
+| 31 | Reino Unido | 3,5 | 389 |
+| 32 | Japón | 1,7 | 271 |
+
+## 🍽️ ¿Dónde se come más pollo por persona?
+
+- Tipo: por país · kg de carne de ave por persona por año · por persona
+- Fuente: OCDE-FAO Agricultural Outlook (≈2022); aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Israel | 62 | 1000 |
+| 2 | Estados Unidos | 51 | 907 |
+| 3 | Malasia | 50 | 898 |
+| 4 | Kuwait | 50 | 898 |
+| 5 | Jamaica | 50 | 898 |
+| 6 | Perú | 48 | 880 |
+| 7 | Australia | 47 | 871 |
+| 8 | Brasil | 45 | 852 |
+| 9 | Argentina | 45 | 852 |
+| 10 | Arabia Saudita | 45 | 852 |
+| 11 | Emiratos Árabes Unidos | 45 | 852 |
+| 12 | Nueva Zelanda | 40 | 803 |
+| 13 | Panamá | 40 | 803 |
+| 14 | Chile | 38 | 783 |
+| 15 | Canadá | 37 | 773 |
+| 16 | Sudáfrica | 36 | 762 |
+| 17 | Colombia | 35 | 751 |
+| 18 | México | 33 | 730 |
+| 19 | Reino Unido | 30 | 696 |
+| 20 | Rusia | 30 | 696 |
+| 21 | España | 30 | 696 |
+| 22 | Polonia | 30 | 696 |
+| 23 | Ecuador | 30 | 696 |
+| 24 | Irán | 25 | 635 |
+| 25 | Ucrania | 25 | 635 |
+| 26 | Uruguay | 25 | 635 |
+| 27 | Japón | 22 | 596 |
+| 28 | Turquía | 22 | 596 |
+| 29 | Paraguay | 20 | 568 |
+| 30 | China | 13 | 458 |
+| 31 | India | 3 | 220 |
+
+## 🍽️ ¿Dónde se producen más papas?
+
+- Tipo: por país · millones de toneladas (2022)
+- Fuente: FAOSTAT (2022); aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | China | 95 | 1000 |
+| 2 | India | 56 | 768 |
+| 3 | Ucrania | 20 | 459 |
+| 4 | Rusia | 19 | 447 |
+| 5 | Estados Unidos | 18 | 435 |
+| 6 | Alemania | 11 | 340 |
+| 7 | Bangladés | 10 | 324 |
+| 8 | Francia | 8,7 | 303 |
+| 9 | Pakistán | 8 | 290 |
+| 10 | Polonia | 7 | 271 |
+| 11 | Países Bajos | 6,7 | 266 |
+| 12 | Perú | 6 | 251 |
+| 13 | Egipto | 6 | 251 |
+| 14 | Canadá | 5,7 | 245 |
+| 15 | Bielorrusia | 5 | 229 |
+| 16 | Reino Unido | 5 | 229 |
+| 17 | Argelia | 5 | 229 |
+| 18 | Irán | 5 | 229 |
+| 19 | Turquía | 5 | 229 |
+| 20 | Kazajistán | 4 | 205 |
+| 21 | Brasil | 4 | 205 |
+| 22 | Bélgica | 4 | 205 |
+| 23 | Colombia | 3 | 178 |
+| 24 | Argentina | 2,5 | 162 |
+| 25 | México | 2 | 145 |
+| 26 | Irlanda | 0,4 | 65 |
+
+## 🍽️ ¿Dónde se come más chocolate por persona?
+
+- Tipo: por país · kg por persona por año · por persona
+- Fuente: ICCO y Statista (consumo de chocolate por país); aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Suiza | 11 | 1000 |
+| 2 | Alemania | 9,5 | 929 |
+| 3 | Austria | 8 | 853 |
+| 4 | Irlanda | 8 | 853 |
+| 5 | Noruega | 8 | 853 |
+| 6 | Reino Unido | 7,5 | 826 |
+| 7 | Suecia | 7 | 798 |
+| 8 | Dinamarca | 7 | 798 |
+| 9 | Bélgica | 6 | 739 |
+| 10 | Finlandia | 6 | 739 |
+| 11 | Estonia | 6 | 739 |
+| 12 | República Checa | 6 | 739 |
+| 13 | Francia | 6 | 739 |
+| 14 | Países Bajos | 5 | 674 |
+| 15 | Australia | 5 | 674 |
+| 16 | Polonia | 5 | 674 |
+| 17 | Estados Unidos | 4,4 | 632 |
+| 18 | Rusia | 4 | 603 |
+| 19 | Canadá | 4 | 603 |
+| 20 | Italia | 3 | 522 |
+| 21 | España | 3 | 522 |
+| 22 | Brasil | 2,5 | 477 |
+| 23 | Japón | 2 | 426 |
+| 24 | Argentina | 1,5 | 369 |
+| 25 | México | 0,8 | 270 |
+| 26 | Costa de Marfil | 0,5 | 213 |
+| 27 | Ghana | 0,5 | 213 |
+| 28 | China | 0,2 | 135 |
+
 ## 🏅 ¿Dónde se juega más al tenis?
 
 - Tipo: por país · % de los jugadores del mundo
@@ -458,6 +1118,185 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 | 29 | Kazajistán | 10 | 118 |
 | 30 | Andorra | 3 | 65 |
 
+## 🏅 ¿Dónde se juega más al fútbol?
+
+- Tipo: por país · millones de jugadores
+- Fuente: FIFA Big Count 2006 (el último censo mundial de jugadores, federados y no federados)
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | China | 26,2 | 1000 |
+| 2 | Estados Unidos | 24,5 | 967 |
+| 3 | India | 20,6 | 887 |
+| 4 | Alemania | 16,3 | 789 |
+| 5 | Brasil | 13,2 | 710 |
+| 6 | México | 8,5 | 570 |
+| 7 | Indonesia | 7,1 | 521 |
+| 8 | Nigeria | 6,7 | 506 |
+| 9 | Bangladés | 6,3 | 490 |
+| 10 | Rusia | 5,8 | 471 |
+| 11 | Italia | 5 | 437 |
+| 12 | Japón | 4,8 | 428 |
+| 13 | Etiopía | 4,6 | 419 |
+| 14 | Sudáfrica | 4,5 | 414 |
+| 15 | Francia | 4,2 | 400 |
+| 16 | Reino Unido | 4,1 | 396 |
+| 17 | Colombia | 3 | 338 |
+| 18 | Egipto | 3 | 338 |
+| 19 | Pakistán | 2,9 | 333 |
+| 20 | España | 2,8 | 327 |
+| 21 | Argentina | 2,6 | 315 |
+| 22 | Irán | 1,5 | 239 |
+| 23 | Corea del Sur | 1,1 | 205 |
+| 24 | Países Bajos | 1,1 | 205 |
+
+## 🏅 ¿Dónde se practica más surf?
+
+- Tipo: por país · millones de surfistas (estimación)
+- Fuente: SFIA (EE. UU.), Surfing Australia, International Surfing Association y estimaciones de la industria; aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Estados Unidos | 3,3 | 1000 |
+| 2 | Brasil | 2,5 | 870 |
+| 3 | Australia | 2,5 | 870 |
+| 4 | Japón | 2 | 778 |
+| 5 | Francia | 0,7 | 461 |
+| 6 | España | 0,6 | 426 |
+| 7 | Reino Unido | 0,5 | 389 |
+| 8 | Sudáfrica | 0,4 | 348 |
+| 9 | México | 0,4 | 348 |
+| 10 | Portugal | 0,3 | 302 |
+| 11 | Perú | 0,3 | 302 |
+| 12 | Nueva Zelanda | 0,3 | 302 |
+| 13 | Indonesia | 0,3 | 302 |
+| 14 | Chile | 0,2 | 246 |
+| 15 | Costa Rica | 0,1 | 174 |
+| 16 | Argentina | 0,1 | 174 |
+
+## 🏅 ¿Dónde se juega más al rugby?
+
+- Tipo: por país · índice relativo de jugadores
+- Fuente: World Rugby, informes anuales (jugadores registrados, ≈2019); índice aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Reino Unido | 100 | 1000 |
+| 2 | Sudáfrica | 70 | 837 |
+| 3 | Francia | 60 | 775 |
+| 4 | Nueva Zelanda | 40 | 632 |
+| 5 | Australia | 40 | 632 |
+| 6 | Irlanda | 25 | 500 |
+| 7 | Japón | 25 | 500 |
+| 8 | Estados Unidos | 25 | 500 |
+| 9 | Argentina | 20 | 447 |
+| 10 | Italia | 15 | 387 |
+| 11 | Fiyi | 12 | 346 |
+| 12 | Canadá | 8 | 283 |
+| 13 | Kenia | 8 | 283 |
+| 14 | Georgia | 6 | 245 |
+| 15 | España | 6 | 245 |
+| 16 | Rumania | 5 | 224 |
+| 17 | Madagascar | 5 | 224 |
+| 18 | Samoa | 4 | 200 |
+| 19 | Chile | 4 | 200 |
+| 20 | Rusia | 4 | 200 |
+| 21 | Uruguay | 3 | 173 |
+| 22 | Tonga | 3 | 173 |
+| 23 | Brasil | 3 | 173 |
+| 24 | China | 3 | 173 |
+| 25 | Zimbabue | 3 | 173 |
+| 26 | Namibia | 2 | 141 |
+| 27 | Portugal | 2 | 141 |
+| 28 | Alemania | 2 | 141 |
+| 29 | Uganda | 2 | 141 |
+
+## 🏅 ¿Dónde se juega más al vóley?
+
+- Tipo: por país · índice relativo de jugadores
+- Fuente: FIVB (estimaciones de las federaciones) y encuestas nacionales de deporte; índice aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | China | 100 | 1000 |
+| 2 | Brasil | 80 | 894 |
+| 3 | Estados Unidos | 70 | 837 |
+| 4 | India | 50 | 707 |
+| 5 | Indonesia | 45 | 671 |
+| 6 | Filipinas | 35 | 592 |
+| 7 | Japón | 35 | 592 |
+| 8 | Rusia | 30 | 548 |
+| 9 | Italia | 25 | 500 |
+| 10 | Turquía | 25 | 500 |
+| 11 | Polonia | 20 | 447 |
+| 12 | Irán | 20 | 447 |
+| 13 | Tailandia | 15 | 387 |
+| 14 | México | 15 | 387 |
+| 15 | Alemania | 15 | 387 |
+| 16 | Francia | 12 | 346 |
+| 17 | Argentina | 10 | 316 |
+| 18 | Corea del Sur | 10 | 316 |
+| 19 | Países Bajos | 8 | 283 |
+| 20 | Perú | 8 | 283 |
+| 21 | Egipto | 8 | 283 |
+| 22 | Canadá | 8 | 283 |
+| 23 | Serbia | 6 | 245 |
+| 24 | Cuba | 6 | 245 |
+| 25 | Venezuela | 6 | 245 |
+
+## 🏅 ¿Dónde se juega más al básquet?
+
+- Tipo: por país · millones de jugadores (estimación)
+- Fuente: Asociación China de Básquet y FIBA (~300 millones en China); SFIA (~27 millones en EE. UU.); estimación
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | China | 300 | 1000 |
+| 2 | Estados Unidos | 27 | 300 |
+| 3 | Filipinas | 10 | 183 |
+| 4 | India | 6 | 141 |
+| 5 | Brasil | 5 | 129 |
+| 6 | Turquía | 3 | 100 |
+| 7 | España | 3 | 100 |
+| 8 | Italia | 3 | 100 |
+| 9 | Francia | 3 | 100 |
+| 10 | Alemania | 2 | 82 |
+| 11 | Argentina | 2 | 82 |
+| 12 | México | 2 | 82 |
+| 13 | Japón | 2 | 82 |
+| 14 | Australia | 1,5 | 71 |
+| 15 | Canadá | 1,5 | 71 |
+| 16 | Corea del Sur | 1 | 58 |
+| 17 | Grecia | 0,5 | 41 |
+| 18 | Serbia | 0,4 | 37 |
+| 19 | Lituania | 0,3 | 32 |
+
+## 🏅 ¿Dónde se juega más al golf?
+
+- Tipo: por país · millones de jugadores
+- Fuente: R&A, Golf Around the World; National Golf Foundation (EE. UU.); aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Estados Unidos | 26 | 1000 |
+| 2 | Japón | 8 | 555 |
+| 3 | Canadá | 6 | 480 |
+| 4 | Corea del Sur | 5 | 439 |
+| 5 | Reino Unido | 3 | 340 |
+| 6 | Australia | 1,2 | 215 |
+| 7 | China | 1 | 196 |
+| 8 | Alemania | 0,7 | 164 |
+| 9 | Suecia | 0,5 | 139 |
+| 10 | Francia | 0,4 | 124 |
+| 11 | Irlanda | 0,4 | 124 |
+| 12 | Países Bajos | 0,4 | 124 |
+| 13 | Sudáfrica | 0,4 | 124 |
+| 14 | España | 0,3 | 107 |
+| 15 | Nueva Zelanda | 0,3 | 107 |
+| 16 | Dinamarca | 0,15 | 76 |
+| 17 | Argentina | 0,1 | 62 |
+| 18 | México | 0,1 | 62 |
+
 ## 🏭 ¿Dónde se fabrican más zapatos y zapatillas?
 
 - Tipo: por país · millones de pares por año
@@ -584,6 +1423,320 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 | 34 | Guinea Ecuatorial | 0,08 | 79 |
 | 35 | Sudán | 0,06 | 68 |
 
+## 🏭 ¿De dónde se extraen más diamantes naturales?
+
+- Tipo: por país · millones de quilates (2022)
+- Fuente: Proceso de Kimberley, estadísticas anuales 2022; aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Rusia | 41,9 | 1000 |
+| 2 | Botsuana | 24,8 | 769 |
+| 3 | Canadá | 16,2 | 622 |
+| 4 | R. D. del Congo | 9,9 | 486 |
+| 5 | Angola | 8,8 | 458 |
+| 6 | Sudáfrica | 5 | 345 |
+| 7 | Zimbabue | 4,5 | 328 |
+| 8 | Namibia | 2,1 | 224 |
+| 9 | Sierra Leona | 0,7 | 129 |
+| 10 | Lesoto | 0,7 | 129 |
+| 11 | Tanzania | 0,4 | 98 |
+| 12 | Australia | 0,1 | 49 |
+
+## 🏭 ¿De dónde se extrae más carbón?
+
+- Tipo: por país · millones de toneladas (2023)
+- Fuente: Energy Institute, Statistical Review of World Energy 2024; aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | China | 4.660 | 1000 |
+| 2 | India | 1.010 | 466 |
+| 3 | Indonesia | 775 | 408 |
+| 4 | Estados Unidos | 525 | 336 |
+| 5 | Australia | 460 | 314 |
+| 6 | Rusia | 435 | 306 |
+| 7 | Sudáfrica | 230 | 222 |
+| 8 | Kazajistán | 115 | 157 |
+| 9 | Alemania | 105 | 150 |
+| 10 | Polonia | 100 | 146 |
+| 11 | Turquía | 85 | 135 |
+| 12 | Mongolia | 80 | 131 |
+| 13 | Colombia | 55 | 109 |
+| 14 | Vietnam | 45 | 98 |
+| 15 | Canadá | 45 | 98 |
+| 16 | República Checa | 30 | 80 |
+
+## 🏭 ¿De dónde se extrae más gas natural?
+
+- Tipo: por país · miles de millones de m³ (2023)
+- Fuente: Energy Institute, Statistical Review of World Energy 2024; aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Estados Unidos | 1.035 | 1000 |
+| 2 | Rusia | 586 | 752 |
+| 3 | Irán | 252 | 493 |
+| 4 | China | 234 | 475 |
+| 5 | Canadá | 190 | 428 |
+| 6 | Catar | 181 | 418 |
+| 7 | Australia | 153 | 384 |
+| 8 | Noruega | 117 | 336 |
+| 9 | Arabia Saudita | 114 | 332 |
+| 10 | Argelia | 101 | 312 |
+| 11 | Turkmenistán | 80 | 278 |
+| 12 | Malasia | 77 | 273 |
+| 13 | Egipto | 57 | 235 |
+| 14 | Indonesia | 57 | 235 |
+| 15 | Emiratos Árabes Unidos | 57 | 235 |
+| 16 | Uzbekistán | 47 | 213 |
+| 17 | Nigeria | 45 | 209 |
+| 18 | Argentina | 40 | 197 |
+| 19 | Omán | 40 | 197 |
+| 20 | Azerbaiyán | 37 | 189 |
+| 21 | Pakistán | 30 | 170 |
+| 22 | Kazajistán | 28 | 164 |
+| 23 | México | 26 | 158 |
+| 24 | Trinidad y Tobago | 26 | 158 |
+| 25 | Tailandia | 25 | 155 |
+| 26 | Venezuela | 25 | 155 |
+| 27 | Bangladés | 22 | 146 |
+| 28 | Brasil | 22 | 146 |
+
+## 🏭 ¿Dónde hay más plantas de energía nuclear?
+
+- Tipo: por país · reactores en operación (≈2024)
+- Fuente: OIEA, Power Reactor Information System (PRIS)
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Estados Unidos | 94 | 1000 |
+| 2 | Francia | 56 | 772 |
+| 3 | China | 56 | 772 |
+| 4 | Rusia | 36 | 619 |
+| 5 | Japón | 33 | 593 |
+| 6 | Corea del Sur | 26 | 526 |
+| 7 | India | 22 | 484 |
+| 8 | Canadá | 19 | 450 |
+| 9 | Ucrania | 15 | 399 |
+| 10 | Reino Unido | 9 | 309 |
+| 11 | España | 7 | 273 |
+| 12 | Suecia | 6 | 253 |
+| 13 | República Checa | 6 | 253 |
+| 14 | Pakistán | 6 | 253 |
+| 15 | Finlandia | 5 | 231 |
+| 16 | Eslovaquia | 5 | 231 |
+| 17 | Bélgica | 5 | 231 |
+| 18 | Hungría | 4 | 206 |
+| 19 | Suiza | 4 | 206 |
+| 20 | Emiratos Árabes Unidos | 4 | 206 |
+| 21 | Argentina | 3 | 179 |
+| 22 | Brasil | 2 | 146 |
+| 23 | Bulgaria | 2 | 146 |
+| 24 | México | 2 | 146 |
+| 25 | Rumania | 2 | 146 |
+| 26 | Sudáfrica | 2 | 146 |
+| 27 | Bielorrusia | 2 | 146 |
+| 28 | Irán | 1 | 103 |
+| 29 | Armenia | 1 | 103 |
+| 30 | Eslovenia | 1 | 103 |
+| 31 | Países Bajos | 1 | 103 |
+
+## 🏭 ¿Qué países tienen más armas nucleares?
+
+- Tipo: por país · ojivas nucleares (inventario estimado, 2024)
+- Fuente: SIPRI Yearbook 2024
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Rusia | 5.580 | 1000 |
+| 2 | Estados Unidos | 5.044 | 951 |
+| 3 | China | 500 | 299 |
+| 4 | Francia | 290 | 228 |
+| 5 | Reino Unido | 225 | 201 |
+| 6 | India | 172 | 176 |
+| 7 | Pakistán | 170 | 175 |
+| 8 | Israel | 90 | 127 |
+| 9 | Corea del Norte | 50 | 95 |
+
+## 🏭 ¿Dónde se venden más Tesla?
+
+- Tipo: por país · miles de autos vendidos (2024)
+- Fuente: Registros nacionales de patentamientos (CPCA China, Cox Automotive EE. UU., ACEA Europa); aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | China | 657 | 1000 |
+| 2 | Estados Unidos | 630 | 979 |
+| 3 | Reino Unido | 50 | 276 |
+| 4 | Australia | 38 | 240 |
+| 5 | Alemania | 37 | 237 |
+| 6 | Francia | 35 | 231 |
+| 7 | Canadá | 30 | 214 |
+| 8 | Corea del Sur | 30 | 214 |
+| 9 | Noruega | 27 | 203 |
+| 10 | Turquía | 26 | 199 |
+| 11 | Países Bajos | 25 | 195 |
+| 12 | Bélgica | 18 | 166 |
+| 13 | Suecia | 15 | 151 |
+| 14 | España | 15 | 151 |
+| 15 | Italia | 15 | 151 |
+| 16 | Taiwán | 15 | 151 |
+| 17 | Dinamarca | 15 | 151 |
+| 18 | Suiza | 10 | 123 |
+| 19 | Israel | 10 | 123 |
+| 20 | Japón | 8 | 110 |
+| 21 | Austria | 8 | 110 |
+| 22 | México | 8 | 110 |
+| 23 | Nueva Zelanda | 5 | 87 |
+| 24 | Tailandia | 5 | 87 |
+
+## 🏭 ¿Dónde se fabrican más teléfonos celulares?
+
+- Tipo: por país · % de la producción mundial (estimación)
+- Fuente: Counterpoint Research y estimaciones de la industria (≈2023); aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | China | 65 | 1000 |
+| 2 | India | 17 | 511 |
+| 3 | Vietnam | 12 | 430 |
+| 4 | Brasil | 2 | 175 |
+| 5 | Indonesia | 2 | 175 |
+| 6 | Corea del Sur | 1 | 124 |
+| 7 | Bangladés | 1 | 124 |
+
+## 🏭 ¿Dónde se fabrican más relojes de lujo?
+
+- Tipo: por país · % del valor mundial de relojes de alta gama (estimación)
+- Fuente: Federación de la Industria Relojera Suiza (FH); Deloitte, Swiss Watch Industry Study; estimación
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Suiza | 85 | 1000 |
+| 2 | Japón | 4 | 217 |
+| 3 | Alemania | 3 | 188 |
+| 4 | China | 3 | 188 |
+| 5 | Francia | 2 | 153 |
+| 6 | Italia | 1 | 108 |
+| 7 | Reino Unido | 0,5 | 77 |
+| 8 | Austria | 0,3 | 59 |
+
+## 🏭 ¿Dónde se fabrican más aviones?
+
+- Tipo: por país · aviones entregados por año (comerciales y ejecutivos, por país de ensamblaje final)
+- Fuente: Boeing, Airbus y Embraer (entregas 2023); GAMA (aviación ejecutiva); estimación
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Estados Unidos | 1.100 | 1000 |
+| 2 | Francia | 380 | 588 |
+| 3 | Alemania | 230 | 457 |
+| 4 | Canadá | 200 | 426 |
+| 5 | Brasil | 180 | 405 |
+| 6 | Suiza | 130 | 344 |
+| 7 | China | 80 | 270 |
+| 8 | República Checa | 30 | 165 |
+| 9 | Rusia | 20 | 135 |
+| 10 | España | 15 | 117 |
+
+## 🏭 ¿Dónde se producen más perfumes?
+
+- Tipo: por país · miles de millones de US$ exportados (perfumes y aguas de tocador)
+- Fuente: ITC Trade Map, partida 3303 (≈2022); aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Francia | 7,6 | 1000 |
+| 2 | España | 1,8 | 487 |
+| 3 | Estados Unidos | 1,6 | 459 |
+| 4 | Emiratos Árabes Unidos | 1,4 | 429 |
+| 5 | Italia | 1,2 | 397 |
+| 6 | Reino Unido | 1 | 363 |
+| 7 | Alemania | 1 | 363 |
+| 8 | Países Bajos | 0,6 | 281 |
+| 9 | Singapur | 0,5 | 256 |
+| 10 | Polonia | 0,5 | 256 |
+| 11 | China | 0,4 | 229 |
+| 12 | Bélgica | 0,4 | 229 |
+| 13 | Brasil | 0,1 | 115 |
+
+## 🏭 ¿De dónde se extrae más oro?
+
+- Tipo: por país · toneladas por año (2023)
+- Fuente: USGS, Mineral Commodity Summaries 2024; aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | China | 370 | 1000 |
+| 2 | Rusia | 310 | 915 |
+| 3 | Australia | 310 | 915 |
+| 4 | Canadá | 200 | 735 |
+| 5 | Estados Unidos | 170 | 678 |
+| 6 | Kazajistán | 130 | 593 |
+| 7 | Ghana | 130 | 593 |
+| 8 | México | 120 | 569 |
+| 9 | Indonesia | 110 | 545 |
+| 10 | Uzbekistán | 100 | 520 |
+| 11 | Sudáfrica | 100 | 520 |
+| 12 | Perú | 100 | 520 |
+| 13 | Sudán | 70 | 435 |
+| 14 | Malí | 70 | 435 |
+| 15 | Brasil | 60 | 403 |
+| 16 | Burkina Faso | 60 | 403 |
+| 17 | Papúa Nueva Guinea | 60 | 403 |
+| 18 | Tanzania | 60 | 403 |
+| 19 | Colombia | 50 | 368 |
+| 20 | Argentina | 50 | 368 |
+| 21 | Chile | 30 | 285 |
+| 22 | Kirguistán | 20 | 232 |
+
+## 🏭 ¿Qué países guardan más oro en sus bancos centrales?
+
+- Tipo: por país · toneladas de oro en reservas oficiales (≈2024)
+- Fuente: World Gold Council, reservas oficiales de oro
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Estados Unidos | 8.133 | 1000 |
+| 2 | Alemania | 3.352 | 642 |
+| 3 | Italia | 2.452 | 549 |
+| 4 | Francia | 2.437 | 547 |
+| 5 | Rusia | 2.335 | 536 |
+| 6 | China | 2.264 | 528 |
+| 7 | Suiza | 1.040 | 358 |
+| 8 | Japón | 846 | 323 |
+| 9 | India | 840 | 321 |
+| 10 | Países Bajos | 612 | 274 |
+| 11 | Turquía | 585 | 268 |
+| 12 | Polonia | 448 | 235 |
+| 13 | Portugal | 383 | 217 |
+| 14 | Uzbekistán | 380 | 216 |
+| 15 | Arabia Saudita | 323 | 199 |
+| 16 | Reino Unido | 310 | 195 |
+| 17 | Kazajistán | 300 | 192 |
+| 18 | Líbano | 287 | 188 |
+| 19 | España | 282 | 186 |
+| 20 | Austria | 280 | 186 |
+| 21 | Tailandia | 235 | 170 |
+| 22 | Bélgica | 227 | 167 |
+| 23 | Singapur | 220 | 164 |
+| 24 | Argelia | 174 | 146 |
+| 25 | Venezuela | 161 | 141 |
+| 26 | Filipinas | 160 | 140 |
+| 27 | Irak | 145 | 134 |
+| 28 | Brasil | 130 | 126 |
+| 29 | Egipto | 127 | 125 |
+| 30 | Suecia | 126 | 124 |
+| 31 | Sudáfrica | 125 | 124 |
+| 32 | México | 120 | 121 |
+| 33 | Libia | 117 | 120 |
+| 34 | Grecia | 114 | 118 |
+| 35 | Catar | 110 | 116 |
+| 36 | Corea del Sur | 104 | 113 |
+| 37 | Rumania | 103 | 113 |
+| 38 | Argentina | 61 | 87 |
+
 ## 🌋 ¿Dónde caen más rayos?
 
 - Tipo: por zonas · densidad relativa de rayos
@@ -636,3 +1789,87 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 | 22 | Sur de Italia | 300 km | 300 |
 | 23 | Azores | 300 km | 250 |
 | 24 | Canarias | 200 km | 200 |
+
+## 🌋 ¿Dónde hay más terremotos?
+
+- Tipo: por zonas · densidad relativa de sismos de magnitud 5 o más
+- Fuente: USGS, catálogo de sismos M≥5; densidad aproximada
+
+| # | Zona | Radio | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Japón | 600 km | 1000 |
+| 2 | Indonesia (Sumatra, Java y Molucas) | 900 km | 900 |
+| 3 | Tonga, Fiyi y Kermadec | 600 km | 850 |
+| 4 | Papúa Nueva Guinea y Salomón | 600 km | 850 |
+| 5 | Chile y sur del Perú | 800 km | 800 |
+| 6 | Filipinas | 500 km | 750 |
+| 7 | Aleutianas y Alaska | 800 km | 750 |
+| 8 | Kamchatka y Kuriles | 600 km | 700 |
+| 9 | México y Centroamérica | 700 km | 650 |
+| 10 | Taiwán | 250 km | 600 |
+| 11 | Nueva Zelanda | 450 km | 500 |
+| 12 | Irán, Turquía e Himalaya | 1100 km | 500 |
+| 13 | Ecuador y Colombia | 450 km | 500 |
+| 14 | Grecia y el Egeo | 400 km | 400 |
+| 15 | California | 400 km | 400 |
+| 16 | Caribe | 500 km | 300 |
+
+## 🌋 ¿Dónde hay más tsunamis?
+
+- Tipo: por zonas · densidad relativa de tsunamis registrados
+- Fuente: NOAA NCEI, Global Historical Tsunami Database
+
+| # | Zona | Radio | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Japón | 600 km | 1000 |
+| 2 | Indonesia | 900 km | 850 |
+| 3 | Chile | 700 km | 650 |
+| 4 | Aleutianas y Alaska | 750 km | 550 |
+| 5 | Kamchatka y Kuriles | 600 km | 550 |
+| 6 | Papúa Nueva Guinea y Salomón | 600 km | 500 |
+| 7 | Perú | 450 km | 450 |
+| 8 | Filipinas | 500 km | 450 |
+| 9 | Hawái | 300 km | 350 |
+| 10 | Mediterráneo oriental (Grecia e Italia) | 600 km | 350 |
+| 11 | Tonga y Nueva Zelanda | 800 km | 350 |
+| 12 | México y Centroamérica | 700 km | 300 |
+| 13 | Caribe | 500 km | 200 |
+
+## 🌋 ¿Qué países tienen más islas?
+
+- Tipo: por país · cantidad de islas
+- Fuente: Oficinas estadísticas de Suecia, Noruega, Finlandia y Canadá; recuento de Japón (2023); los criterios de conteo varían
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Suecia | 267.570 | 1000 |
+| 2 | Noruega | 239.057 | 945 |
+| 3 | Finlandia | 178.947 | 818 |
+| 4 | Canadá | 52.455 | 443 |
+| 5 | Estados Unidos | 18.617 | 264 |
+| 6 | Indonesia | 17.504 | 256 |
+| 7 | Japón | 14.125 | 230 |
+| 8 | Australia | 8.222 | 175 |
+| 9 | Filipinas | 7.641 | 169 |
+| 10 | Reino Unido | 6.289 | 153 |
+| 11 | Grecia | 6.000 | 150 |
+| 12 | Corea del Sur | 3.300 | 111 |
+| 13 | Estonia | 2.222 | 91 |
+| 14 | Dinamarca | 1.419 | 73 |
+| 15 | Croacia | 1.246 | 68 |
+| 16 | Malasia | 878 | 57 |
+| 17 | Italia | 800 | 55 |
+| 18 | Bahamas | 700 | 51 |
+
+## 🌋 ¿Dónde hay más géiseres?
+
+- Tipo: por zonas · géiseres activos
+- Fuente: Glennon y Pfaff (2003), catálogo mundial de géiseres; Servicio de Parques Nacionales de EE. UU.
+
+| # | Zona | Radio | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Yellowstone (EE. UU.) | 150 km | 1000 |
+| 2 | Valle de los Géiseres (Kamchatka) | 150 km | 400 |
+| 3 | El Tatio (Chile) | 150 km | 350 |
+| 4 | Taupō (Nueva Zelanda) | 150 km | 250 |
+| 5 | Islandia | 150 km | 120 |

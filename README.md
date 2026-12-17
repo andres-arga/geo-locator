@@ -105,6 +105,8 @@ Cada una tiene `category`, `question`, `unit`, `source` y, según `kind`:
 - `"zones"`: `zones` con círculos `{ name, center: [lon, lat], radiusKm, weight }` (weight
   de 0 a 1). Sirve para lo que no sigue fronteras (animales, rayos, volcanes).
 
+Opcional: `note`, un dato que se muestra con la respuesta (útil para las preguntas trampa).
+
 ```bash
 npx tsx scripts/build-heat.ts                              # valida y genera public/data/heat/ + scripts/reports/heat.md
 NODE_USE_ENV_PROXY=1 npx tsx scripts/build-countries.ts   # contornos de países (solo si hace falta regenerarlos)

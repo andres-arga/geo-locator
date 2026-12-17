@@ -3,7 +3,7 @@
   {
    "id": "elefantes",
    "category": "animales",
-   "question": "¿Dónde viven más elefantes?",
+   "question": "¿Dónde viven más elefantes salvajes?",
    "kind": "zones",
    "unit": "densidad relativa de población",
    "source": "UICN, African Elephant Status Report (2016) y estimaciones de elefante asiático (UICN/WWF)",
@@ -193,7 +193,7 @@
   {
    "id": "tigres",
    "category": "animales",
-   "question": "¿Dónde viven los tigres salvajes?",
+   "question": "¿Dónde viven más tigres salvajes?",
    "kind": "zones",
    "unit": "densidad relativa de población",
    "source": "Global Tiger Forum / WWF, estimación mundial 2022 (~5.500 tigres); censo de India 2022",
@@ -563,6 +563,495 @@
    ]
   },
   {
+   "id": "tiburones",
+   "category": "animales",
+   "question": "¿Dónde se encuentran más tiburones?",
+   "kind": "zones",
+   "unit": "diversidad y abundancia relativa de tiburones",
+   "source": "Lucifora, García y Worm (2011), hotspots de diversidad de tiburones; Global FinPrint (MacNeil et al., Nature 2020)",
+   "zones": [
+    {
+     "name": "Gran Barrera y Australia oriental",
+     "center": [
+      150,
+      -20
+     ],
+     "radiusKm": 600,
+     "weight": 1
+    },
+    {
+     "name": "Indonesia (mar de Banda y Célebes)",
+     "center": [
+      125,
+      -5
+     ],
+     "radiusKm": 650,
+     "weight": 0.85
+    },
+    {
+     "name": "Australia occidental",
+     "center": [
+      114,
+      -25
+     ],
+     "radiusKm": 450,
+     "weight": 0.8
+    },
+    {
+     "name": "Sudáfrica y Mozambique",
+     "center": [
+      30,
+      -30
+     ],
+     "radiusKm": 500,
+     "weight": 0.75
+    },
+    {
+     "name": "Taiwán y sur de Japón",
+     "center": [
+      124,
+      26
+     ],
+     "radiusKm": 450,
+     "weight": 0.7
+    },
+    {
+     "name": "Bahamas y Florida",
+     "center": [
+      -78,
+      25
+     ],
+     "radiusKm": 400,
+     "weight": 0.6
+    },
+    {
+     "name": "Galápagos y Coco",
+     "center": [
+      -89,
+      2
+     ],
+     "radiusKm": 450,
+     "weight": 0.6
+    },
+    {
+     "name": "Nueva Caledonia y Fiyi",
+     "center": [
+      170,
+      -19
+     ],
+     "radiusKm": 500,
+     "weight": 0.5
+    },
+    {
+     "name": "Canal de Mozambique y Madagascar",
+     "center": [
+      42,
+      -20
+     ],
+     "radiusKm": 400,
+     "weight": 0.5
+    },
+    {
+     "name": "Mar Rojo",
+     "center": [
+      37,
+      21
+     ],
+     "radiusKm": 400,
+     "weight": 0.45
+    },
+    {
+     "name": "Golfo de California",
+     "center": [
+      -111,
+      26
+     ],
+     "radiusKm": 300,
+     "weight": 0.45
+    }
+   ]
+  },
+  {
+   "id": "orcas",
+   "category": "animales",
+   "question": "¿Dónde se encuentran más orcas salvajes?",
+   "kind": "zones",
+   "unit": "densidad relativa de población",
+   "source": "Forney y Wade (2006), abundancia mundial de orcas (~50.000, más de la mitad en aguas antárticas); NOAA",
+   "zones": [
+    {
+     "name": "Península Antártica y mar de Weddell",
+     "center": [
+      -60,
+      -65
+     ],
+     "radiusKm": 800,
+     "weight": 1
+    },
+    {
+     "name": "Mar de Ross",
+     "center": [
+      175,
+      -74
+     ],
+     "radiusKm": 700,
+     "weight": 0.85
+    },
+    {
+     "name": "Antártida oriental",
+     "center": [
+      75,
+      -66
+     ],
+     "radiusKm": 800,
+     "weight": 0.6
+    },
+    {
+     "name": "Norte de Noruega",
+     "center": [
+      17,
+      70
+     ],
+     "radiusKm": 350,
+     "weight": 0.6
+    },
+    {
+     "name": "Golfo de Alaska y Aleutianas",
+     "center": [
+      -160,
+      55
+     ],
+     "radiusKm": 650,
+     "weight": 0.55
+    },
+    {
+     "name": "Kamchatka y Comandante",
+     "center": [
+      163,
+      54
+     ],
+     "radiusKm": 400,
+     "weight": 0.45
+    },
+    {
+     "name": "Columbia Británica y mar de Salish",
+     "center": [
+      -127,
+      50
+     ],
+     "radiusKm": 300,
+     "weight": 0.4
+    },
+    {
+     "name": "Islandia",
+     "center": [
+      -20,
+      64
+     ],
+     "radiusKm": 300,
+     "weight": 0.35
+    },
+    {
+     "name": "Islas Crozet",
+     "center": [
+      51,
+      -46
+     ],
+     "radiusKm": 300,
+     "weight": 0.3
+    },
+    {
+     "name": "Nueva Zelanda",
+     "center": [
+      174,
+      -40
+     ],
+     "radiusKm": 350,
+     "weight": 0.15
+    },
+    {
+     "name": "Península Valdés",
+     "center": [
+      -64,
+      -42.5
+     ],
+     "radiusKm": 200,
+     "weight": 0.15
+    }
+   ]
+  },
+  {
+   "id": "osos",
+   "category": "animales",
+   "question": "¿Dónde viven más osos salvajes?",
+   "kind": "countries",
+   "unit": "miles de osos (todas las especies)",
+   "source": "UICN, grupo de especialistas en osos; censos nacionales (oso negro americano ~900.000, oso pardo ~200.000); aproximado",
+   "values": {
+    "CAN": 500,
+    "USA": 450,
+    "RUS": 140,
+    "JPN": 55,
+    "CHN": 25,
+    "IND": 15,
+    "ROU": 7,
+    "PER": 5,
+    "TUR": 4,
+    "MEX": 3,
+    "GRL": 3,
+    "SWE": 3,
+    "FIN": 2.3,
+    "BOL": 2,
+    "ECU": 2,
+    "COL": 2,
+    "IDN": 3,
+    "MYS": 2,
+    "IRN": 1.5,
+    "SVK": 1.2,
+    "HRV": 1,
+    "SVN": 1,
+    "GEO": 1,
+    "VEN": 1,
+    "MNG": 1,
+    "EST": 0.7,
+    "BGR": 0.6,
+    "UKR": 0.4,
+    "ESP": 0.4,
+    "GRC": 0.4,
+    "NOR": 0.15,
+    "POL": 0.15,
+    "ITA": 0.1
+   }
+  },
+  {
+   "id": "simios",
+   "category": "animales",
+   "question": "¿Dónde se encuentran más grandes simios salvajes?",
+   "kind": "zones",
+   "unit": "densidad relativa de población (gorilas, chimpancés, bonobos y orangutanes)",
+   "source": "UICN Lista Roja; Strindberg et al. (2018), gorilas y chimpancés del oeste; Voigt et al. (2018), orangutanes de Borneo",
+   "zones": [
+    {
+     "name": "Norte del Congo, sureste de Camerún y Centroafricana",
+     "center": [
+      15.5,
+      2
+     ],
+     "radiusKm": 500,
+     "weight": 1
+    },
+    {
+     "name": "Gabón",
+     "center": [
+      11.5,
+      -0.8
+     ],
+     "radiusKm": 320,
+     "weight": 0.8
+    },
+    {
+     "name": "Borneo (orangutanes)",
+     "center": [
+      114,
+      1
+     ],
+     "radiusKm": 450,
+     "weight": 0.65
+    },
+    {
+     "name": "Cuenca central del Congo (bonobos)",
+     "center": [
+      22,
+      -2
+     ],
+     "radiusKm": 450,
+     "weight": 0.45
+    },
+    {
+     "name": "Este del Congo, Uganda y Ruanda",
+     "center": [
+      29,
+      -1
+     ],
+     "radiusKm": 300,
+     "weight": 0.4
+    },
+    {
+     "name": "Guinea, Sierra Leona y Liberia",
+     "center": [
+      -10,
+      9
+     ],
+     "radiusKm": 400,
+     "weight": 0.35
+    },
+    {
+     "name": "Norte de Sumatra (orangutanes)",
+     "center": [
+      97.5,
+      3.5
+     ],
+     "radiusKm": 200,
+     "weight": 0.35
+    },
+    {
+     "name": "Oeste de Tanzania",
+     "center": [
+      30.5,
+      -5.5
+     ],
+     "radiusKm": 200,
+     "weight": 0.2
+    }
+   ]
+  },
+  {
+   "id": "pumas",
+   "category": "animales",
+   "question": "¿Dónde viven más pumas salvajes?",
+   "kind": "zones",
+   "unit": "densidad relativa (estimada)",
+   "source": "UICN Lista Roja (Puma concolor, 2015); Panthera; estudios de densidad en Torres del Paine y el oeste de EE. UU.",
+   "zones": [
+    {
+     "name": "Montañas Rocosas y oeste de EE. UU.",
+     "center": [
+      -113,
+      42
+     ],
+     "radiusKm": 900,
+     "weight": 1
+    },
+    {
+     "name": "Columbia Británica",
+     "center": [
+      -122,
+      51
+     ],
+     "radiusKm": 350,
+     "weight": 0.75
+    },
+    {
+     "name": "Torres del Paine y Patagonia austral",
+     "center": [
+      -72,
+      -50
+     ],
+     "radiusKm": 350,
+     "weight": 0.8
+    },
+    {
+     "name": "Patagonia argentino-chilena",
+     "center": [
+      -69,
+      -44
+     ],
+     "radiusKm": 550,
+     "weight": 0.6
+    },
+    {
+     "name": "Pantanal",
+     "center": [
+      -57,
+      -18
+     ],
+     "radiusKm": 400,
+     "weight": 0.5
+    },
+    {
+     "name": "Sierra Madre Occidental",
+     "center": [
+      -106,
+      26
+     ],
+     "radiusKm": 500,
+     "weight": 0.5
+    },
+    {
+     "name": "Gran Chaco",
+     "center": [
+      -61,
+      -23
+     ],
+     "radiusKm": 450,
+     "weight": 0.4
+    },
+    {
+     "name": "Amazonía",
+     "center": [
+      -62,
+      -6
+     ],
+     "radiusKm": 900,
+     "weight": 0.25
+    },
+    {
+     "name": "Andes centrales",
+     "center": [
+      -70,
+      -16
+     ],
+     "radiusKm": 500,
+     "weight": 0.3
+    }
+   ]
+  },
+  {
+   "id": "camellos",
+   "category": "animales",
+   "question": "¿Dónde viven más camellos salvajes?",
+   "kind": "zones",
+   "unit": "densidad relativa de población",
+   "source": "Australian Feral Camel Management Project (~300.000 dromedarios cimarrones); UICN (Camelus ferus, ~1.000 en el Gobi)",
+   "note": "Trampa: los camellos del Sahara y de Arabia son domésticos. La mayor población salvaje del mundo son los dromedarios cimarrones de Australia, llevados en el siglo XIX.",
+   "zones": [
+    {
+     "name": "Desiertos del centro de Australia",
+     "center": [
+      131,
+      -25
+     ],
+     "radiusKm": 900,
+     "weight": 1
+    },
+    {
+     "name": "Desiertos de Australia occidental",
+     "center": [
+      123,
+      -23
+     ],
+     "radiusKm": 550,
+     "weight": 0.8
+    },
+    {
+     "name": "Desierto de Gobi (camello bactriano salvaje)",
+     "center": [
+      95,
+      42
+     ],
+     "radiusKm": 400,
+     "weight": 0.07
+    }
+   ]
+  },
+  {
+   "id": "caballos",
+   "category": "animales",
+   "question": "¿Dónde viven más caballos salvajes?",
+   "kind": "countries",
+   "unit": "miles de caballos cimarrones",
+   "source": "Parks Australia y relevamientos de los Alpes australianos; Bureau of Land Management (EE. UU.); aproximado",
+   "note": "Trampa: no son las praderas de EE. UU. ni las estepas de Mongolia. Australia tiene cientos de miles de «brumbies».",
+   "values": {
+    "AUS": 400,
+    "USA": 85,
+    "CAN": 1.5,
+    "MNG": 1,
+    "NAM": 0.2,
+    "NZL": 0.2
+   }
+  },
+  {
    "id": "cafe",
    "category": "comida",
    "question": "¿Dónde se produce más café?",
@@ -808,6 +1297,570 @@
    }
   },
   {
+   "id": "cerveza",
+   "category": "comida",
+   "question": "¿Dónde se produce más cerveza?",
+   "kind": "countries",
+   "unit": "millones de hectolitros (2022)",
+   "source": "Kirin Holdings, Global Beer Production by Country (2022); aproximado",
+   "values": {
+    "CHN": 360,
+    "USA": 194,
+    "BRA": 150,
+    "MEX": 145,
+    "DEU": 88,
+    "RUS": 76,
+    "VNM": 45,
+    "JPN": 48,
+    "GBR": 41,
+    "ESP": 41,
+    "POL": 38,
+    "ZAF": 30,
+    "COL": 25,
+    "IND": 25,
+    "NLD": 24,
+    "NGA": 23,
+    "BEL": 22,
+    "THA": 22,
+    "CZE": 21,
+    "ARG": 21,
+    "CAN": 21,
+    "FRA": 21,
+    "PHL": 18,
+    "KOR": 18,
+    "ITA": 18,
+    "UKR": 17,
+    "ROU": 17,
+    "AUS": 16,
+    "PER": 15,
+    "VEN": 12,
+    "TUR": 9
+   }
+  },
+  {
+   "id": "cerveza-consumo",
+   "category": "comida",
+   "question": "¿Dónde se toma más cerveza por persona?",
+   "kind": "countries",
+   "unit": "litros por persona por año",
+   "perCapita": true,
+   "source": "Kirin Holdings, Global Beer Consumption by Country (2022); aproximado",
+   "values": {
+    "CZE": 184,
+    "AUT": 107,
+    "POL": 99,
+    "ROU": 97,
+    "DEU": 92,
+    "ESP": 88,
+    "LTU": 89,
+    "HRV": 85,
+    "IRL": 80,
+    "LVA": 80,
+    "SVK": 80,
+    "EST": 78,
+    "HUN": 77,
+    "SVN": 76,
+    "BGR": 75,
+    "PAN": 75,
+    "FIN": 72,
+    "USA": 72,
+    "AUS": 71,
+    "NLD": 70,
+    "GBR": 68,
+    "MEX": 68,
+    "BEL": 67,
+    "NAM": 85,
+    "GAB": 75,
+    "BRA": 63,
+    "NZL": 60,
+    "CAN": 60,
+    "ZAF": 60,
+    "VEN": 60,
+    "PRT": 58,
+    "RUS": 52,
+    "PER": 50,
+    "COL": 48,
+    "ARG": 45,
+    "CHL": 45,
+    "VNM": 45,
+    "DNK": 60,
+    "SWE": 50,
+    "KOR": 35,
+    "JPN": 35,
+    "ITA": 35,
+    "FRA": 33,
+    "CHN": 25,
+    "TUR": 11,
+    "IND": 2
+   }
+  },
+  {
+   "id": "cafe-consumo",
+   "category": "comida",
+   "question": "¿Dónde se toma más café por persona?",
+   "kind": "countries",
+   "unit": "kg de café por persona por año",
+   "perCapita": true,
+   "source": "Organización Internacional del Café (OIC) y Statista; aproximado",
+   "note": "Los países que más café producen (Brasil, Vietnam, Colombia) no son los que más toman: el podio es nórdico.",
+   "values": {
+    "FIN": 12,
+    "NOR": 9.9,
+    "ISL": 9,
+    "DNK": 8.7,
+    "NLD": 8.4,
+    "SWE": 8.2,
+    "CHE": 7.9,
+    "BEL": 6.8,
+    "LUX": 6.5,
+    "CAN": 6.5,
+    "BIH": 6.2,
+    "AUT": 6.1,
+    "BRA": 6,
+    "ITA": 5.9,
+    "SVN": 5.8,
+    "DEU": 5.5,
+    "GRC": 5.4,
+    "FRA": 5.4,
+    "HRV": 5.1,
+    "LBN": 4.8,
+    "EST": 4.5,
+    "ESP": 4.5,
+    "PRT": 4.3,
+    "USA": 4.2,
+    "JPN": 3.6,
+    "POL": 3,
+    "AUS": 3,
+    "GBR": 2.8,
+    "ETH": 2.4,
+    "KOR": 2.3,
+    "COL": 2,
+    "RUS": 1.8,
+    "MEX": 1.5,
+    "ARG": 1,
+    "CHL": 1,
+    "URY": 0.5,
+    "CHN": 0.1,
+    "IND": 0.1
+   }
+  },
+  {
+   "id": "vodka",
+   "category": "comida",
+   "question": "¿Dónde se produce más vodka?",
+   "kind": "countries",
+   "unit": "millones de litros por año (estimación)",
+   "source": "Rosstat; IWSR; datos de productores (Absolut, Finlandia, Grey Goose); estimación",
+   "values": {
+    "RUS": 800,
+    "POL": 260,
+    "USA": 250,
+    "UKR": 120,
+    "SWE": 110,
+    "BLR": 90,
+    "KAZ": 60,
+    "GBR": 60,
+    "DEU": 40,
+    "FIN": 30,
+    "FRA": 30,
+    "LVA": 25,
+    "LTU": 15,
+    "NLD": 15,
+    "CAN": 15,
+    "MNG": 10,
+    "EST": 10
+   }
+  },
+  {
+   "id": "vodka-consumo",
+   "category": "comida",
+   "question": "¿Dónde se toma más vodka por persona?",
+   "kind": "countries",
+   "unit": "litros de vodka por persona por año (estimación)",
+   "perCapita": true,
+   "source": "OMS (consumo de destilados por país) e IWSR; estimación",
+   "values": {
+    "RUS": 6,
+    "BLR": 5.5,
+    "UKR": 3.5,
+    "POL": 3.5,
+    "KAZ": 3,
+    "LVA": 3,
+    "LTU": 3,
+    "EST": 2.5,
+    "MNG": 2.5,
+    "USA": 2,
+    "MDA": 1.5,
+    "FIN": 1.5,
+    "KGZ": 1.5,
+    "CAN": 1.2,
+    "GBR": 1,
+    "CZE": 1,
+    "SVK": 1,
+    "ARM": 1,
+    "SWE": 0.8,
+    "IRL": 0.8,
+    "NOR": 0.8,
+    "GEO": 0.8,
+    "BGR": 0.8,
+    "DEU": 0.6,
+    "AUS": 0.6,
+    "NZL": 0.6,
+    "FRA": 0.5,
+    "ISR": 0.5
+   }
+  },
+  {
+   "id": "alcohol",
+   "category": "comida",
+   "question": "¿Dónde se toman más bebidas alcohólicas por persona?",
+   "kind": "countries",
+   "unit": "litros de alcohol puro por persona mayor de 15 años",
+   "perCapita": true,
+   "source": "OMS, Global status report on alcohol and health (datos 2019); aproximado",
+   "values": {
+    "ROU": 17,
+    "GEO": 14.5,
+    "CZE": 14.4,
+    "LVA": 13.2,
+    "MDA": 12.9,
+    "LTU": 12.8,
+    "ESP": 12.7,
+    "LUX": 12.6,
+    "DEU": 12.2,
+    "UGA": 12.2,
+    "FRA": 12.2,
+    "BGR": 12.2,
+    "PRT": 12.1,
+    "IRL": 12,
+    "AUT": 11.9,
+    "SVK": 11.6,
+    "POL": 11.6,
+    "HUN": 11.5,
+    "BEL": 11.1,
+    "HRV": 11,
+    "EST": 11,
+    "SVN": 11,
+    "GBR": 11,
+    "RUS": 10.5,
+    "CHE": 10.5,
+    "AUS": 10.4,
+    "DNK": 10,
+    "FIN": 10,
+    "NZL": 10,
+    "USA": 9.8,
+    "ZAF": 9.5,
+    "NLD": 9.4,
+    "NGA": 9.4,
+    "CHL": 9.3,
+    "URY": 9,
+    "CAN": 8.9,
+    "KOR": 8.7,
+    "VNM": 8.6,
+    "ARG": 8,
+    "JPN": 7.9,
+    "BRA": 7.7,
+    "ITA": 7.7,
+    "THA": 7.1,
+    "PER": 6.3,
+    "CHN": 6,
+    "COL": 5.6,
+    "MEX": 5.5,
+    "IND": 4.9,
+    "TUR": 1.4,
+    "IRN": 1,
+    "PAK": 0.3,
+    "SAU": 0.2,
+    "EGY": 0.2,
+    "IDN": 0.1
+   }
+  },
+  {
+   "id": "kiwis",
+   "category": "comida",
+   "question": "¿De dónde se exportan más kiwis?",
+   "kind": "countries",
+   "unit": "miles de toneladas exportadas por año",
+   "source": "FAOSTAT e ITC Trade Map (≈2022); aproximado",
+   "note": "China cultiva más de la mitad de los kiwis del mundo, pero casi no los exporta.",
+   "values": {
+    "NZL": 600,
+    "ITA": 330,
+    "GRC": 260,
+    "CHL": 160,
+    "BEL": 140,
+    "IRN": 120,
+    "NLD": 110,
+    "FRA": 60,
+    "ESP": 40,
+    "PRT": 25,
+    "USA": 20,
+    "TUR": 15
+   }
+  },
+  {
+   "id": "sandias",
+   "category": "comida",
+   "question": "¿De dónde se exportan más sandías?",
+   "kind": "countries",
+   "unit": "miles de toneladas exportadas por año",
+   "source": "ITC Trade Map y FAOSTAT (≈2022); aproximado",
+   "values": {
+    "ESP": 900,
+    "MEX": 850,
+    "IRN": 400,
+    "VNM": 300,
+    "GRC": 250,
+    "BRA": 230,
+    "MAR": 200,
+    "NLD": 200,
+    "GTM": 160,
+    "ITA": 150,
+    "USA": 150,
+    "MYS": 120,
+    "TUR": 80,
+    "PAN": 80,
+    "HND": 60,
+    "KAZ": 60,
+    "UZB": 50,
+    "CRI": 40
+   }
+  },
+  {
+   "id": "frutillas",
+   "category": "comida",
+   "question": "¿De dónde se exportan más frutillas (fresas)?",
+   "kind": "countries",
+   "unit": "miles de toneladas de fruta fresca exportadas por año",
+   "source": "ITC Trade Map (fresas frescas, ≈2022); aproximado",
+   "values": {
+    "ESP": 300,
+    "MEX": 200,
+    "USA": 120,
+    "GRC": 70,
+    "NLD": 60,
+    "EGY": 50,
+    "MAR": 40,
+    "BEL": 40,
+    "TUR": 20,
+    "ITA": 15,
+    "DEU": 15,
+    "FRA": 15,
+    "CHN": 15,
+    "POL": 10,
+    "PRT": 10
+   }
+  },
+  {
+   "id": "arroz",
+   "category": "comida",
+   "question": "¿Dónde se come más arroz por persona?",
+   "kind": "countries",
+   "unit": "kg por persona por año",
+   "perCapita": true,
+   "source": "FAOSTAT, disponibilidad alimentaria (arroz elaborado); aproximado",
+   "values": {
+    "BGD": 180,
+    "LAO": 185,
+    "KHM": 175,
+    "MMR": 170,
+    "VNM": 150,
+    "IDN": 140,
+    "PHL": 130,
+    "THA": 115,
+    "SLE": 110,
+    "LKA": 110,
+    "MDG": 110,
+    "NPL": 100,
+    "GIN": 100,
+    "LBR": 100,
+    "MYS": 80,
+    "CHN": 80,
+    "IND": 70,
+    "SEN": 70,
+    "KOR": 60,
+    "CIV": 60,
+    "CUB": 60,
+    "PAN": 60,
+    "JPN": 50,
+    "MLI": 50,
+    "PER": 50,
+    "CRI": 50,
+    "ECU": 45,
+    "EGY": 40,
+    "COL": 40,
+    "BRA": 35,
+    "IRN": 35,
+    "USA": 10,
+    "ESP": 10,
+    "ITA": 9,
+    "ARG": 8
+   }
+  },
+  {
+   "id": "pasta",
+   "category": "comida",
+   "question": "¿Dónde se come más pasta por persona?",
+   "kind": "countries",
+   "unit": "kg por persona por año",
+   "perCapita": true,
+   "source": "International Pasta Organisation, World Pasta Industry Survey (≈2021); aproximado",
+   "note": "Túnez es el segundo país del mundo que más pasta come por persona, después de Italia.",
+   "values": {
+    "ITA": 23.1,
+    "TUN": 17,
+    "VEN": 12,
+    "GRC": 12.2,
+    "PER": 9.5,
+    "CHE": 9,
+    "USA": 9,
+    "CHL": 9,
+    "SWE": 9,
+    "ARG": 9,
+    "IRN": 8.5,
+    "FRA": 8.3,
+    "URY": 8,
+    "DEU": 8,
+    "RUS": 7,
+    "AUT": 7,
+    "HRV": 7,
+    "EST": 7,
+    "CAN": 6.5,
+    "TUR": 6.5,
+    "BRA": 6,
+    "HUN": 6,
+    "SVN": 6,
+    "ECU": 6,
+    "PRT": 6,
+    "ESP": 5,
+    "NLD": 5,
+    "BOL": 5,
+    "MEX": 4,
+    "AUS": 4,
+    "GBR": 3.5,
+    "JPN": 1.7
+   }
+  },
+  {
+   "id": "pollo",
+   "category": "comida",
+   "question": "¿Dónde se come más pollo por persona?",
+   "kind": "countries",
+   "unit": "kg de carne de ave por persona por año",
+   "perCapita": true,
+   "source": "OCDE-FAO Agricultural Outlook (≈2022); aproximado",
+   "values": {
+    "ISR": 62,
+    "USA": 51,
+    "MYS": 50,
+    "KWT": 50,
+    "JAM": 50,
+    "PER": 48,
+    "AUS": 47,
+    "BRA": 45,
+    "ARG": 45,
+    "SAU": 45,
+    "ARE": 45,
+    "NZL": 40,
+    "PAN": 40,
+    "CHL": 38,
+    "CAN": 37,
+    "ZAF": 36,
+    "COL": 35,
+    "MEX": 33,
+    "GBR": 30,
+    "RUS": 30,
+    "ESP": 30,
+    "POL": 30,
+    "ECU": 30,
+    "IRN": 25,
+    "UKR": 25,
+    "URY": 25,
+    "JPN": 22,
+    "TUR": 22,
+    "PRY": 20,
+    "CHN": 13,
+    "IND": 3
+   }
+  },
+  {
+   "id": "papas",
+   "category": "comida",
+   "question": "¿Dónde se producen más papas?",
+   "kind": "countries",
+   "unit": "millones de toneladas (2022)",
+   "source": "FAOSTAT (2022); aproximado",
+   "note": "Trampa: la papa es originaria de los Andes, pero hoy China e India producen más de un tercio del total mundial.",
+   "values": {
+    "CHN": 95,
+    "IND": 56,
+    "UKR": 20,
+    "RUS": 19,
+    "USA": 18,
+    "DEU": 11,
+    "BGD": 10,
+    "FRA": 8.7,
+    "PAK": 8,
+    "POL": 7,
+    "NLD": 6.7,
+    "PER": 6,
+    "EGY": 6,
+    "CAN": 5.7,
+    "BLR": 5,
+    "GBR": 5,
+    "DZA": 5,
+    "IRN": 5,
+    "TUR": 5,
+    "KAZ": 4,
+    "BRA": 4,
+    "BEL": 4,
+    "COL": 3,
+    "ARG": 2.5,
+    "MEX": 2,
+    "IRL": 0.4
+   }
+  },
+  {
+   "id": "chocolate",
+   "category": "comida",
+   "question": "¿Dónde se come más chocolate por persona?",
+   "kind": "countries",
+   "unit": "kg por persona por año",
+   "perCapita": true,
+   "source": "ICCO y Statista (consumo de chocolate por país); aproximado",
+   "note": "Trampa: Costa de Marfil y Ghana producen casi el 60 % del cacao del mundo, pero comen muy poco chocolate.",
+   "values": {
+    "CHE": 11,
+    "DEU": 9.5,
+    "AUT": 8,
+    "IRL": 8,
+    "GBR": 7.5,
+    "NOR": 8,
+    "SWE": 7,
+    "DNK": 7,
+    "BEL": 6,
+    "FIN": 6,
+    "EST": 6,
+    "CZE": 6,
+    "FRA": 6,
+    "NLD": 5,
+    "AUS": 5,
+    "POL": 5,
+    "USA": 4.4,
+    "RUS": 4,
+    "CAN": 4,
+    "ITA": 3,
+    "ESP": 3,
+    "BRA": 2.5,
+    "JPN": 2,
+    "ARG": 1.5,
+    "MEX": 0.8,
+    "CIV": 0.5,
+    "GHA": 0.5,
+    "CHN": 0.2
+   }
+  },
+  {
    "id": "tenis",
    "category": "deportes",
    "question": "¿Dónde se juega más al tenis?",
@@ -947,6 +2000,201 @@
     "KAZ": 10,
     "IRN": 20,
     "UKR": 40
+   }
+  },
+  {
+   "id": "futbol",
+   "category": "deportes",
+   "question": "¿Dónde se juega más al fútbol?",
+   "kind": "countries",
+   "unit": "millones de jugadores",
+   "source": "FIFA Big Count 2006 (el último censo mundial de jugadores, federados y no federados)",
+   "note": "En números absolutos ganan los países más poblados: en China, EE. UU. e India hay más jugadores que en Brasil o Argentina.",
+   "values": {
+    "CHN": 26.2,
+    "USA": 24.5,
+    "IND": 20.6,
+    "DEU": 16.3,
+    "BRA": 13.2,
+    "MEX": 8.5,
+    "IDN": 7.1,
+    "NGA": 6.7,
+    "BGD": 6.3,
+    "RUS": 5.8,
+    "ITA": 5.0,
+    "JPN": 4.8,
+    "ETH": 4.6,
+    "ZAF": 4.5,
+    "FRA": 4.2,
+    "GBR": 4.1,
+    "COL": 3.0,
+    "EGY": 3.0,
+    "PAK": 2.9,
+    "ESP": 2.8,
+    "ARG": 2.6,
+    "IRN": 1.5,
+    "KOR": 1.1,
+    "NLD": 1.1
+   }
+  },
+  {
+   "id": "surf",
+   "category": "deportes",
+   "question": "¿Dónde se practica más surf?",
+   "kind": "countries",
+   "unit": "millones de surfistas (estimación)",
+   "source": "SFIA (EE. UU.), Surfing Australia, International Surfing Association y estimaciones de la industria; aproximado",
+   "values": {
+    "USA": 3.3,
+    "BRA": 2.5,
+    "AUS": 2.5,
+    "JPN": 2,
+    "FRA": 0.7,
+    "ESP": 0.6,
+    "GBR": 0.5,
+    "ZAF": 0.4,
+    "MEX": 0.4,
+    "PRT": 0.3,
+    "PER": 0.3,
+    "NZL": 0.3,
+    "IDN": 0.3,
+    "CHL": 0.2,
+    "CRI": 0.1,
+    "ARG": 0.1
+   }
+  },
+  {
+   "id": "rugby",
+   "category": "deportes",
+   "question": "¿Dónde se juega más al rugby?",
+   "kind": "countries",
+   "unit": "índice relativo de jugadores",
+   "source": "World Rugby, informes anuales (jugadores registrados, ≈2019); índice aproximado",
+   "note": "Por habitante, Nueva Zelanda, Fiyi y Samoa están muy por encima; en cantidad total gana el Reino Unido.",
+   "values": {
+    "GBR": 100,
+    "ZAF": 70,
+    "FRA": 60,
+    "NZL": 40,
+    "AUS": 40,
+    "IRL": 25,
+    "JPN": 25,
+    "USA": 25,
+    "ARG": 20,
+    "ITA": 15,
+    "FJI": 12,
+    "CAN": 8,
+    "KEN": 8,
+    "GEO": 6,
+    "ESP": 6,
+    "ROU": 5,
+    "MDG": 5,
+    "WSM": 4,
+    "CHL": 4,
+    "RUS": 4,
+    "URY": 3,
+    "TON": 3,
+    "BRA": 3,
+    "CHN": 3,
+    "ZWE": 3,
+    "NAM": 2,
+    "PRT": 2,
+    "DEU": 2,
+    "UGA": 2
+   }
+  },
+  {
+   "id": "voley",
+   "category": "deportes",
+   "question": "¿Dónde se juega más al vóley?",
+   "kind": "countries",
+   "unit": "índice relativo de jugadores",
+   "source": "FIVB (estimaciones de las federaciones) y encuestas nacionales de deporte; índice aproximado",
+   "values": {
+    "CHN": 100,
+    "BRA": 80,
+    "USA": 70,
+    "IND": 50,
+    "IDN": 45,
+    "PHL": 35,
+    "JPN": 35,
+    "RUS": 30,
+    "ITA": 25,
+    "TUR": 25,
+    "POL": 20,
+    "IRN": 20,
+    "THA": 15,
+    "MEX": 15,
+    "DEU": 15,
+    "FRA": 12,
+    "ARG": 10,
+    "KOR": 10,
+    "NLD": 8,
+    "PER": 8,
+    "EGY": 8,
+    "CAN": 8,
+    "SRB": 6,
+    "CUB": 6,
+    "VEN": 6
+   }
+  },
+  {
+   "id": "basquet",
+   "category": "deportes",
+   "question": "¿Dónde se juega más al básquet?",
+   "kind": "countries",
+   "unit": "millones de jugadores (estimación)",
+   "source": "Asociación China de Básquet y FIBA (~300 millones en China); SFIA (~27 millones en EE. UU.); estimación",
+   "note": "Trampa: la NBA está en EE. UU., pero en China juegan al básquet unas diez veces más personas.",
+   "values": {
+    "CHN": 300,
+    "USA": 27,
+    "PHL": 10,
+    "IND": 6,
+    "BRA": 5,
+    "TUR": 3,
+    "ESP": 3,
+    "ITA": 3,
+    "FRA": 3,
+    "DEU": 2,
+    "ARG": 2,
+    "MEX": 2,
+    "LTU": 0.3,
+    "SRB": 0.4,
+    "GRC": 0.5,
+    "AUS": 1.5,
+    "CAN": 1.5,
+    "JPN": 2,
+    "KOR": 1
+   }
+  },
+  {
+   "id": "golf",
+   "category": "deportes",
+   "question": "¿Dónde se juega más al golf?",
+   "kind": "countries",
+   "unit": "millones de jugadores",
+   "source": "R&A, Golf Around the World; National Golf Foundation (EE. UU.); aproximado",
+   "note": "Escocia es la cuna del golf, pero los que más juegan son EE. UU., Japón, Canadá y Corea del Sur.",
+   "values": {
+    "USA": 26,
+    "JPN": 8,
+    "CAN": 6,
+    "KOR": 5,
+    "GBR": 3,
+    "AUS": 1.2,
+    "CHN": 1,
+    "DEU": 0.7,
+    "SWE": 0.5,
+    "FRA": 0.4,
+    "IRL": 0.4,
+    "NLD": 0.4,
+    "ZAF": 0.4,
+    "ESP": 0.3,
+    "DNK": 0.15,
+    "ARG": 0.1,
+    "MEX": 0.1,
+    "NZL": 0.3
    }
   },
   {
@@ -1153,6 +2401,347 @@
     "TKM": 0.2,
     "SDN": 0.06,
     "SDS": 0.15
+   }
+  },
+  {
+   "id": "diamantes",
+   "category": "industria",
+   "question": "¿De dónde se extraen más diamantes naturales?",
+   "kind": "countries",
+   "unit": "millones de quilates (2022)",
+   "source": "Proceso de Kimberley, estadísticas anuales 2022; aproximado",
+   "note": "Rusia, no Sudáfrica, es el mayor productor de diamantes del mundo.",
+   "values": {
+    "RUS": 41.9,
+    "BWA": 24.8,
+    "CAN": 16.2,
+    "COD": 9.9,
+    "AGO": 8.8,
+    "ZAF": 5,
+    "ZWE": 4.5,
+    "NAM": 2.1,
+    "SLE": 0.7,
+    "LSO": 0.7,
+    "TZA": 0.4,
+    "AUS": 0.1
+   }
+  },
+  {
+   "id": "carbon",
+   "category": "industria",
+   "question": "¿De dónde se extrae más carbón?",
+   "kind": "countries",
+   "unit": "millones de toneladas (2023)",
+   "source": "Energy Institute, Statistical Review of World Energy 2024; aproximado",
+   "values": {
+    "CHN": 4660,
+    "IND": 1010,
+    "IDN": 775,
+    "USA": 525,
+    "AUS": 460,
+    "RUS": 435,
+    "ZAF": 230,
+    "KAZ": 115,
+    "DEU": 105,
+    "POL": 100,
+    "TUR": 85,
+    "MNG": 80,
+    "COL": 55,
+    "VNM": 45,
+    "CAN": 45,
+    "CZE": 30
+   }
+  },
+  {
+   "id": "gas",
+   "category": "industria",
+   "question": "¿De dónde se extrae más gas natural?",
+   "kind": "countries",
+   "unit": "miles de millones de m³ (2023)",
+   "source": "Energy Institute, Statistical Review of World Energy 2024; aproximado",
+   "values": {
+    "USA": 1035,
+    "RUS": 586,
+    "IRN": 252,
+    "CHN": 234,
+    "CAN": 190,
+    "QAT": 181,
+    "AUS": 153,
+    "NOR": 117,
+    "SAU": 114,
+    "DZA": 101,
+    "TKM": 80,
+    "MYS": 77,
+    "EGY": 57,
+    "IDN": 57,
+    "ARE": 57,
+    "UZB": 47,
+    "NGA": 45,
+    "ARG": 40,
+    "OMN": 40,
+    "AZE": 37,
+    "PAK": 30,
+    "KAZ": 28,
+    "MEX": 26,
+    "TTO": 26,
+    "THA": 25,
+    "VEN": 25,
+    "BGD": 22,
+    "BRA": 22
+   }
+  },
+  {
+   "id": "nuclear",
+   "category": "industria",
+   "question": "¿Dónde hay más plantas de energía nuclear?",
+   "kind": "countries",
+   "unit": "reactores en operación (≈2024)",
+   "source": "OIEA, Power Reactor Information System (PRIS)",
+   "values": {
+    "USA": 94,
+    "FRA": 56,
+    "CHN": 56,
+    "RUS": 36,
+    "JPN": 33,
+    "KOR": 26,
+    "IND": 22,
+    "CAN": 19,
+    "UKR": 15,
+    "GBR": 9,
+    "ESP": 7,
+    "SWE": 6,
+    "CZE": 6,
+    "PAK": 6,
+    "FIN": 5,
+    "SVK": 5,
+    "BEL": 5,
+    "HUN": 4,
+    "CHE": 4,
+    "ARE": 4,
+    "ARG": 3,
+    "BRA": 2,
+    "BGR": 2,
+    "MEX": 2,
+    "ROU": 2,
+    "ZAF": 2,
+    "BLR": 2,
+    "IRN": 1,
+    "ARM": 1,
+    "SVN": 1,
+    "NLD": 1
+   }
+  },
+  {
+   "id": "armas-nucleares",
+   "category": "industria",
+   "question": "¿Qué países tienen más armas nucleares?",
+   "kind": "countries",
+   "unit": "ojivas nucleares (inventario estimado, 2024)",
+   "source": "SIPRI Yearbook 2024",
+   "values": {
+    "RUS": 5580,
+    "USA": 5044,
+    "CHN": 500,
+    "FRA": 290,
+    "GBR": 225,
+    "IND": 172,
+    "PAK": 170,
+    "ISR": 90,
+    "PRK": 50
+   }
+  },
+  {
+   "id": "tesla",
+   "category": "industria",
+   "question": "¿Dónde se venden más Tesla?",
+   "kind": "countries",
+   "unit": "miles de autos vendidos (2024)",
+   "source": "Registros nacionales de patentamientos (CPCA China, Cox Automotive EE. UU., ACEA Europa); aproximado",
+   "values": {
+    "CHN": 657,
+    "USA": 630,
+    "GBR": 50,
+    "DEU": 37,
+    "AUS": 38,
+    "FRA": 35,
+    "CAN": 30,
+    "KOR": 30,
+    "NOR": 27,
+    "TUR": 26,
+    "NLD": 25,
+    "BEL": 18,
+    "SWE": 15,
+    "ESP": 15,
+    "ITA": 15,
+    "TWN": 15,
+    "DNK": 15,
+    "CHE": 10,
+    "ISR": 10,
+    "JPN": 8,
+    "AUT": 8,
+    "MEX": 8,
+    "NZL": 5,
+    "THA": 5
+   }
+  },
+  {
+   "id": "celulares",
+   "category": "industria",
+   "question": "¿Dónde se fabrican más teléfonos celulares?",
+   "kind": "countries",
+   "unit": "% de la producción mundial (estimación)",
+   "source": "Counterpoint Research y estimaciones de la industria (≈2023); aproximado",
+   "values": {
+    "CHN": 65,
+    "IND": 17,
+    "VNM": 12,
+    "BRA": 2,
+    "IDN": 2,
+    "KOR": 1,
+    "BGD": 1
+   }
+  },
+  {
+   "id": "relojes",
+   "category": "industria",
+   "question": "¿Dónde se fabrican más relojes de lujo?",
+   "kind": "countries",
+   "unit": "% del valor mundial de relojes de alta gama (estimación)",
+   "source": "Federación de la Industria Relojera Suiza (FH); Deloitte, Swiss Watch Industry Study; estimación",
+   "values": {
+    "CHE": 85,
+    "JPN": 4,
+    "DEU": 3,
+    "CHN": 3,
+    "FRA": 2,
+    "ITA": 1,
+    "GBR": 0.5,
+    "AUT": 0.3
+   }
+  },
+  {
+   "id": "aviones",
+   "category": "industria",
+   "question": "¿Dónde se fabrican más aviones?",
+   "kind": "countries",
+   "unit": "aviones entregados por año (comerciales y ejecutivos, por país de ensamblaje final)",
+   "source": "Boeing, Airbus y Embraer (entregas 2023); GAMA (aviación ejecutiva); estimación",
+   "values": {
+    "USA": 1100,
+    "FRA": 380,
+    "DEU": 230,
+    "CAN": 200,
+    "BRA": 180,
+    "CHE": 130,
+    "CHN": 80,
+    "CZE": 30,
+    "RUS": 20,
+    "ESP": 15
+   }
+  },
+  {
+   "id": "perfumes",
+   "category": "industria",
+   "question": "¿Dónde se producen más perfumes?",
+   "kind": "countries",
+   "unit": "miles de millones de US$ exportados (perfumes y aguas de tocador)",
+   "source": "ITC Trade Map, partida 3303 (≈2022); aproximado",
+   "values": {
+    "FRA": 7.6,
+    "ESP": 1.8,
+    "USA": 1.6,
+    "ARE": 1.4,
+    "ITA": 1.2,
+    "GBR": 1,
+    "DEU": 1,
+    "NLD": 0.6,
+    "SGP": 0.5,
+    "POL": 0.5,
+    "CHN": 0.4,
+    "BEL": 0.4,
+    "BRA": 0.1
+   }
+  },
+  {
+   "id": "oro",
+   "category": "industria",
+   "question": "¿De dónde se extrae más oro?",
+   "kind": "countries",
+   "unit": "toneladas por año (2023)",
+   "source": "USGS, Mineral Commodity Summaries 2024; aproximado",
+   "note": "Trampa: Sudáfrica fue el mayor productor durante casi un siglo, pero hoy lo superan China, Rusia y Australia.",
+   "values": {
+    "CHN": 370,
+    "RUS": 310,
+    "AUS": 310,
+    "CAN": 200,
+    "USA": 170,
+    "KAZ": 130,
+    "GHA": 130,
+    "MEX": 120,
+    "IDN": 110,
+    "UZB": 100,
+    "ZAF": 100,
+    "PER": 100,
+    "SDN": 70,
+    "MLI": 70,
+    "BRA": 60,
+    "BFA": 60,
+    "PNG": 60,
+    "TZA": 60,
+    "COL": 50,
+    "ARG": 50,
+    "CHL": 30,
+    "KGZ": 20
+   }
+  },
+  {
+   "id": "reservas-oro",
+   "category": "industria",
+   "question": "¿Qué países guardan más oro en sus bancos centrales?",
+   "kind": "countries",
+   "unit": "toneladas de oro en reservas oficiales (≈2024)",
+   "source": "World Gold Council, reservas oficiales de oro",
+   "note": "Italia y Francia guardan casi tanto oro como Rusia y China, y el Líbano tiene más que el Reino Unido.",
+   "values": {
+    "USA": 8133,
+    "DEU": 3352,
+    "ITA": 2452,
+    "FRA": 2437,
+    "RUS": 2335,
+    "CHN": 2264,
+    "CHE": 1040,
+    "JPN": 846,
+    "IND": 840,
+    "NLD": 612,
+    "TUR": 585,
+    "POL": 448,
+    "PRT": 383,
+    "UZB": 380,
+    "SAU": 323,
+    "GBR": 310,
+    "KAZ": 300,
+    "LBN": 287,
+    "ESP": 282,
+    "AUT": 280,
+    "THA": 235,
+    "BEL": 227,
+    "SGP": 220,
+    "DZA": 174,
+    "VEN": 161,
+    "PHL": 160,
+    "IRQ": 145,
+    "BRA": 130,
+    "EGY": 127,
+    "SWE": 126,
+    "ZAF": 125,
+    "MEX": 120,
+    "LBY": 117,
+    "GRC": 114,
+    "QAT": 110,
+    "KOR": 104,
+    "ROU": 103,
+    "ARG": 61
    }
   },
   {
@@ -1505,6 +3094,372 @@
      ],
      "radiusKm": 200,
      "weight": 0.2
+    }
+   ]
+  },
+  {
+   "id": "terremotos",
+   "category": "naturaleza",
+   "question": "¿Dónde hay más terremotos?",
+   "kind": "zones",
+   "unit": "densidad relativa de sismos de magnitud 5 o más",
+   "source": "USGS, catálogo de sismos M≥5; densidad aproximada",
+   "zones": [
+    {
+     "name": "Japón",
+     "center": [
+      140,
+      37
+     ],
+     "radiusKm": 600,
+     "weight": 1
+    },
+    {
+     "name": "Indonesia (Sumatra, Java y Molucas)",
+     "center": [
+      115,
+      -4
+     ],
+     "radiusKm": 900,
+     "weight": 0.9
+    },
+    {
+     "name": "Tonga, Fiyi y Kermadec",
+     "center": [
+      -176,
+      -22
+     ],
+     "radiusKm": 600,
+     "weight": 0.85
+    },
+    {
+     "name": "Papúa Nueva Guinea y Salomón",
+     "center": [
+      152,
+      -6
+     ],
+     "radiusKm": 600,
+     "weight": 0.85
+    },
+    {
+     "name": "Chile y sur del Perú",
+     "center": [
+      -71,
+      -25
+     ],
+     "radiusKm": 800,
+     "weight": 0.8
+    },
+    {
+     "name": "Filipinas",
+     "center": [
+      124,
+      11
+     ],
+     "radiusKm": 500,
+     "weight": 0.75
+    },
+    {
+     "name": "Aleutianas y Alaska",
+     "center": [
+      -165,
+      53
+     ],
+     "radiusKm": 800,
+     "weight": 0.75
+    },
+    {
+     "name": "Kamchatka y Kuriles",
+     "center": [
+      155,
+      48
+     ],
+     "radiusKm": 600,
+     "weight": 0.7
+    },
+    {
+     "name": "México y Centroamérica",
+     "center": [
+      -95,
+      15
+     ],
+     "radiusKm": 700,
+     "weight": 0.65
+    },
+    {
+     "name": "Taiwán",
+     "center": [
+      121,
+      23.5
+     ],
+     "radiusKm": 250,
+     "weight": 0.6
+    },
+    {
+     "name": "Nueva Zelanda",
+     "center": [
+      175,
+      -40
+     ],
+     "radiusKm": 450,
+     "weight": 0.5
+    },
+    {
+     "name": "Irán, Turquía e Himalaya",
+     "center": [
+      60,
+      33
+     ],
+     "radiusKm": 1100,
+     "weight": 0.5
+    },
+    {
+     "name": "Ecuador y Colombia",
+     "center": [
+      -78,
+      0
+     ],
+     "radiusKm": 450,
+     "weight": 0.5
+    },
+    {
+     "name": "Grecia y el Egeo",
+     "center": [
+      24,
+      38
+     ],
+     "radiusKm": 400,
+     "weight": 0.4
+    },
+    {
+     "name": "California",
+     "center": [
+      -119,
+      36
+     ],
+     "radiusKm": 400,
+     "weight": 0.4
+    },
+    {
+     "name": "Caribe",
+     "center": [
+      -68,
+      17
+     ],
+     "radiusKm": 500,
+     "weight": 0.3
+    }
+   ]
+  },
+  {
+   "id": "tsunamis",
+   "category": "naturaleza",
+   "question": "¿Dónde hay más tsunamis?",
+   "kind": "zones",
+   "unit": "densidad relativa de tsunamis registrados",
+   "source": "NOAA NCEI, Global Historical Tsunami Database",
+   "zones": [
+    {
+     "name": "Japón",
+     "center": [
+      140,
+      37
+     ],
+     "radiusKm": 600,
+     "weight": 1
+    },
+    {
+     "name": "Indonesia",
+     "center": [
+      115,
+      -4
+     ],
+     "radiusKm": 900,
+     "weight": 0.85
+    },
+    {
+     "name": "Chile",
+     "center": [
+      -72,
+      -30
+     ],
+     "radiusKm": 700,
+     "weight": 0.65
+    },
+    {
+     "name": "Aleutianas y Alaska",
+     "center": [
+      -160,
+      56
+     ],
+     "radiusKm": 750,
+     "weight": 0.55
+    },
+    {
+     "name": "Kamchatka y Kuriles",
+     "center": [
+      155,
+      48
+     ],
+     "radiusKm": 600,
+     "weight": 0.55
+    },
+    {
+     "name": "Papúa Nueva Guinea y Salomón",
+     "center": [
+      152,
+      -6
+     ],
+     "radiusKm": 600,
+     "weight": 0.5
+    },
+    {
+     "name": "Perú",
+     "center": [
+      -77,
+      -12
+     ],
+     "radiusKm": 450,
+     "weight": 0.45
+    },
+    {
+     "name": "Filipinas",
+     "center": [
+      124,
+      11
+     ],
+     "radiusKm": 500,
+     "weight": 0.45
+    },
+    {
+     "name": "Hawái",
+     "center": [
+      -156,
+      20
+     ],
+     "radiusKm": 300,
+     "weight": 0.35
+    },
+    {
+     "name": "Mediterráneo oriental (Grecia e Italia)",
+     "center": [
+      22,
+      38
+     ],
+     "radiusKm": 600,
+     "weight": 0.35
+    },
+    {
+     "name": "Tonga y Nueva Zelanda",
+     "center": [
+      -178,
+      -30
+     ],
+     "radiusKm": 800,
+     "weight": 0.35
+    },
+    {
+     "name": "México y Centroamérica",
+     "center": [
+      -95,
+      15
+     ],
+     "radiusKm": 700,
+     "weight": 0.3
+    },
+    {
+     "name": "Caribe",
+     "center": [
+      -68,
+      17
+     ],
+     "radiusKm": 500,
+     "weight": 0.2
+    }
+   ]
+  },
+  {
+   "id": "islas",
+   "category": "naturaleza",
+   "question": "¿Qué países tienen más islas?",
+   "kind": "countries",
+   "unit": "cantidad de islas",
+   "source": "Oficinas estadísticas de Suecia, Noruega, Finlandia y Canadá; recuento de Japón (2023); los criterios de conteo varían",
+   "note": "Trampa: Indonesia y Filipinas tienen miles de islas, pero Suecia tiene más de 260.000 (la mayoría, islotes en sus costas y lagos).",
+   "values": {
+    "SWE": 267570,
+    "NOR": 239057,
+    "FIN": 178947,
+    "CAN": 52455,
+    "USA": 18617,
+    "IDN": 17504,
+    "JPN": 14125,
+    "AUS": 8222,
+    "PHL": 7641,
+    "GBR": 6289,
+    "GRC": 6000,
+    "KOR": 3300,
+    "EST": 2222,
+    "DNK": 1419,
+    "HRV": 1246,
+    "MYS": 878,
+    "ITA": 800,
+    "BHS": 700
+   }
+  },
+  {
+   "id": "geiseres",
+   "category": "naturaleza",
+   "question": "¿Dónde hay más géiseres?",
+   "kind": "zones",
+   "unit": "géiseres activos",
+   "source": "Glennon y Pfaff (2003), catálogo mundial de géiseres; Servicio de Parques Nacionales de EE. UU.",
+   "note": "Trampa: la palabra «géiser» viene de Islandia, pero casi la mitad de los géiseres del mundo están en Yellowstone.",
+   "zones": [
+    {
+     "name": "Yellowstone (EE. UU.)",
+     "center": [
+      -110.7,
+      44.5
+     ],
+     "radiusKm": 150,
+     "weight": 1
+    },
+    {
+     "name": "Valle de los Géiseres (Kamchatka)",
+     "center": [
+      160.1,
+      54.4
+     ],
+     "radiusKm": 150,
+     "weight": 0.4
+    },
+    {
+     "name": "El Tatio (Chile)",
+     "center": [
+      -68,
+      -22.3
+     ],
+     "radiusKm": 150,
+     "weight": 0.35
+    },
+    {
+     "name": "Taupō (Nueva Zelanda)",
+     "center": [
+      176.2,
+      -38.5
+     ],
+     "radiusKm": 150,
+     "weight": 0.25
+    },
+    {
+     "name": "Islandia",
+     "center": [
+      -20.3,
+      64.3
+     ],
+     "radiusKm": 150,
+     "weight": 0.12
     }
    ]
   }

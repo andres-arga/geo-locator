@@ -330,6 +330,7 @@ fieldset.modes legend { grid-column: 1 / -1; }
 .heat-q { margin: 0; font-size: 19px; font-weight: 700; line-height: 1.25; }
 .heat-points { margin: 0; font-size: 22px; font-variant-numeric: tabular-nums; }
 .heat-where, .heat-source { margin: 0; font-size: 13px; }
+.heat-note { margin: 0; font-size: 13px; padding: 8px 10px; border-radius: 8px; background: #fff7ed; border: 1px solid #fed7aa; }
 .heat-sub { margin: 6px 0 0; font-size: 14px; }
 .heat-rank { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 5px; font-size: 13px; }
 .heat-rank li { display: grid; grid-template-columns: minmax(0, 1.3fr) 1fr auto; gap: 8px; align-items: center; }
