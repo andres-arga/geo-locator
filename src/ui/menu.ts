@@ -17,7 +17,7 @@ export type GameMode = "places" | "heat";
 
 export const GAME_MODES: Record<GameMode, { label: string; emoji: string; help?: string }> = {
   places: { label: "Ubicar lugares", emoji: "📍", help: "Arrastrá lugares icónicos al mapa." },
-  heat: { label: "Mapa de calor", emoji: "🔥" },
+  heat: { label: "Mapa de calor", emoji: "🔥", help: "Respondé preguntas de cultura general buscando aproximarte lo más posible." },
 };
 
 export interface Settings extends GameOptions {
