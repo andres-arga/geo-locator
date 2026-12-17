@@ -16,7 +16,7 @@ Generado por `npm run data`. Revisar los valores marcados.
 - Centroide: 12.492346, 41.890267 · Ø eq. 139 m
 - Modificadores: solo posición
 
-### Petra: El Tesoro (`petra`)
+### Ciudad de Petra (`petra`)
 - Candidatos: `way/488848937` Al-Khazneh · `node/6359859686` 
 - Elemento usado: `way/488848937` (fijado)
 - Centroide: 35.451525, 30.322075 · Ø eq. 10 m

@@ -36,7 +36,7 @@
     },
     {
       "id": "petra",
-      "name": "Petra: El Tesoro",
+      "name": "Ciudad de Petra",
       "select": "nwr[\"name:en\"~\"Treasury|Khazneh\"]",
       "bbox": [
         35.4315,
