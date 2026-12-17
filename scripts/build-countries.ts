@@ -1,5 +1,5 @@
 /**
- * Country outlines for the heat-map mode ("¿Dónde hay más…?").
+ * Country outlines for the heat-map mode ("Mapa de calor").
  *
  * Source: Natural Earth 1:50m Admin 0 countries (public domain), simplified so the
  * file stays small. Each feature keeps only its code (ADM0_A3) and Spanish name.

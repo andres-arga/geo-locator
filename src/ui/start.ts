@@ -5,7 +5,7 @@ function intro(mode: GameMode): string {
   if (mode === "heat") {
     return `<header class="start-head">
             <h1 id="start-title">Geo Locator</h1>
-            <p class="start-city">🔥 ¿Dónde hay más…?</p>
+            <p class="start-city">🔥 Mapa de calor</p>
           </header>
           <ul class="start-how">
             <li><span aria-hidden="true">❓</span><span>Cada pregunta tiene su mapa de calor: dónde viven más elefantes, dónde se produce más café…</span></li>

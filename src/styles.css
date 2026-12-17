@@ -299,7 +299,7 @@ fieldset.cities { flex-direction: row; flex-wrap: wrap; gap: 6px 18px; }
 @media (prefers-reduced-motion: reduce) { .clock.danger { animation: none; } }
 
 /* ------------------------------------------------------------ game modes */
-/* "¿Dónde hay más…?" uses an orange accent so it never looks like the places game. */
+/* "Mapa de calor" uses an orange accent so it never looks like the places game. */
 body.mode-heat { --accent: #c2410c; }
 body.mode-heat .summary-list li:hover, body.mode-heat .summary-list li:focus-visible { background: #fff4ea; }
 body.mode-heat .summary-list li.selected { background: #ffe6d1; }

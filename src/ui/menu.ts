@@ -12,12 +12,12 @@ export type BestLookup = (s: Settings) => BestScore | null;
 /** Quick game (ROUNDS_PER_GAME random places) or full game (every place of the selection). */
 export type GameLength = "quick" | "full";
 
-/** "places": drag iconic places onto a map. "heat": "¿Dónde hay más…?" heat-map questions. */
+/** "places": drag iconic places onto a map. "heat": "Mapa de calor" questions. */
 export type GameMode = "places" | "heat";
 
-export const GAME_MODES: Record<GameMode, { label: string; emoji: string; help: string }> = {
+export const GAME_MODES: Record<GameMode, { label: string; emoji: string; help?: string }> = {
   places: { label: "Ubicar lugares", emoji: "📍", help: "Arrastrá lugares icónicos al mapa." },
-  heat: { label: "¿Dónde hay más…?", emoji: "🔥", help: "Encontrá las zonas más calientes del mundo." },
+  heat: { label: "Mapa de calor", emoji: "🔥" },
 };
 
 export interface Settings extends GameOptions {
@@ -153,7 +153,7 @@ export function mountSettingsForm(
     const record = best?.(eff);
     const modes = (Object.entries(GAME_MODES) as [GameMode, (typeof GAME_MODES)[GameMode]][])
       .map(([id, m]) => `<label class="mode-tab mode-${id}"><input type="radio" name="mode" value="${id}" ${draft.mode === id ? "checked" : ""}>
-          <span><span class="mode-emoji" aria-hidden="true">${m.emoji}</span><strong>${m.label}</strong><span class="muted">${m.help}</span></span></label>`)
+          <span><span class="mode-emoji" aria-hidden="true">${m.emoji}</span><strong>${m.label}</strong>${m.help ? `<span class="muted">${m.help}</span>` : ""}</span></label>`)
       .join("");
     const modeTabs = `<fieldset class="modes"><legend>Modo de juego</legend>${modes}</fieldset>`;
     const recordHtml = `<p class="menu-best">${record

@@ -2,7 +2,7 @@ import { booleanPointInPolygon, distance, pointToPolygonDistance } from "@turf/t
 import type { Feature, FeatureCollection, MultiPolygon, Polygon } from "geojson";
 
 /**
- * "¿Dónde hay más…?" mode: each question has a heat map (values per country or
+ * "Mapa de calor" mode: each question has a heat map (values per country or
  * weighted zones) and the player drops one pin where they think the heat is highest.
  */
 

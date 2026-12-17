@@ -19,7 +19,7 @@ interface Round {
 }
 
 /**
- * "¿Dónde hay más…?" game: one question per round, the player drops a pin on the
+ * "Mapa de calor" game: one question per round, the player drops a pin on the
  * world map and gets points by how hot that spot is in the question's heat map.
  */
 export class HeatGameController {

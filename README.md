@@ -5,7 +5,7 @@ creas que están. Opcionalmente, acertá también su **tamaño** y hacia dónde 
 **fachada**. Mapas: Buenos Aires (CABA) y Córdoba, con 25 lugares cada una, y el
 **Mundo**, con 28 maravillas y lugares famosos.
 
-Segundo modo, **¿Dónde hay más…?**: preguntas con un mapa de calor mundial (dónde viven
+Segundo modo, **Mapa de calor**: preguntas con un mapa de calor mundial (dónde viven
 más elefantes, dónde se produce más café…); el jugador pone un pin donde cree que hay
 más concentración.
 
@@ -35,7 +35,7 @@ Sitio 100 % estático (Vite + TypeScript + MapLibre GL JS + turf.js), sin backen
   (o vale 0 si no se llegó a soltar).
 - Los récords se guardan en el navegador, uno por combinación de opciones.
 
-### Modo «¿Dónde hay más…?»
+### Modo «Mapa de calor»
 
 - Se elige en la pantalla de inicio (*Modo de juego*) y usa un acento naranja.
 - Mapa mundial sin países ni nombres (costas, bosques, desiertos y hielo). Se toca el
@@ -95,7 +95,7 @@ Todo se define en [`scripts/sources/caba.places.json`](scripts/sources/caba.plac
 Después: `npm run data`, revisar `scripts/reports/caba.md` y la página `/debug.html`
 (huella, centroide y flecha de fachada de cada lugar sobre el mapa).
 
-#### Preguntas del modo «¿Dónde hay más…?»
+#### Preguntas del modo «Mapa de calor»
 
 Las preguntas están en [`scripts/sources/heat.questions.json`](scripts/sources/heat.questions.json).
 Cada una tiene `category`, `question`, `unit`, `source` y, según `kind`:
@@ -158,7 +158,7 @@ tests/            tests unitarios
 
 - Datos del mapa y de los lugares © [colaboradores de OpenStreetMap](https://www.openstreetmap.org/copyright), licencia ODbL.
 - Mapa base: [Protomaps](https://protomaps.com) (extracto PMTiles de OSM).
-- Contornos de países del modo «¿Dónde hay más…?»: [Natural Earth](https://www.naturalearthdata.com) (dominio público).
+- Contornos de países del modo «Mapa de calor»: [Natural Earth](https://www.naturalearthdata.com) (dominio público).
 - Datos de los mapas de calor: las fuentes de cada pregunta están en `scripts/reports/heat.md`.
 - Fuente: Noto Sans (SIL Open Font License).
 - Ilustraciones de los lugares: SVG propios del proyecto.
