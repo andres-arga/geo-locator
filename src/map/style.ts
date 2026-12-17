@@ -200,10 +200,22 @@ export function buildStyle(city: CityConfig, baseUrl: string): StyleSpecificatio
 
 const EMPTY: GeoJSON.FeatureCollection = { type: "FeatureCollection", features: [] };
 
+/** Soft natural colours for the world map's land cover (Protomaps `landcover` kinds). */
+const WORLD_LANDCOVER: Record<string, string> = {
+  forest: "#c9dcb0",
+  grassland: "#e2e8c4",
+  scrub: "#e4e2c0",
+  farmland: "#ece8cc",
+  barren: "#efdfbf",
+  glacier: "#fbfcfd",
+};
+
 /**
- * World map (Protomaps extract up to z6): land, sea and lakes in every level,
- * country borders in easy/medium and country names (Spanish) in easy only.
- * Never cities, roads, regions or POIs: they would give places away.
+ * World map (Protomaps extract up to z6; every layer here is already in that file):
+ * - all levels: land cover (forest, desert, ice…), sea and lakes;
+ * - easy/medium: country and province borders, motorways/trunks and rivers;
+ * - easy only: urban areas, city dots and country names (Spanish).
+ * Never city names or POIs: they would give places away.
  */
 function buildWorldStyle(city: CityConfig, baseUrl: string): StyleSpecification {
   const abs = (p: string) => new URL(p, baseUrl).href;
@@ -219,6 +231,30 @@ function buildWorldStyle(city: CityConfig, baseUrl: string): StyleSpecification 
       metadata: meta(ALL),
     },
     {
+      // Natural land cover (forests, grassland, deserts, ice): already in the world tiles,
+      // so it adds no download weight and gives the map texture without naming anything.
+      id: "landcover",
+      type: "fill",
+      source: "osm",
+      "source-layer": "landcover",
+      filter: ["in", ["get", "kind"], ["literal", Object.keys(WORLD_LANDCOVER)]],
+      paint: {
+        "fill-color": ["match", ["get", "kind"], ...Object.entries(WORLD_LANDCOVER).flat(), COLORS.cityBlank],
+        "fill-opacity": ["interpolate", ["linear"], ["zoom"], 2, 0.75, 6, 0.6],
+      } as never,
+      metadata: meta(ALL),
+    },
+    {
+      // Big urban areas as grey patches: shows where the cities are, without their names.
+      id: "urban",
+      type: "fill",
+      source: "osm",
+      "source-layer": "landcover",
+      filter: ["==", ["get", "kind"], "urban_area"],
+      paint: { "fill-color": "#ddd3c6", "fill-opacity": 0.85 },
+      metadata: meta(EASY),
+    },
+    {
       id: "water",
       type: "fill",
       source: "osm",
@@ -226,6 +262,32 @@ function buildWorldStyle(city: CityConfig, baseUrl: string): StyleSpecification 
       filter: ["in", ["geometry-type"], ["literal", ["Polygon", "MultiPolygon"]]],
       paint: { "fill-color": COLORS.water },
       metadata: meta(ALL),
+    },
+    {
+      id: "region-borders",
+      type: "line",
+      source: "osm",
+      "source-layer": "boundaries",
+      filter: ["==", ["get", "kind"], "region"],
+      minzoom: 3,
+      layout: { "line-join": "round" },
+      paint: { "line-color": COLORS.boundary, "line-opacity": 0.3, "line-width": 0.6, "line-dasharray": [3, 2] },
+      metadata: meta(EASY_MEDIUM),
+    },
+    {
+      id: "world-roads",
+      type: "line",
+      source: "osm",
+      "source-layer": "roads",
+      filter: ["in", ["get", "kind_detail"], ["literal", ["motorway", "trunk"]]],
+      minzoom: 3,
+      layout: { "line-cap": "round", "line-join": "round" },
+      paint: {
+        "line-color": "#d9a66b",
+        "line-opacity": ["interpolate", ["linear"], ["zoom"], 3, 0.45, 6, 0.8],
+        "line-width": ["interpolate", ["linear"], ["zoom"], 3, 0.4, 6, 1, 8, 1.8],
+      },
+      metadata: meta(EASY_MEDIUM),
     },
     {
       id: "rivers",
@@ -249,6 +311,22 @@ function buildWorldStyle(city: CityConfig, baseUrl: string): StyleSpecification 
         "line-width": ["interpolate", ["linear"], ["zoom"], 1, 0.5, 6, 1.4],
       },
       metadata: meta(EASY_MEDIUM),
+    },
+    {
+      // Cities as plain dots, never with their names (a "París" label would give the answer away).
+      id: "city-dots",
+      type: "circle",
+      source: "osm",
+      "source-layer": "places",
+      filter: ["all", ["==", ["get", "kind"], "locality"], ["==", ["get", "kind_detail"], "city"]],
+      minzoom: 3,
+      paint: {
+        "circle-color": "#8a7f72",
+        "circle-radius": ["interpolate", ["linear"], ["zoom"], 3, 1.2, 6, 2.2, 8, 3],
+        "circle-stroke-color": "#ffffff",
+        "circle-stroke-width": 0.6,
+      },
+      metadata: meta(EASY),
     },
     {
       id: "country-names",

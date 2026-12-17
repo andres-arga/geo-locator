@@ -12,7 +12,7 @@
   "places": [
     {
       "id": "chichen-itza",
-      "name": "Chichén Itzá (México)",
+      "name": "Chichén Itzá",
       "select": "nwr[\"name\"~\"Kukul\"]",
       "bbox": [
         -88.5886,
@@ -24,7 +24,7 @@
     },
     {
       "id": "coliseo",
-      "name": "Coliseo (Roma)",
+      "name": "Coliseo",
       "select": "nwr[\"name\"=\"Colosseo\"][\"historic\"]",
       "bbox": [
         12.4722,
@@ -36,7 +36,7 @@
     },
     {
       "id": "petra",
-      "name": "Petra: El Tesoro (Jordania)",
+      "name": "Petra: El Tesoro",
       "select": "nwr[\"name:en\"~\"Treasury|Khazneh\"]",
       "bbox": [
         35.4315,
@@ -48,7 +48,7 @@
     },
     {
       "id": "machu-picchu",
-      "name": "Machu Picchu (Perú)",
+      "name": "Machu Picchu",
       "select": "nwr[\"historic\"=\"archaeological_site\"][\"name\"~\"Machu Picchu|Machupicchu\"]",
       "bbox": [
         -72.625,
@@ -60,7 +60,7 @@
     },
     {
       "id": "taj-mahal",
-      "name": "Taj Mahal (India)",
+      "name": "Taj Mahal",
       "select": "nwr[\"name:en\"=\"Taj Mahal\"]",
       "bbox": [
         78.0221,
@@ -72,7 +72,7 @@
     },
     {
       "id": "piramides-giza",
-      "name": "Gran Pirámide de Guiza (Egipto)",
+      "name": "Gran Pirámide de Guiza",
       "select": "nwr[\"name:en\"~\"Great Pyramid|Khufu\"]",
       "bbox": [
         31.1142,
@@ -84,7 +84,7 @@
     },
     {
       "id": "cristo-redentor",
-      "name": "Cristo Redentor (Río de Janeiro)",
+      "name": "Cristo Redentor",
       "select": "nwr[\"name\"~\"Cristo Redentor\"]",
       "bbox": [
         -43.2305,
@@ -96,7 +96,7 @@
     },
     {
       "id": "torre-eiffel",
-      "name": "Torre Eiffel (París)",
+      "name": "Torre Eiffel",
       "select": "nwr[\"name\"=\"Tour Eiffel\"]",
       "bbox": [
         2.2745,
@@ -108,7 +108,7 @@
     },
     {
       "id": "torre-pisa",
-      "name": "Torre de Pisa (Italia)",
+      "name": "Torre de Pisa",
       "select": "nwr[\"name\"~\"Torre (pendente|di Pisa)|Campanile\"]",
       "bbox": [
         10.3766,
@@ -120,7 +120,7 @@
     },
     {
       "id": "opera-sidney",
-      "name": "Ópera de Sídney (Australia)",
+      "name": "Ópera de Sídney",
       "select": "nwr[\"name\"=\"Sydney Opera House\"]",
       "bbox": [
         151.1953,
@@ -132,7 +132,7 @@
     },
     {
       "id": "estatua-libertad",
-      "name": "Estatua de la Libertad (Nueva York)",
+      "name": "Estatua de la Libertad",
       "select": "nwr[\"name\"~\"Statue of Liberty|Liberty Enlightening\"]",
       "bbox": [
         -74.0645,
@@ -144,7 +144,7 @@
     },
     {
       "id": "big-ben",
-      "name": "Big Ben (Londres)",
+      "name": "Big Ben",
       "select": "nwr[\"name\"~\"Elizabeth Tower|Big Ben\"]",
       "bbox": [
         -0.1446,
@@ -156,7 +156,7 @@
     },
     {
       "id": "sagrada-familia",
-      "name": "Sagrada Familia (Barcelona)",
+      "name": "Sagrada Familia",
       "select": "nwr[\"name\"~\"Sagrada Fam\"][\"building\"]",
       "bbox": [
         2.1544,
@@ -168,7 +168,7 @@
     },
     {
       "id": "golden-gate",
-      "name": "Puente Golden Gate (San Francisco)",
+      "name": "Puente Golden Gate",
       "select": "nwr[\"man_made\"=\"bridge\"][\"name\"=\"Golden Gate Bridge\"]",
       "bbox": [
         -122.4983,
@@ -180,7 +180,7 @@
     },
     {
       "id": "obelisco",
-      "name": "Obelisco de Buenos Aires",
+      "name": "Obelisco",
       "select": "nwr[\"man_made\"=\"obelisk\"][\"name\"~\"Obelisco\"]",
       "bbox": [
         -58.4016,
@@ -192,7 +192,7 @@
     },
     {
       "id": "monte-rushmore",
-      "name": "Monte Rushmore (Estados Unidos)",
+      "name": "Monte Rushmore",
       "select": "nwr[\"name\"~\"Mount Rushmore\"]",
       "bbox": [
         -103.5391,
@@ -204,7 +204,7 @@
     },
     {
       "id": "partenon",
-      "name": "Partenón (Atenas)",
+      "name": "Partenón",
       "select": "nwr[\"name:en\"=\"Parthenon\"]",
       "bbox": [
         23.7067,
@@ -216,7 +216,7 @@
     },
     {
       "id": "titanic",
-      "name": "Titanic (naufragio, Atlántico Norte)",
+      "name": "Naufragio del Titanic",
       "select": "nwr[\"historic\"=\"wreck\"][\"name\"~\"Titanic\"]",
       "bbox": [
         -50.2469,
@@ -228,7 +228,7 @@
     },
     {
       "id": "stonehenge",
-      "name": "Stonehenge (Inglaterra)",
+      "name": "Stonehenge",
       "select": "nwr[\"name\"=\"Stonehenge\"]",
       "bbox": [
         -1.8462,
@@ -240,7 +240,7 @@
     },
     {
       "id": "burj-khalifa",
-      "name": "Burj Khalifa (Dubái)",
+      "name": "Burj Khalifa",
       "select": "nwr[\"name:en\"~\"Burj Khalifa\"][\"building\"]",
       "bbox": [
         55.2544,
@@ -252,7 +252,7 @@
     },
     {
       "id": "arco-triunfo",
-      "name": "Arco del Triunfo (París)",
+      "name": "Arco del Triunfo",
       "select": "nwr[\"name\"~\"Arc de Triomphe\"]",
       "bbox": [
         2.275,
@@ -264,7 +264,7 @@
     },
     {
       "id": "san-pedro",
-      "name": "Basílica de San Pedro (Vaticano)",
+      "name": "Basílica de San Pedro",
       "select": "nwr[\"name\"~\"Basilica (Papale )?di San Pietro\"]",
       "bbox": [
         12.4334,
@@ -276,7 +276,7 @@
     },
     {
       "id": "fontana-trevi",
-      "name": "Fontana di Trevi (Roma)",
+      "name": "Fontana di Trevi",
       "select": "nwr[\"name\"=\"Fontana di Trevi\"]",
       "bbox": [
         12.4633,
@@ -288,7 +288,7 @@
     },
     {
       "id": "empire-state",
-      "name": "Empire State Building (Nueva York)",
+      "name": "Empire State Building",
       "point": [
         -73.98566,
         40.74844
@@ -296,7 +296,7 @@
     },
     {
       "id": "iguazu",
-      "name": "Cataratas del Iguazú: Garganta del Diablo",
+      "name": "Garganta del Diablo",
       "select": "nwr[\"name\"~\"Garganta del Diablo|Garganta do Diabo\"]",
       "bbox": [
         -54.5172,
@@ -308,7 +308,7 @@
     },
     {
       "id": "ciudad-prohibida",
-      "name": "Ciudad Prohibida (Pekín)",
+      "name": "Ciudad Prohibida",
       "select": "nwr[\"name:en\"~\"Forbidden City|Palace Museum\"]",
       "bbox": [
         116.3772,
@@ -320,7 +320,7 @@
     },
     {
       "id": "torres-petronas",
-      "name": "Torres Petronas (Kuala Lumpur)",
+      "name": "Torres Petronas",
       "select": "nwr[\"name\"~\"Petronas\"][\"building\"]",
       "bbox": [
         101.6917,
@@ -332,7 +332,7 @@
     },
     {
       "id": "monte-fuji",
-      "name": "Monte Fuji (Japón)",
+      "name": "Monte Fuji",
       "select": "nwr[\"natural\"=\"volcano\"][\"name\"~\"富士山\"]",
       "bbox": [
         138.6474,

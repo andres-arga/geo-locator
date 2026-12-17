@@ -4,7 +4,7 @@
  "places": [
   {
    "id": "chichen-itza",
-   "name": "Chichén Itzá (México)",
+   "name": "Chichén Itzá",
    "category": "landmark",
    "osm": "relation/3370923",
    "centroid": [
@@ -117,7 +117,7 @@
   },
   {
    "id": "coliseo",
-   "name": "Coliseo (Roma)",
+   "name": "Coliseo",
    "category": "landmark",
    "osm": "relation/1834818",
    "centroid": [
@@ -238,7 +238,7 @@
   },
   {
    "id": "petra",
-   "name": "Petra: El Tesoro (Jordania)",
+   "name": "Petra: El Tesoro",
    "category": "landmark",
    "osm": "way/488848937",
    "centroid": [
@@ -287,7 +287,7 @@
   },
   {
    "id": "machu-picchu",
-   "name": "Machu Picchu (Perú)",
+   "name": "Machu Picchu",
    "category": "landmark",
    "osm": "way/157376572",
    "centroid": [
@@ -592,7 +592,7 @@
   },
   {
    "id": "taj-mahal",
-   "name": "Taj Mahal (India)",
+   "name": "Taj Mahal",
    "category": "landmark",
    "osm": "way/375257537",
    "centroid": [
@@ -669,7 +669,7 @@
   },
   {
    "id": "piramides-giza",
-   "name": "Gran Pirámide de Guiza (Egipto)",
+   "name": "Gran Pirámide de Guiza",
    "category": "landmark",
    "osm": "way/4420397",
    "centroid": [
@@ -718,7 +718,7 @@
   },
   {
    "id": "cristo-redentor",
-   "name": "Cristo Redentor (Río de Janeiro)",
+   "name": "Cristo Redentor",
    "category": "landmark",
    "osm": "node/745762402",
    "centroid": [
@@ -767,7 +767,7 @@
   },
   {
    "id": "torre-eiffel",
-   "name": "Torre Eiffel (París)",
+   "name": "Torre Eiffel",
    "category": "landmark",
    "osm": "relation/7245531",
    "centroid": [
@@ -812,7 +812,7 @@
   },
   {
    "id": "torre-pisa",
-   "name": "Torre de Pisa (Italia)",
+   "name": "Torre de Pisa",
    "category": "landmark",
    "osm": "relation/12982355",
    "centroid": [
@@ -865,7 +865,7 @@
   },
   {
    "id": "opera-sidney",
-   "name": "Ópera de Sídney (Australia)",
+   "name": "Ópera de Sídney",
    "category": "landmark",
    "osm": "relation/9596872",
    "centroid": [
@@ -974,7 +974,7 @@
   },
   {
    "id": "estatua-libertad",
-   "name": "Estatua de la Libertad (Nueva York)",
+   "name": "Estatua de la Libertad",
    "category": "landmark",
    "osm": "way/32965412",
    "centroid": [
@@ -1099,7 +1099,7 @@
   },
   {
    "id": "big-ben",
-   "name": "Big Ben (Londres)",
+   "name": "Big Ben",
    "category": "landmark",
    "osm": "way/123557148",
    "centroid": [
@@ -1148,7 +1148,7 @@
   },
   {
    "id": "sagrada-familia",
-   "name": "Sagrada Familia (Barcelona)",
+   "name": "Sagrada Familia",
    "category": "landmark",
    "osm": "relation/9194723",
    "centroid": [
@@ -1467,7 +1467,7 @@
   },
   {
    "id": "golden-gate",
-   "name": "Puente Golden Gate (San Francisco)",
+   "name": "Puente Golden Gate",
    "category": "landmark",
    "osm": "relation/21407754",
    "centroid": [
@@ -1516,7 +1516,7 @@
   },
   {
    "id": "obelisco",
-   "name": "Obelisco de Buenos Aires",
+   "name": "Obelisco",
    "category": "landmark",
    "osm": "way/1332861812",
    "centroid": [
@@ -1565,7 +1565,7 @@
   },
   {
    "id": "monte-rushmore",
-   "name": "Monte Rushmore (Estados Unidos)",
+   "name": "Monte Rushmore",
    "category": "landmark",
    "osm": "relation/3508600",
    "centroid": [
@@ -1718,7 +1718,7 @@
   },
   {
    "id": "partenon",
-   "name": "Partenón (Atenas)",
+   "name": "Partenón",
    "category": "landmark",
    "osm": "way/910010406",
    "centroid": [
@@ -1767,7 +1767,7 @@
   },
   {
    "id": "titanic",
-   "name": "Titanic (naufragio, Atlántico Norte)",
+   "name": "Naufragio del Titanic",
    "category": "landmark",
    "osm": "way/452421116",
    "centroid": [
@@ -1816,7 +1816,7 @@
   },
   {
    "id": "stonehenge",
-   "name": "Stonehenge (Inglaterra)",
+   "name": "Stonehenge",
    "category": "landmark",
    "osm": "way/37118074",
    "centroid": [
@@ -1921,7 +1921,7 @@
   },
   {
    "id": "burj-khalifa",
-   "name": "Burj Khalifa (Dubái)",
+   "name": "Burj Khalifa",
    "category": "landmark",
    "osm": "way/446646206",
    "centroid": [
@@ -2050,7 +2050,7 @@
   },
   {
    "id": "arco-triunfo",
-   "name": "Arco del Triunfo (París)",
+   "name": "Arco del Triunfo",
    "category": "landmark",
    "osm": "relation/11837335",
    "centroid": [
@@ -2103,7 +2103,7 @@
   },
   {
    "id": "san-pedro",
-   "name": "Basílica de San Pedro (Vaticano)",
+   "name": "Basílica de San Pedro",
    "category": "landmark",
    "osm": "relation/18531045",
    "centroid": [
@@ -2226,7 +2226,7 @@
   },
   {
    "id": "fontana-trevi",
-   "name": "Fontana di Trevi (Roma)",
+   "name": "Fontana di Trevi",
    "category": "landmark",
    "osm": "relation/13448560",
    "centroid": [
@@ -2275,7 +2275,7 @@
   },
   {
    "id": "empire-state",
-   "name": "Empire State Building (Nueva York)",
+   "name": "Empire State Building",
    "category": "landmark",
    "osm": "",
    "centroid": [
@@ -2372,7 +2372,7 @@
   },
   {
    "id": "iguazu",
-   "name": "Cataratas del Iguazú: Garganta del Diablo",
+   "name": "Garganta del Diablo",
    "category": "landmark",
    "osm": "node/446408446",
    "centroid": [
@@ -2421,7 +2421,7 @@
   },
   {
    "id": "ciudad-prohibida",
-   "name": "Ciudad Prohibida (Pekín)",
+   "name": "Ciudad Prohibida",
    "category": "landmark",
    "osm": "relation/9511883",
    "centroid": [
@@ -2502,7 +2502,7 @@
   },
   {
    "id": "torres-petronas",
-   "name": "Torres Petronas (Kuala Lumpur)",
+   "name": "Torres Petronas",
    "category": "landmark",
    "osm": "way/279944536",
    "centroid": [
@@ -2639,7 +2639,7 @@
   },
   {
    "id": "monte-fuji",
-   "name": "Monte Fuji (Japón)",
+   "name": "Monte Fuji",
    "category": "landmark",
    "osm": "node/714354378",
    "centroid": [

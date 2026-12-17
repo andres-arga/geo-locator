@@ -92,9 +92,9 @@ const LEVEL_HELP: Record<MapLevel, string> = {
 };
 
 const WORLD_LEVEL_HELP: Record<MapLevel, string> = {
-  easy: "Países con sus límites y nombres, mares, lagos y ríos.",
-  medium: "Límites de los países, sin nombres.",
-  hard: "Solo continentes y océanos.",
+  easy: "Países con nombres, provincias, rutas, ríos y ciudades (sin nombres).",
+  medium: "Límites de países y provincias, rutas y ríos, sin nombres.",
+  hard: "Solo continentes, océanos y relieve natural (bosques, desiertos, hielo).",
 };
 
 /**
