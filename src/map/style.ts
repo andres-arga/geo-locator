@@ -255,6 +255,17 @@ function buildWorldStyle(city: CityConfig, baseUrl: string): StyleSpecification 
       metadata: meta(EASY),
     },
     {
+      // Medium/hard: fill urban areas like farmland, so big cities don't show up as
+      // blank holes in the vegetation.
+      id: "urban-masked",
+      type: "fill",
+      source: "osm",
+      "source-layer": "landcover",
+      filter: ["==", ["get", "kind"], "urban_area"],
+      paint: { "fill-color": WORLD_LANDCOVER.farmland, "fill-opacity": 0.75 },
+      metadata: meta(["medium", "hard"]),
+    },
+    {
       id: "water",
       type: "fill",
       source: "osm",
@@ -285,7 +296,7 @@ function buildWorldStyle(city: CityConfig, baseUrl: string): StyleSpecification 
       paint: {
         "line-color": "#d9a66b",
         "line-opacity": ["interpolate", ["linear"], ["zoom"], 3, 0.45, 6, 0.8],
-        "line-width": ["interpolate", ["linear"], ["zoom"], 3, 0.4, 6, 1, 8, 1.8],
+        "line-width": ["interpolate", ["linear"], ["zoom"], 3, 0.4, 6, 1, 8, 1.8, 11, 2.6],
       },
       metadata: meta(EASY_MEDIUM),
     },
@@ -295,7 +306,7 @@ function buildWorldStyle(city: CityConfig, baseUrl: string): StyleSpecification 
       source: "osm",
       "source-layer": "water",
       filter: ["in", ["geometry-type"], ["literal", ["LineString", "MultiLineString"]]],
-      paint: { "line-color": COLORS.water, "line-width": ["interpolate", ["linear"], ["zoom"], 3, 0.5, 8, 1.6] },
+      paint: { "line-color": COLORS.water, "line-width": ["interpolate", ["linear"], ["zoom"], 3, 0.5, 8, 1.6, 11, 2.4] },
       metadata: meta(EASY_MEDIUM),
     },
     {
@@ -322,7 +333,7 @@ function buildWorldStyle(city: CityConfig, baseUrl: string): StyleSpecification 
       minzoom: 3,
       paint: {
         "circle-color": "#8a7f72",
-        "circle-radius": ["interpolate", ["linear"], ["zoom"], 3, 1.2, 6, 2.2, 8, 3],
+        "circle-radius": ["interpolate", ["linear"], ["zoom"], 3, 1.2, 6, 2.2, 8, 3, 11, 4],
         "circle-stroke-color": "#ffffff",
         "circle-stroke-width": 0.6,
       },

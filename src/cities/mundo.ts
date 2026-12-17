@@ -10,7 +10,7 @@ export const mundo: CityConfig = {
   center: [10, 25],
   zoom: 1.6,
   minZoom: 1,
-  maxZoom: 8,
+  maxZoom: 11,
   tiles: "tiles/mundo.pmtiles",
   places: "data/cities/mundo/places.json",
   // The Vatican's label sits right on St. Peter's.
