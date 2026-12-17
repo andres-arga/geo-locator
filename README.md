@@ -5,6 +5,10 @@ creas que están. Opcionalmente, acertá también su **tamaño** y hacia dónde 
 **fachada**. Mapas: Buenos Aires (CABA) y Córdoba, con 25 lugares cada una, y el
 **Mundo**, con 28 maravillas y lugares famosos.
 
+Segundo modo, **¿Dónde hay más…?**: preguntas con un mapa de calor mundial (dónde viven
+más elefantes, dónde se produce más café…); el jugador pone un pin donde cree que hay
+más concentración.
+
 **Jugar:** https://andres-arga.github.io/geo-locator/ · **Revisión de datos:** [`/debug.html`](https://andres-arga.github.io/geo-locator/debug.html)
 
 Sitio 100 % estático (Vite + TypeScript + MapLibre GL JS + turf.js), sin backend.
@@ -30,6 +34,16 @@ Sitio 100 % estático (Vite + TypeScript + MapLibre GL JS + turf.js), sin backen
   lugar. El tiempo que sobra suma hasta +20 %; si se acaba, la pieza se confirma donde esté
   (o vale 0 si no se llegó a soltar).
 - Los récords se guardan en el navegador, uno por combinación de opciones.
+
+### Modo «¿Dónde hay más…?»
+
+- Se elige en la pantalla de inicio (*Modo de juego*) y usa un acento naranja.
+- Mapa mundial sin países ni nombres (costas, bosques, desiertos y hielo). Se toca el
+  mapa para poner el pin, se puede mover y se confirma.
+- Puntaje por pregunta: `1000 × intensidad × exp(−d / 500 km)`, tomando la zona que más
+  rinda. Dentro de la zona más caliente: 1000. Por país, intensidad = √(valor / máximo).
+- Partida rápida (7 preguntas) o completa (todas). Al final: total, desempeño por
+  categoría (Animales, Comida, Deportes, Industria, Naturaleza) y el mapa de cada pregunta.
 
 ## Desarrollo
 
@@ -81,6 +95,21 @@ Todo se define en [`scripts/sources/caba.places.json`](scripts/sources/caba.plac
 Después: `npm run data`, revisar `scripts/reports/caba.md` y la página `/debug.html`
 (huella, centroide y flecha de fachada de cada lugar sobre el mapa).
 
+#### Preguntas del modo «¿Dónde hay más…?»
+
+Las preguntas están en [`scripts/sources/heat.questions.json`](scripts/sources/heat.questions.json).
+Cada una tiene `category`, `question`, `unit`, `source` y, según `kind`:
+
+- `"countries"`: `values` con un número por país (código `ADM0_A3` de Natural Earth, ej.
+  `ARG`, `BRA`, `USA`). Sirve para datos que se publican por país.
+- `"zones"`: `zones` con círculos `{ name, center: [lon, lat], radiusKm, weight }` (weight
+  de 0 a 1). Sirve para lo que no sigue fronteras (animales, rayos, volcanes).
+
+```bash
+npx tsx scripts/build-heat.ts                              # valida y genera public/data/heat/ + scripts/reports/heat.md
+NODE_USE_ENV_PROXY=1 npx tsx scripts/build-countries.ts   # contornos de países (solo si hace falta regenerarlos)
+```
+
 #### Agregar otra ciudad
 
 Crear `src/cities/<ciudad>.ts` (bbox, vista inicial, rutas de datos) y registrarla en
@@ -129,5 +158,7 @@ tests/            tests unitarios
 
 - Datos del mapa y de los lugares © [colaboradores de OpenStreetMap](https://www.openstreetmap.org/copyright), licencia ODbL.
 - Mapa base: [Protomaps](https://protomaps.com) (extracto PMTiles de OSM).
+- Contornos de países del modo «¿Dónde hay más…?»: [Natural Earth](https://www.naturalearthdata.com) (dominio público).
+- Datos de los mapas de calor: las fuentes de cada pregunta están en `scripts/reports/heat.md`.
 - Fuente: Noto Sans (SIL Open Font License).
 - Ilustraciones de los lugares: SVG propios del proyecto.

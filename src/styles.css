@@ -297,3 +297,49 @@ fieldset.cities { flex-direction: row; flex-wrap: wrap; gap: 6px 18px; }
 .timer-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; }
 .fieldset-help { margin: 0; font-size: 12px; }
 @media (prefers-reduced-motion: reduce) { .clock.danger { animation: none; } }
+
+/* ------------------------------------------------------------ game modes */
+/* "¿Dónde hay más…?" uses an orange accent so it never looks like the places game. */
+body.mode-heat { --accent: #c2410c; }
+body.mode-heat .summary-list li:hover, body.mode-heat .summary-list li:focus-visible { background: #fff4ea; }
+body.mode-heat .summary-list li.selected { background: #ffe6d1; }
+body.mode-heat .record { background: #fff4ea; }
+
+fieldset.modes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+fieldset.modes legend { grid-column: 1 / -1; }
+.mode-tab { position: relative; cursor: pointer; }
+.mode-tab input { position: absolute; opacity: 0; pointer-events: none; }
+.mode-tab > span {
+  display: flex; flex-direction: column; gap: 2px; height: 100%;
+  border: 2px solid #ddd6c8; border-radius: 10px; padding: 8px 10px; background: #fff; font-size: 14px;
+}
+.mode-tab .muted { font-size: 12px; }
+.mode-emoji { font-size: 20px; line-height: 1.1; }
+.mode-tab input:checked + span { border-color: var(--accent); background: #fbf9ff; box-shadow: 0 0 0 1px var(--accent) inset; }
+.mode-heat .mode-tab input:checked + span { background: #fff8f2; }
+.mode-tab input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 420px) { fieldset.modes { grid-template-columns: 1fr; } }
+
+/* ------------------------------------------------------------ heat-map mode */
+.heat-cursor { cursor: crosshair; }
+.heat-card {
+  border: 1px solid #ecd9c6; border-radius: 12px; padding: 12px 14px; background: #fffaf5;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.heat-cat { font-size: 12px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: .4px; }
+.heat-q { margin: 0; font-size: 19px; font-weight: 700; line-height: 1.25; }
+.heat-points { margin: 0; font-size: 22px; font-variant-numeric: tabular-nums; }
+.heat-where, .heat-source { margin: 0; font-size: 13px; }
+.heat-sub { margin: 6px 0 0; font-size: 14px; }
+.heat-rank { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 5px; font-size: 13px; }
+.heat-rank li { display: grid; grid-template-columns: minmax(0, 1.3fr) 1fr auto; gap: 8px; align-items: center; }
+.heat-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.heat-bar { height: 8px; border-radius: 4px; background: #f3e8dc; overflow: hidden; }
+.heat-bar > span { display: block; height: 100%; border-radius: 4px; background: linear-gradient(90deg, #f59e0b, #c81d25); }
+.heat-val { font-variant-numeric: tabular-nums; color: #6b6455; min-width: 3ch; text-align: right; }
+.heat-pin {
+  width: 26px; height: 36px; cursor: grab; filter: drop-shadow(0 2px 3px rgba(0,0,0,.4));
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 36'%3E%3Cpath d='M13 35C13 35 2 21 2 13a11 11 0 0 1 22 0c0 8-11 22-11 22z' fill='%231f2a44' stroke='%23fff' stroke-width='2'/%3E%3Ccircle cx='13' cy='13' r='4.5' fill='%23fff'/%3E%3C/svg%3E");
+}
+.heat-pin.locked { cursor: default; }
+.heat-emoji { width: 20px; text-align: center; flex: none; }

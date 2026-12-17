@@ -1,4 +1,28 @@
-import { mountSettingsForm, type BestLookup, type PlaceCounts, type Settings } from "./menu";
+import { mountSettingsForm, type BestLookup, type GameMode, type PlaceCounts, type Settings } from "./menu";
+
+/** Title line and how-to for each mode. */
+function intro(mode: GameMode): string {
+  if (mode === "heat") {
+    return `<header class="start-head">
+            <h1 id="start-title">Geo Locator</h1>
+            <p class="start-city">🔥 ¿Dónde hay más…?</p>
+          </header>
+          <ul class="start-how">
+            <li><span aria-hidden="true">❓</span><span>Cada pregunta tiene su mapa de calor: dónde viven más elefantes, dónde se produce más café…</span></li>
+            <li><span aria-hidden="true">📍</span><span>Tocá el mapa donde creas que hay <strong>más concentración</strong> y confirmá.</span></li>
+            <li><span aria-hidden="true">🏆</span><span>Cuanto más caliente la zona, más puntos. Al final ves tu desempeño por categoría.</span></li>
+          </ul>`;
+  }
+  return `<header class="start-head">
+            <h1 id="start-title">Geo Locator</h1>
+            <p class="start-city">📍 Lugares icónicos de Argentina y del mundo</p>
+          </header>
+          <ul class="start-how">
+            <li><span aria-hidden="true">📍</span><span>Arrastrá cada lugar icónico al mapa, donde creas que está.</span></li>
+            <li><span aria-hidden="true">📐</span><span>Si querés más desafío, acertá también su <strong>tamaño</strong> y hacia dónde mira su <strong>fachada</strong>.</span></li>
+            <li><span aria-hidden="true">🏆</span><span>Cuanto más cerca, más puntos. Los mapas más vacíos multiplican el puntaje.</span></li>
+          </ul>`;
+}
 
 export interface StartScreen {
   show: (current: Settings) => void;
@@ -24,6 +48,12 @@ export function createStartScreen(
   let draft: Settings;
   let counts: PlaceCounts = null;
 
+  const onEdit = (s: Settings) => {
+    const modeChanged = s.mode !== draft.mode;
+    draft = s;
+    if (modeChanged) el.querySelector(".start-intro")!.innerHTML = intro(s.mode);
+    onDraft?.(s);
+  };
   const button = () => el.querySelector<HTMLButtonElement>("[data-start]")!;
 
   return {
@@ -31,19 +61,11 @@ export function createStartScreen(
       draft = { ...current };
       el.innerHTML = `
         <div class="start-card">
-          <header class="start-head">
-            <h1 id="start-title">Geo Locator</h1>
-            <p class="start-city">Lugares icónicos de Argentina y del mundo</p>
-          </header>
-          <ul class="start-how">
-            <li><span aria-hidden="true">📍</span><span>Arrastrá cada lugar icónico al mapa, donde creas que está.</span></li>
-            <li><span aria-hidden="true">📐</span><span>Si querés más desafío, acertá también su <strong>tamaño</strong> y hacia dónde mira su <strong>fachada</strong>.</span></li>
-            <li><span aria-hidden="true">🏆</span><span>Cuanto más cerca, más puntos. Los mapas más vacíos multiplican el puntaje.</span></li>
-          </ul>
+          <div class="start-intro">${intro(draft.mode)}</div>
           <div class="settings"></div>
           <button class="btn primary start-btn" data-start ${counts ? "" : "disabled"}>${counts ? "Empezar" : "Cargando mapa…"}</button>
         </div>`;
-      mountSettingsForm(el.querySelector(".settings")!, draft, counts, (s) => { draft = s; onDraft?.(s); }, best);
+      mountSettingsForm(el.querySelector(".settings")!, draft, counts, (s) => onEdit(s), best);
       button().addEventListener("click", () => onStart({ ...draft }));
       el.hidden = false;
       document.body.classList.add("on-start");
@@ -59,7 +81,7 @@ export function createStartScreen(
       counts = c;
       // Re-render the form with the counts, keeping the current draft.
       if (!el.hidden && el.querySelector(".settings")) {
-        mountSettingsForm(el.querySelector(".settings")!, draft, counts, (s) => { draft = s; onDraft?.(s); }, best);
+        mountSettingsForm(el.querySelector(".settings")!, draft, counts, (s) => onEdit(s), best);
       }
       const b = el.querySelector<HTMLButtonElement>("[data-start]");
       if (!b) return;

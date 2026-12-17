@@ -12,7 +12,16 @@ export type BestLookup = (s: Settings) => BestScore | null;
 /** Quick game (ROUNDS_PER_GAME random places) or full game (every place of the selection). */
 export type GameLength = "quick" | "full";
 
+/** "places": drag iconic places onto a map. "heat": "¿Dónde hay más…?" heat-map questions. */
+export type GameMode = "places" | "heat";
+
+export const GAME_MODES: Record<GameMode, { label: string; emoji: string; help: string }> = {
+  places: { label: "Ubicar lugares", emoji: "📍", help: "Arrastrá lugares icónicos al mapa." },
+  heat: { label: "¿Dónde hay más…?", emoji: "🔥", help: "Encontrá las zonas más calientes del mundo." },
+};
+
 export interface Settings extends GameOptions {
+  mode: GameMode;
   city: string;
   length: GameLength;
   timer: TimerMode;
@@ -21,15 +30,22 @@ export interface Settings extends GameOptions {
 }
 
 export const DEFAULT_SETTINGS: Settings = {
-  city: DEFAULT_CITY, length: "quick", timer: "off", level: "easy", size: false, orientation: false, streetNames: false, placeSet: "all",
+  mode: "places", city: DEFAULT_CITY, length: "quick", timer: "off", level: "easy", size: false, orientation: false, streetNames: false, placeSet: "all",
 };
 
 export function sameSettings(a: Settings, b: Settings): boolean {
   return (
-    a.city === b.city && a.length === b.length && a.timer === b.timer && a.level === b.level && a.size === b.size && a.orientation === b.orientation &&
+    a.mode === b.mode && a.city === b.city && a.length === b.length && a.timer === b.timer && a.level === b.level && a.size === b.size && a.orientation === b.orientation &&
     a.streetNames === b.streetNames && a.placeSet === b.placeSet
   );
 }
+
+export function isHeat(s: Settings): boolean {
+  return s.mode === "heat";
+}
+
+/** Key under which PlaceCounts stores the number of heat-map questions. */
+export const HEAT_COUNT_KEY = "heat";
 
 /** The world map is position only and has no place sets or street names. */
 export function isWorld(s: Settings): boolean {
@@ -48,8 +64,9 @@ export function effectiveSettings(s: Settings): Settings {
 export type PlaceCounts = Record<string, Record<PlaceSet, number>> | null;
 
 export function roundsFor(s: Settings, counts: PlaceCounts): number {
-  const c = counts?.[s.city];
+  const c = counts?.[isHeat(s) ? HEAT_COUNT_KEY : s.city];
   if (!c) return ROUNDS_PER_GAME;
+  if (isHeat(s)) return s.length === "full" ? c.all : Math.min(ROUNDS_PER_GAME, c.all);
   s = effectiveSettings(s);
   return s.length === "full" ? c[s.placeSet] : Math.min(ROUNDS_PER_GAME, c[s.placeSet]);
 }
@@ -67,7 +84,8 @@ export function loadSettings(): Settings {
       const city = typeof raw.city === "string" && raw.city in CITIES ? raw.city : DEFAULT_CITY;
       const length: GameLength = raw.length === "full" ? "full" : "quick";
       const timer: TimerMode = raw.timer in TIMER_MODES ? raw.timer : "off";
-      return { city, length, timer, level: raw.level, size: !!raw.size, orientation: !!raw.orientation, streetNames: !!raw.streetNames, placeSet };
+      const mode: GameMode = raw.mode === "heat" ? "heat" : "places";
+      return { mode, city, length, timer, level: raw.level, size: !!raw.size, orientation: !!raw.orientation, streetNames: !!raw.streetNames, placeSet };
     }
   } catch {
     /* storage unavailable or corrupt: use defaults */
@@ -133,7 +151,29 @@ export function mountSettingsForm(
     }).join("");
     const rounds = roundsFor(draft, counts);
     const record = best?.(eff);
-    root.innerHTML = `
+    const modes = (Object.entries(GAME_MODES) as [GameMode, (typeof GAME_MODES)[GameMode]][])
+      .map(([id, m]) => `<label class="mode-tab mode-${id}"><input type="radio" name="mode" value="${id}" ${draft.mode === id ? "checked" : ""}>
+          <span><span class="mode-emoji" aria-hidden="true">${m.emoji}</span><strong>${m.label}</strong><span class="muted">${m.help}</span></span></label>`)
+      .join("");
+    const modeTabs = `<fieldset class="modes"><legend>Modo de juego</legend>${modes}</fieldset>`;
+    const recordHtml = `<p class="menu-best">${record
+        ? `🏆 Tu récord con estas opciones: <strong>${formatPoints(record.score)}</strong> pts <span class="muted">(${new Date(record.date).toLocaleDateString("es-AR")})</span>`
+        : `<span class="muted">Todavía no tenés récord con estas opciones.</span>`}</p>`;
+    if (isHeat(draft)) {
+      const total = counts?.[HEAT_COUNT_KEY]?.all;
+      root.innerHTML = `${modeTabs}
+      <fieldset><legend>Partida</legend>
+        <label class="choice"><input type="radio" name="length" value="quick" ${draft.length === "quick" ? "checked" : ""}>
+          <span><strong>Partida rápida</strong><br><span class="muted">${ROUNDS_PER_GAME} preguntas al azar.</span></span></label>
+        <label class="choice"><input type="radio" name="length" value="full" ${draft.length === "full" ? "checked" : ""}>
+          <span><strong>Partida completa</strong>${total ? ` <span class="muted">(${total})</span>` : ""}<br><span class="muted">Todas las preguntas, en orden al azar.</span></span></label>
+      </fieldset>
+      <p class="muted fieldset-help">Mapa mundial sin países ni nombres: solo costas, bosques, desiertos y hielo.
+        Cuanto más caliente la zona donde ponés el pin, más puntos (hasta ${formatPoints(1000)} por pregunta).</p>
+      <p class="menu-max">Puntaje máximo: <strong>${formatPoints(rounds * 1000)}</strong> pts
+        <span class="muted">(${rounds} preguntas por partida)</span></p>
+      ${recordHtml}`;
+    } else root.innerHTML = `${modeTabs}
       <fieldset class="cities"><legend>Mapa</legend>${cities}</fieldset>
       ${world ? "" : `<fieldset><legend>Lugares</legend>${sets}</fieldset>`}
       <fieldset><legend>Partida</legend>
@@ -160,12 +200,11 @@ export function mountSettingsForm(
       </fieldset>
       <p class="menu-max">Puntaje máximo: <strong>${formatPoints(maxPointsPerGame(eff, rounds))}</strong> pts
         <span class="muted">(${rounds} lugares por partida)</span></p>
-      <p class="menu-best">${record
-        ? `🏆 Tu récord con estas opciones: <strong>${formatPoints(record.score)}</strong> pts <span class="muted">(${new Date(record.date).toLocaleDateString("es-AR")})</span>`
-        : `<span class="muted">Todavía no tenés récord con estas opciones.</span>`}</p>`;
+      ${recordHtml}`;
     root.querySelectorAll<HTMLInputElement>("input").forEach((input) =>
       input.addEventListener("change", () => {
-        if (input.name === "level") draft = { ...draft, level: input.value as MapLevel };
+        if (input.name === "mode") draft = { ...draft, mode: input.value as GameMode };
+        else if (input.name === "level") draft = { ...draft, level: input.value as MapLevel };
         else if (input.name === "placeSet") draft = { ...draft, placeSet: input.value as PlaceSet };
         else if (input.name === "city") draft = { ...draft, city: input.value };
         else if (input.name === "length") draft = { ...draft, length: input.value as GameLength };
