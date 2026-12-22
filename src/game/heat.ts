@@ -6,7 +6,7 @@ import type { Feature, FeatureCollection, MultiPolygon, Polygon } from "geojson"
  * weighted zones) and the player drops one pin where they think the heat is highest.
  */
 
-export type HeatCategory = "animales" | "comida" | "deportes" | "industria" | "naturaleza";
+export type HeatCategory = "animales" | "comida" | "deportes" | "industria" | "naturaleza" | "tecnologia" | "sociedad";
 
 export const HEAT_CATEGORIES: Record<HeatCategory, { label: string; emoji: string }> = {
   animales: { label: "Animales", emoji: "🐾" },
@@ -14,6 +14,8 @@ export const HEAT_CATEGORIES: Record<HeatCategory, { label: string; emoji: strin
   deportes: { label: "Deportes", emoji: "🏅" },
   industria: { label: "Industria", emoji: "🏭" },
   naturaleza: { label: "Naturaleza", emoji: "🌋" },
+  tecnologia: { label: "Tecnología", emoji: "💻" },
+  sociedad: { label: "Sociedad", emoji: "🎭" },
 };
 
 export interface HeatZone {

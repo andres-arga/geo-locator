@@ -985,6 +985,29 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 | 27 | Ghana | 0,5 | 213 |
 | 28 | China | 0,2 | 135 |
 
+## 🍽️ ¿Dónde se come más carne de cerdo por persona?
+
+- Tipo: por país · kg por persona por año (2023) · por persona
+- Fuente: World Population Review (2023); Destatis (China, Alemania, Francia y EE. UU., 2023); aproximado
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Croacia | 61 | 1000 |
+| 2 | Montenegro | 59 | 983 |
+| 3 | Dinamarca | 57,9 | 974 |
+| 4 | Macao | 57,7 | 973 |
+| 5 | España | 53 | 932 |
+| 6 | Polonia | 52 | 923 |
+| 7 | Hong Kong | 46 | 868 |
+| 8 | China | 42,1 | 831 |
+| 9 | Austria | 40,9 | 819 |
+| 10 | Corea del Sur | 39,7 | 807 |
+| 11 | Taiwán | 39 | 800 |
+| 12 | Alemania | 38,7 | 797 |
+| 13 | Vietnam | 34,4 | 751 |
+| 14 | Francia | 31,2 | 715 |
+| 15 | Estados Unidos | 29,1 | 691 |
+
 ## 🏅 ¿Dónde se juega más al tenis por habitante?
 
 - Tipo: por país · % de la población que lo practica · por persona
@@ -1752,6 +1775,52 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 | 37 | Rumania | 103 | 113 |
 | 38 | Argentina | 61 | 87 |
 
+## 🏭 ¿Qué países importan más ropa usada?
+
+- Tipo: por país · millones de US$ importados por año (2023; Chile, 2022)
+- Fuente: ITC Trade Map / TrendEconomy (partida 6309, 2023); OEC (Chile, 2022)
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Pakistán | 387 | 1000 |
+| 2 | Emiratos Árabes Unidos | 237 | 783 |
+| 3 | Chile | 225 | 762 |
+| 4 | Guatemala | 211 | 738 |
+| 5 | Kenia | 187 | 695 |
+| 6 | Ucrania | 170 | 663 |
+| 7 | Uganda | 116 | 547 |
+| 8 | Ghana | 93 | 490 |
+
+## 🏭 ¿Qué países generan más electricidad con energías renovables?
+
+- Tipo: por país · % de la electricidad generada (2024)
+- Fuente: Ember, datos de electricidad 2024
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Albania | 100 | 1000 |
+| 2 | Bután | 100 | 1000 |
+| 3 | Islandia | 100 | 1000 |
+| 4 | Nepal | 100 | 1000 |
+| 5 | Paraguay | 100 | 1000 |
+| 6 | Etiopía | 100 | 1000 |
+| 7 | R. D. del Congo | 100 | 1000 |
+| 8 | Costa Rica | 100 | 1000 |
+| 9 | Uruguay | 98,9 | 994 |
+| 10 | Noruega | 98,6 | 993 |
+| 11 | Namibia | 97,6 | 988 |
+| 12 | Tayikistán | 94,4 | 972 |
+| 13 | Dinamarca | 91,2 | 955 |
+| 14 | Kenia | 90 | 949 |
+| 15 | Nueva Zelanda | 88,5 | 941 |
+| 16 | Zambia | 87,5 | 935 |
+| 17 | Brasil | 87 | 933 |
+| 18 | Kirguistán | 84,7 | 920 |
+| 19 | Austria | 83,6 | 914 |
+| 20 | Mozambique | 83,4 | 913 |
+| 21 | Portugal | 81 | 900 |
+| 22 | Alemania | 59,1 | 769 |
+
 ## 🌋 ¿Dónde caen más rayos?
 
 - Tipo: por zonas · densidad relativa de rayos
@@ -1908,3 +1977,141 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 | 7 | Noruega | 20.000 | 151 |
 | 8 | Argentina | 13.600 | 124 |
 | 9 | Kazajistán | 12.400 | 119 |
+
+## 💻 ¿Dónde se genera más basura electrónica por persona?
+
+- Tipo: por país · kg por persona por año (2022) · por persona
+- Fuente: Global E-waste Monitor 2024 (UNITAR/UIT), datos 2022; Francia, Islandia, Dinamarca, Países Bajos y Bélgica figuran como «más de 21 kg»
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Noruega | 26,8 | 1000 |
+| 2 | Reino Unido | 24,5 | 956 |
+| 3 | Suiza | 23,4 | 934 |
+| 4 | Australia | 22,4 | 914 |
+| 5 | Francia | 22 | 906 |
+| 6 | Islandia | 22 | 906 |
+| 7 | Dinamarca | 22 | 906 |
+| 8 | Países Bajos | 22 | 906 |
+| 9 | Bélgica | 22 | 906 |
+| 10 | Estados Unidos | 21,3 | 892 |
+| 11 | Japón | 21,2 | 889 |
+| 12 | China | 8,5 | 563 |
+| 13 | India | 2,9 | 329 |
+
+## 💻 ¿Dónde es más rápido el internet fijo?
+
+- Tipo: por país · velocidad mediana de bajada, Mbps (marzo de 2026)
+- Fuente: Ookla, Speedtest Global Index (marzo de 2026)
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Singapur | 425 | 1000 |
+| 2 | Emiratos Árabes Unidos | 385 | 952 |
+| 3 | Hong Kong | 352 | 910 |
+| 4 | Francia | 352 | 910 |
+| 5 | Islandia | 347 | 904 |
+| 6 | Chile | 335 | 888 |
+| 7 | Macao | 318 | 865 |
+| 8 | Estados Unidos | 310 | 854 |
+| 9 | Suiza | 293 | 830 |
+| 10 | Dinamarca | 292 | 829 |
+| 11 | Rumania | 283 | 816 |
+| 12 | Vietnam | 282 | 815 |
+| 13 | Israel | 281 | 813 |
+| 14 | Tailandia | 280 | 812 |
+| 15 | España | 278 | 809 |
+| 16 | Canadá | 278 | 809 |
+| 17 | Taiwán | 271 | 799 |
+| 18 | Corea del Sur | 258 | 779 |
+| 19 | Japón | 255 | 775 |
+| 20 | Países Bajos | 238 | 748 |
+| 21 | Polonia | 223 | 724 |
+| 22 | Suecia | 213 | 708 |
+| 23 | China | 207 | 698 |
+| 24 | Noruega | 177 | 645 |
+| 25 | Reino Unido | 172 | 636 |
+| 26 | Australia | 154 | 602 |
+| 27 | Bélgica | 141 | 576 |
+| 28 | Italia | 117 | 525 |
+| 29 | Austria | 114 | 518 |
+| 30 | Alemania | 104 | 495 |
+
+## 💻 ¿Dónde pasa más tiempo en TikTok cada usuario?
+
+- Tipo: por país · horas por mes por usuario adulto (app de Android, noviembre de 2024) · por persona
+- Fuente: DataReportal / Kepios con datos de data.ai, Digital 2025 (algunos países, vía fuentes secundarias)
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Finlandia | 54,6 | 1000 |
+| 2 | Bulgaria | 46,2 | 920 |
+| 3 | Croacia | 45,6 | 914 |
+| 4 | Chile | 45,5 | 913 |
+| 5 | México | 45,4 | 912 |
+| 6 | Indonesia | 44,9 | 907 |
+| 7 | Estados Unidos | 43,9 | 897 |
+| 8 | Reino Unido | 42 | 877 |
+| 9 | Turquía | 26,4 | 695 |
+| 10 | Corea del Sur | 19,9 | 604 |
+
+## 🎭 ¿Dónde hay más bicicletas por habitante?
+
+- Tipo: por país · bicicletas por habitante · por persona
+- Fuente: KiM (Países Bajos, 2018), ZIV (Alemania, 2023), relevamientos nacionales de Dinamarca, Suecia, Finlandia y Japón (años distintos)
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Países Bajos | 1,3 | 1000 |
+| 2 | Alemania | 0,99 | 873 |
+| 3 | Dinamarca | 0,81 | 789 |
+| 4 | Suecia | 0,67 | 718 |
+| 5 | Finlandia | 0,63 | 696 |
+| 6 | Japón | 0,57 | 662 |
+
+## 🎭 ¿Qué país produce más películas por año?
+
+- Tipo: por país · largometrajes producidos por año
+- Fuente: OMPI / Omdia (2024); Nigeria: Oficina Nacional de Estadística (2.599 películas en 2020, la mayoría directo a video o streaming)
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | India | 2.605 | 1000 |
+| 2 | Nigeria | 2.599 | 999 |
+| 3 | Japón | 685 | 513 |
+| 4 | China | 612 | 485 |
+| 5 | Estados Unidos | 544 | 457 |
+| 6 | Italia | 350 | 367 |
+
+## 🎭 ¿Dónde se publican más libros por habitante?
+
+- Tipo: por país · títulos nuevos por millón de habitantes (2015) · por persona
+- Fuente: Asociación Internacional de Editores (IPA), 2015
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Reino Unido | 2.710 | 1000 |
+| 2 | Islandia | 2.628 | 985 |
+| 3 | Dinamarca | 2.326 | 926 |
+| 4 | Francia | 1.643 | 779 |
+| 5 | España | 1.552 | 757 |
+| 6 | Suiza | 1.482 | 740 |
+| 7 | Países Bajos | 1.405 | 720 |
+| 8 | Noruega | 1.268 | 684 |
+| 9 | Alemania | 1.084 | 632 |
+| 10 | Italia | 1.078 | 631 |
+| 11 | Estados Unidos | 1.043 | 620 |
+| 12 | China | 335 | 352 |
+
+## 🎭 ¿Dónde hay más gente con perro?
+
+- Tipo: por país · % de la población que vive con un perro (2016) · por persona
+- Fuente: GfK, encuesta mundial de mascotas 2016 (22 países, población online); solo se publicaron los países destacados
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Argentina | 66 | 1000 |
+| 2 | México | 64 | 985 |
+| 3 | Brasil | 58 | 937 |
+| 4 | Estados Unidos | 50 | 870 |
+| 5 | Hong Kong | 14 | 461 |
