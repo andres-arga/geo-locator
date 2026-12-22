@@ -100,17 +100,18 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 
 | # | Zona | Radio | Puntos si el pin cae adentro |
 |---|---|---|---|
-| 1 | Gran Barrera y Australia oriental | 600 km | 1000 |
-| 2 | Indonesia (mar de Banda y Célebes) | 650 km | 850 |
-| 3 | Australia occidental | 450 km | 800 |
-| 4 | Sudáfrica y Mozambique | 500 km | 750 |
-| 5 | Taiwán y sur de Japón | 450 km | 700 |
-| 6 | Bahamas y Florida | 400 km | 600 |
-| 7 | Galápagos y Coco | 450 km | 600 |
-| 8 | Nueva Caledonia y Fiyi | 500 km | 500 |
-| 9 | Canal de Mozambique y Madagascar | 400 km | 500 |
-| 10 | Mar Rojo | 400 km | 450 |
-| 11 | Golfo de California | 300 km | 450 |
+| 1 | Taiwán y sur de Japón | 450 km | 1000 |
+| 2 | Gran Barrera y Australia oriental | 600 km | 900 |
+| 3 | Sureste de Australia | 400 km | 850 |
+| 4 | Australia occidental | 450 km | 750 |
+| 5 | Sudáfrica y Mozambique | 500 km | 750 |
+| 6 | Indonesia (mar de Banda y Célebes) | 650 km | 750 |
+| 7 | Galápagos y Coco | 450 km | 550 |
+| 8 | Bahamas y Florida | 400 km | 500 |
+| 9 | Nueva Caledonia y Fiyi | 500 km | 500 |
+| 10 | Canal de Mozambique y Madagascar | 400 km | 500 |
+| 11 | Mar Rojo | 400 km | 450 |
+| 12 | Golfo de California | 300 km | 450 |
 
 ## 🐾 ¿Dónde se encuentran más orcas salvajes?
 
@@ -175,40 +176,40 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 ## 🐾 ¿Dónde se encuentran más grandes simios salvajes?
 
 - Tipo: por zonas · densidad relativa de población (gorilas, chimpancés, bonobos y orangutanes)
-- Fuente: UICN Lista Roja; Strindberg et al. (2018), gorilas y chimpancés del oeste; Voigt et al. (2018), orangutanes de Borneo
+- Fuente: WCS (2018: 362.000 gorilas del oeste, 60 % en Congo y 27 % en Gabón); Instituto Max Planck (chimpancés del este, 200.000-250.000); UICN (orangutanes y bonobos)
 
 | # | Zona | Radio | Puntos si el pin cae adentro |
 |---|---|---|---|
 | 1 | Norte del Congo, sureste de Camerún y Centroafricana | 500 km | 1000 |
 | 2 | Gabón | 320 km | 800 |
-| 3 | Borneo (orangutanes) | 450 km | 650 |
-| 4 | Cuenca central del Congo (bonobos) | 450 km | 450 |
-| 5 | Este del Congo, Uganda y Ruanda | 300 km | 400 |
+| 3 | Este de la R. D. del Congo, Uganda y Ruanda | 450 km | 700 |
+| 4 | Borneo (orangutanes) | 450 km | 550 |
+| 5 | Cuenca central del Congo (bonobos) | 450 km | 450 |
 | 6 | Guinea, Sierra Leona y Liberia | 400 km | 350 |
-| 7 | Norte de Sumatra (orangutanes) | 200 km | 350 |
+| 7 | Norte de Sumatra (orangutanes) | 200 km | 300 |
 | 8 | Oeste de Tanzania | 200 km | 200 |
 
 ## 🐾 ¿Dónde viven más pumas salvajes?
 
 - Tipo: por zonas · densidad relativa (estimada)
-- Fuente: UICN Lista Roja (Puma concolor, 2015); Panthera; estudios de densidad en Torres del Paine y el oeste de EE. UU.
+- Fuente: Panthera (Torres del Paine, ~5 pumas cada 100 km², la mayor densidad conocida); UICN Lista Roja (Puma concolor, 2015); estudios del oeste de EE. UU.
 
 | # | Zona | Radio | Puntos si el pin cae adentro |
 |---|---|---|---|
-| 1 | Montañas Rocosas y oeste de EE. UU. | 900 km | 1000 |
-| 2 | Torres del Paine y Patagonia austral | 350 km | 800 |
-| 3 | Columbia Británica | 350 km | 750 |
+| 1 | Torres del Paine y Patagonia austral | 350 km | 1000 |
+| 2 | Montañas Rocosas y oeste de EE. UU. | 900 km | 850 |
+| 3 | Columbia Británica | 350 km | 800 |
 | 4 | Patagonia argentino-chilena | 550 km | 600 |
-| 5 | Pantanal | 400 km | 500 |
-| 6 | Sierra Madre Occidental | 500 km | 500 |
-| 7 | Gran Chaco | 450 km | 400 |
-| 8 | Andes centrales | 500 km | 300 |
+| 5 | Sierra Madre Occidental | 500 km | 500 |
+| 6 | Gran Chaco | 450 km | 400 |
+| 7 | Andes centrales | 500 km | 300 |
+| 8 | Pantanal | 400 km | 300 |
 | 9 | Amazonía | 900 km | 250 |
 
 ## 🐾 ¿Dónde viven más camellos salvajes?
 
 - Tipo: por zonas · densidad relativa de población
-- Fuente: Australian Feral Camel Management Project (~300.000 dromedarios cimarrones); UICN (Camelus ferus, ~1.000 en el Gobi)
+- Fuente: CSIRO y gobierno del Territorio del Norte (entre 300.000 y 1 millón de dromedarios cimarrones en Australia); UICN (camello bactriano salvaje, unos 1.000 en el Gobi)
 
 | # | Zona | Radio | Puntos si el pin cae adentro |
 |---|---|---|---|
@@ -603,63 +604,63 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 ## 🍽️ ¿Dónde se produce más vodka?
 
 - Tipo: por país · millones de litros por año (estimación)
-- Fuente: Rosstat; IWSR; datos de productores (Absolut, Finlandia, Grey Goose); estimación
+- Fuente: Rosstat 2024 (Rusia), GUS 2023 (Polonia, convertido a 40 %), ventas de Absolut (Suecia); el resto, estimaciones
 
 | # | Zona | Valor | Puntos si el pin cae adentro |
 |---|---|---|---|
-| 1 | Rusia | 800 | 1000 |
-| 2 | Polonia | 260 | 570 |
-| 3 | Estados Unidos | 250 | 559 |
-| 4 | Ucrania | 120 | 387 |
-| 5 | Suecia | 110 | 371 |
-| 6 | Bielorrusia | 90 | 335 |
-| 7 | Kazajistán | 60 | 274 |
-| 8 | Reino Unido | 60 | 274 |
-| 9 | Alemania | 40 | 224 |
-| 10 | Finlandia | 30 | 194 |
-| 11 | Francia | 30 | 194 |
-| 12 | Letonia | 25 | 177 |
-| 13 | Lituania | 15 | 137 |
-| 14 | Países Bajos | 15 | 137 |
-| 15 | Canadá | 15 | 137 |
-| 16 | Mongolia | 10 | 112 |
-| 17 | Estonia | 10 | 112 |
+| 1 | Rusia | 780 | 1000 |
+| 2 | Estados Unidos | 250 | 566 |
+| 3 | Polonia | 220 | 531 |
+| 4 | Ucrania | 120 | 392 |
+| 5 | Suecia | 100 | 358 |
+| 6 | Bielorrusia | 90 | 340 |
+| 7 | Kazajistán | 60 | 277 |
+| 8 | Reino Unido | 60 | 277 |
+| 9 | Alemania | 40 | 226 |
+| 10 | Finlandia | 30 | 196 |
+| 11 | Francia | 30 | 196 |
+| 12 | Letonia | 25 | 179 |
+| 13 | Lituania | 15 | 139 |
+| 14 | Países Bajos | 15 | 139 |
+| 15 | Canadá | 15 | 139 |
+| 16 | Mongolia | 10 | 113 |
+| 17 | Estonia | 10 | 113 |
 
 ## 🍽️ ¿Dónde se toma más vodka por persona?
 
 - Tipo: por país · litros de vodka por persona por año (estimación) · por persona
-- Fuente: OMS (consumo de destilados por país) e IWSR; estimación
+- Fuente: Euromonitor (tragos por mes, convertidos a litros: Rusia, Polonia, Ucrania, Bulgaria, Eslovaquia, Finlandia); el resto, estimaciones
 
 | # | Zona | Valor | Puntos si el pin cae adentro |
 |---|---|---|---|
-| 1 | Rusia | 6 | 1000 |
-| 2 | Bielorrusia | 5,5 | 957 |
-| 3 | Ucrania | 3,5 | 764 |
-| 4 | Polonia | 3,5 | 764 |
-| 5 | Kazajistán | 3 | 707 |
-| 6 | Letonia | 3 | 707 |
-| 7 | Lituania | 3 | 707 |
-| 8 | Estonia | 2,5 | 645 |
-| 9 | Mongolia | 2,5 | 645 |
-| 10 | Estados Unidos | 2 | 577 |
-| 11 | Moldavia | 1,5 | 500 |
-| 12 | Finlandia | 1,5 | 500 |
-| 13 | Kirguistán | 1,5 | 500 |
-| 14 | Canadá | 1,2 | 447 |
-| 15 | Reino Unido | 1 | 408 |
-| 16 | República Checa | 1 | 408 |
-| 17 | Eslovaquia | 1 | 408 |
-| 18 | Armenia | 1 | 408 |
-| 19 | Suecia | 0,8 | 365 |
-| 20 | Irlanda | 0,8 | 365 |
-| 21 | Noruega | 0,8 | 365 |
-| 22 | Georgia | 0,8 | 365 |
-| 23 | Bulgaria | 0,8 | 365 |
-| 24 | Alemania | 0,6 | 316 |
-| 25 | Australia | 0,6 | 316 |
-| 26 | Nueva Zelanda | 0,6 | 316 |
-| 27 | Francia | 0,5 | 289 |
-| 28 | Israel | 0,5 | 289 |
+| 1 | Rusia | 6,2 | 1000 |
+| 2 | Bielorrusia | 5,5 | 942 |
+| 3 | Polonia | 4,9 | 889 |
+| 4 | Ucrania | 3,6 | 762 |
+| 5 | Kazajistán | 3 | 696 |
+| 6 | Letonia | 3 | 696 |
+| 7 | Lituania | 3 | 696 |
+| 8 | Estonia | 2,5 | 635 |
+| 9 | Mongolia | 2,5 | 635 |
+| 10 | Estados Unidos | 2 | 568 |
+| 11 | Bulgaria | 1,9 | 554 |
+| 12 | Moldavia | 1,5 | 492 |
+| 13 | Kirguistán | 1,5 | 492 |
+| 14 | Eslovaquia | 1,5 | 492 |
+| 15 | Canadá | 1,2 | 440 |
+| 16 | Finlandia | 1,15 | 431 |
+| 17 | Reino Unido | 1 | 402 |
+| 18 | República Checa | 1 | 402 |
+| 19 | Armenia | 1 | 402 |
+| 20 | Suecia | 0,8 | 359 |
+| 21 | Irlanda | 0,8 | 359 |
+| 22 | Noruega | 0,8 | 359 |
+| 23 | Georgia | 0,8 | 359 |
+| 24 | Alemania | 0,6 | 311 |
+| 25 | Australia | 0,6 | 311 |
+| 26 | Nueva Zelanda | 0,6 | 311 |
+| 27 | Francia | 0,5 | 284 |
+| 28 | Israel | 0,5 | 284 |
 
 ## 🍽️ ¿Dónde se toman más bebidas alcohólicas por persona?
 
@@ -984,101 +985,94 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 | 27 | Ghana | 0,5 | 213 |
 | 28 | China | 0,2 | 135 |
 
-## 🏅 ¿Dónde se juega más al tenis?
+## 🏅 ¿Dónde se juega más al tenis por habitante?
 
-- Tipo: por país · % de los jugadores del mundo
-- Fuente: ITF, Global Tennis Report (2019 y 2021); países fuera del podio, aproximados
-
-| # | Zona | Valor | Puntos si el pin cae adentro |
-|---|---|---|---|
-| 1 | China | 22,5 | 1000 |
-| 2 | Estados Unidos | 20,7 | 959 |
-| 3 | India | 9,2 | 639 |
-| 4 | Reino Unido | 7,6 | 581 |
-| 5 | Japón | 7,4 | 573 |
-| 6 | Alemania | 7 | 558 |
-| 7 | Francia | 5 | 471 |
-| 8 | Italia | 4 | 422 |
-| 9 | España | 3,5 | 394 |
-| 10 | Canadá | 2,5 | 333 |
-| 11 | Australia | 2,5 | 333 |
-| 12 | Brasil | 2 | 298 |
-| 13 | Rusia | 1,5 | 258 |
-| 14 | Argentina | 1,2 | 231 |
-| 15 | Corea del Sur | 1 | 211 |
-| 16 | México | 1 | 211 |
-| 17 | Países Bajos | 0,9 | 200 |
-| 18 | República Checa | 0,6 | 163 |
-| 19 | Suecia | 0,5 | 149 |
-| 20 | Bélgica | 0,5 | 149 |
-| 21 | Suiza | 0,5 | 149 |
-| 22 | Austria | 0,5 | 149 |
-| 23 | Polonia | 0,5 | 149 |
-| 24 | Chile | 0,4 | 133 |
-| 25 | Colombia | 0,4 | 133 |
-| 26 | Sudáfrica | 0,4 | 133 |
-| 27 | Turquía | 0,4 | 133 |
-| 28 | Ucrania | 0,3 | 115 |
-
-## 🏅 ¿Dónde se juega más al críquet?
-
-- Tipo: por país · índice relativo de jugadores (estimado)
-- Fuente: ICC, Global Market Research y federaciones nacionales (índice aproximado)
+- Tipo: por país · % de la población que lo practica · por persona
+- Fuente: ITF, Global Tennis Report 2024 (Reino Unido 13,4 %, Canadá 12,8 %, EE. UU. 23,8 millones); el resto, a partir de la participación por país del informe 2021, aproximado
 
 | # | Zona | Valor | Puntos si el pin cae adentro |
 |---|---|---|---|
-| 1 | India | 100 | 1000 |
-| 2 | Pakistán | 45 | 671 |
-| 3 | Bangladés | 30 | 548 |
-| 4 | Reino Unido | 20 | 447 |
-| 5 | Australia | 20 | 447 |
-| 6 | Sri Lanka | 15 | 387 |
-| 7 | Afganistán | 10 | 316 |
-| 8 | Sudáfrica | 10 | 316 |
-| 9 | Nueva Zelanda | 6 | 245 |
-| 10 | Nepal | 5 | 224 |
-| 11 | Emiratos Árabes Unidos | 4 | 200 |
-| 12 | Zimbabue | 3 | 173 |
-| 13 | Jamaica | 3 | 173 |
-| 14 | Trinidad y Tobago | 3 | 173 |
-| 15 | Irlanda | 2 | 141 |
-| 16 | Barbados | 2 | 141 |
-| 17 | Guyana | 2 | 141 |
-| 18 | Estados Unidos | 2 | 141 |
-| 19 | Países Bajos | 1 | 100 |
-| 20 | Kenia | 1 | 100 |
-| 21 | Omán | 1 | 100 |
-| 22 | Namibia | 1 | 100 |
-| 23 | Canadá | 1 | 100 |
+| 1 | Reino Unido | 13,4 | 1000 |
+| 2 | Canadá | 12,8 | 977 |
+| 3 | Australia | 8,4 | 792 |
+| 4 | Alemania | 7,3 | 738 |
+| 5 | Estados Unidos | 7,1 | 728 |
+| 6 | Francia | 6,4 | 691 |
+| 7 | España | 6,3 | 686 |
+| 8 | Italia | 5,9 | 664 |
+| 9 | Japón | 5,2 | 623 |
+| 10 | Suiza | 4,9 | 605 |
+| 11 | Austria | 4,8 | 599 |
+| 12 | República Checa | 4,8 | 599 |
+| 13 | Países Bajos | 4,4 | 573 |
+| 14 | Suecia | 4,1 | 553 |
+| 15 | Bélgica | 3,7 | 525 |
+| 16 | Argentina | 2,3 | 414 |
+| 17 | Chile | 1,8 | 367 |
+| 18 | Corea del Sur | 1,7 | 356 |
+| 19 | China | 1,4 | 323 |
+| 20 | Polonia | 1,2 | 299 |
+| 21 | Rusia | 0,9 | 259 |
+| 22 | Brasil | 0,8 | 244 |
+| 23 | México | 0,7 | 229 |
+| 24 | Colombia | 0,7 | 229 |
+| 25 | Ucrania | 0,7 | 229 |
+| 26 | Sudáfrica | 0,6 | 212 |
+| 27 | India | 0,56 | 204 |
+| 28 | Turquía | 0,4 | 173 |
 
-## 🏅 ¿Dónde se juega más al béisbol?
+## 🏅 ¿Dónde se juega más al críquet por habitante?
 
-- Tipo: por país · índice relativo de jugadores (estimado)
-- Fuente: WBSC y ligas nacionales (índice aproximado)
+- Tipo: por país · % de la población que lo practica (estimación) · por persona
+- Fuente: Cricket Australia (censo 2022-23), ECB (Inglaterra); India y Pakistán, cifras difundidas por sus federaciones; el resto, estimaciones
 
 | # | Zona | Valor | Puntos si el pin cae adentro |
 |---|---|---|---|
-| 1 | Estados Unidos | 100 | 1000 |
-| 2 | Japón | 60 | 775 |
-| 3 | República Dominicana | 30 | 548 |
-| 4 | Venezuela | 30 | 548 |
-| 5 | Cuba | 30 | 548 |
-| 6 | Corea del Sur | 25 | 500 |
-| 7 | Taiwán | 25 | 500 |
-| 8 | México | 25 | 500 |
-| 9 | Puerto Rico | 20 | 447 |
-| 10 | Canadá | 15 | 387 |
-| 11 | Panamá | 12 | 346 |
-| 12 | Nicaragua | 12 | 346 |
-| 13 | Colombia | 8 | 283 |
-| 14 | Australia | 5 | 224 |
-| 15 | China | 5 | 224 |
-| 16 | Países Bajos | 4 | 200 |
-| 17 | Italia | 3 | 173 |
-| 18 | Filipinas | 3 | 173 |
-| 19 | República Checa | 2 | 141 |
-| 20 | Brasil | 2 | 141 |
-| 21 | Alemania | 1 | 100 |
+| 1 | Pakistán | 12 | 1000 |
+| 2 | India | 8 | 816 |
+| 3 | Barbados | 6 | 707 |
+| 4 | Bangladés | 5 | 645 |
+| 5 | Sri Lanka | 5 | 645 |
+| 6 | Trinidad y Tobago | 4 | 577 |
+| 7 | Guyana | 4 | 577 |
+| 8 | Afganistán | 3 | 500 |
+| 9 | Jamaica | 3 | 500 |
+| 10 | Nueva Zelanda | 2,5 | 456 |
+| 11 | Australia | 2,4 | 447 |
+| 12 | Nepal | 2 | 408 |
+| 13 | Emiratos Árabes Unidos | 2 | 408 |
+| 14 | Reino Unido | 1,8 | 387 |
+| 15 | Sudáfrica | 1,5 | 354 |
+| 16 | Zimbabue | 1 | 289 |
+| 17 | Irlanda | 0,6 | 224 |
+| 18 | Canadá | 0,3 | 158 |
+| 19 | Estados Unidos | 0,06 | 71 |
+| 20 | Países Bajos | 0,05 | 65 |
+
+## 🏅 ¿Dónde se juega más al béisbol por habitante?
+
+- Tipo: por país · % de la población que lo practica (estimación) · por persona
+- Fuente: SFIA 2024 (EE. UU., 16,7 millones); el resto, estimaciones según la popularidad local y la cantidad de jugadores en las Grandes Ligas
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | República Dominicana | 8 | 1000 |
+| 2 | Curazao | 6 | 866 |
+| 3 | Cuba | 6 | 866 |
+| 4 | Estados Unidos | 5 | 791 |
+| 5 | Japón | 5 | 791 |
+| 6 | Venezuela | 5 | 791 |
+| 7 | Puerto Rico | 5 | 791 |
+| 8 | Panamá | 4 | 707 |
+| 9 | Nicaragua | 4 | 707 |
+| 10 | Taiwán | 2 | 500 |
+| 11 | Canadá | 1,5 | 433 |
+| 12 | Corea del Sur | 1 | 354 |
+| 13 | México | 1 | 354 |
+| 14 | Colombia | 0,5 | 250 |
+| 15 | Australia | 0,3 | 194 |
+| 16 | Países Bajos | 0,15 | 137 |
+| 17 | Italia | 0,06 | 87 |
 
 ## 🏅 ¿Dónde hay más centros de esquí?
 
@@ -1118,184 +1112,205 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 | 29 | Kazajistán | 10 | 118 |
 | 30 | Andorra | 3 | 65 |
 
-## 🏅 ¿Dónde se juega más al fútbol?
+## 🏅 ¿Dónde se juega más al fútbol por habitante?
 
-- Tipo: por país · millones de jugadores
-- Fuente: FIFA Big Count 2006 (el último censo mundial de jugadores, federados y no federados)
-
-| # | Zona | Valor | Puntos si el pin cae adentro |
-|---|---|---|---|
-| 1 | China | 26,2 | 1000 |
-| 2 | Estados Unidos | 24,5 | 967 |
-| 3 | India | 20,6 | 887 |
-| 4 | Alemania | 16,3 | 789 |
-| 5 | Brasil | 13,2 | 710 |
-| 6 | México | 8,5 | 570 |
-| 7 | Indonesia | 7,1 | 521 |
-| 8 | Nigeria | 6,7 | 506 |
-| 9 | Bangladés | 6,3 | 490 |
-| 10 | Rusia | 5,8 | 471 |
-| 11 | Italia | 5 | 437 |
-| 12 | Japón | 4,8 | 428 |
-| 13 | Etiopía | 4,6 | 419 |
-| 14 | Sudáfrica | 4,5 | 414 |
-| 15 | Francia | 4,2 | 400 |
-| 16 | Reino Unido | 4,1 | 396 |
-| 17 | Colombia | 3 | 338 |
-| 18 | Egipto | 3 | 338 |
-| 19 | Pakistán | 2,9 | 333 |
-| 20 | España | 2,8 | 327 |
-| 21 | Argentina | 2,6 | 315 |
-| 22 | Irán | 1,5 | 239 |
-| 23 | Corea del Sur | 1,1 | 205 |
-| 24 | Países Bajos | 1,1 | 205 |
-
-## 🏅 ¿Dónde se practica más surf?
-
-- Tipo: por país · millones de surfistas (estimación)
-- Fuente: SFIA (EE. UU.), Surfing Australia, International Surfing Association y estimaciones de la industria; aproximado
+- Tipo: por país · % de la población que lo practica · por persona
+- Fuente: FIFA Big Count 2006 (último censo mundial): ranking oficial por % de población y totales por país divididos por la población de 2006 (Reino Unido, con el total de Inglaterra); Argentina y Uruguay, estimados
 
 | # | Zona | Valor | Puntos si el pin cae adentro |
 |---|---|---|---|
-| 1 | Estados Unidos | 3,3 | 1000 |
-| 2 | Brasil | 2,5 | 870 |
-| 3 | Australia | 2,5 | 870 |
-| 4 | Japón | 2 | 778 |
-| 5 | Francia | 0,7 | 461 |
-| 6 | España | 0,6 | 426 |
-| 7 | Reino Unido | 0,5 | 389 |
-| 8 | Sudáfrica | 0,4 | 348 |
-| 9 | México | 0,4 | 348 |
-| 10 | Portugal | 0,3 | 302 |
-| 11 | Perú | 0,3 | 302 |
-| 12 | Nueva Zelanda | 0,3 | 302 |
-| 13 | Indonesia | 0,3 | 302 |
-| 14 | Chile | 0,2 | 246 |
-| 15 | Costa Rica | 0,1 | 174 |
-| 16 | Argentina | 0,1 | 174 |
+| 1 | Costa Rica | 27 | 1000 |
+| 2 | Alemania | 20 | 861 |
+| 3 | Islas Feroe | 17 | 793 |
+| 4 | Guatemala | 16 | 770 |
+| 5 | Chile | 16 | 770 |
+| 6 | Paraguay | 16 | 770 |
+| 7 | Aruba | 15 | 745 |
+| 8 | Barbados | 13 | 694 |
+| 9 | Vanuatu | 13 | 694 |
+| 10 | Malí | 12 | 667 |
+| 11 | Anguila | 12 | 667 |
+| 12 | Austria | 12 | 667 |
+| 13 | Noruega | 12 | 667 |
+| 14 | Eslovaquia | 11 | 638 |
+| 15 | Suecia | 11 | 638 |
+| 16 | Bermudas | 11 | 638 |
+| 17 | Islandia | 11 | 638 |
+| 18 | Países Bajos | 11 | 638 |
+| 19 | Irlanda | 10 | 609 |
+| 20 | Islas Cook | 10 | 609 |
+| 21 | Sudáfrica | 9,7 | 599 |
+| 22 | Italia | 8,6 | 564 |
+| 23 | Estados Unidos | 8,2 | 551 |
+| 24 | México | 8,1 | 548 |
+| 25 | Reino Unido | 8 | 544 |
+| 26 | Uruguay | 8 | 544 |
+| 27 | Brasil | 7,1 | 513 |
+| 28 | Colombia | 6,9 | 506 |
+| 29 | Argentina | 6,8 | 502 |
+| 30 | Francia | 6,7 | 498 |
+| 31 | España | 6,4 | 487 |
+| 32 | Nigeria | 4,6 | 413 |
+| 33 | Etiopía | 4,5 | 408 |
+| 34 | Bangladés | 4,2 | 394 |
+| 35 | Egipto | 4,2 | 394 |
+| 36 | Rusia | 4,1 | 390 |
+| 37 | Japón | 3,8 | 375 |
+| 38 | Indonesia | 3,1 | 339 |
+| 39 | China | 2 | 272 |
+| 40 | India | 1,9 | 265 |
+| 41 | Pakistán | 1,9 | 265 |
 
-## 🏅 ¿Dónde se juega más al rugby?
+## 🏅 ¿Dónde se practica más surf por habitante?
 
-- Tipo: por país · índice relativo de jugadores
-- Fuente: World Rugby, informes anuales (jugadores registrados, ≈2019); índice aproximado
-
-| # | Zona | Valor | Puntos si el pin cae adentro |
-|---|---|---|---|
-| 1 | Reino Unido | 100 | 1000 |
-| 2 | Sudáfrica | 70 | 837 |
-| 3 | Francia | 60 | 775 |
-| 4 | Nueva Zelanda | 40 | 632 |
-| 5 | Australia | 40 | 632 |
-| 6 | Irlanda | 25 | 500 |
-| 7 | Japón | 25 | 500 |
-| 8 | Estados Unidos | 25 | 500 |
-| 9 | Argentina | 20 | 447 |
-| 10 | Italia | 15 | 387 |
-| 11 | Fiyi | 12 | 346 |
-| 12 | Canadá | 8 | 283 |
-| 13 | Kenia | 8 | 283 |
-| 14 | Georgia | 6 | 245 |
-| 15 | España | 6 | 245 |
-| 16 | Rumania | 5 | 224 |
-| 17 | Madagascar | 5 | 224 |
-| 18 | Samoa | 4 | 200 |
-| 19 | Chile | 4 | 200 |
-| 20 | Rusia | 4 | 200 |
-| 21 | Uruguay | 3 | 173 |
-| 22 | Tonga | 3 | 173 |
-| 23 | Brasil | 3 | 173 |
-| 24 | China | 3 | 173 |
-| 25 | Zimbabue | 3 | 173 |
-| 26 | Namibia | 2 | 141 |
-| 27 | Portugal | 2 | 141 |
-| 28 | Alemania | 2 | 141 |
-| 29 | Uganda | 2 | 141 |
-
-## 🏅 ¿Dónde se juega más al vóley?
-
-- Tipo: por país · índice relativo de jugadores
-- Fuente: FIVB (estimaciones de las federaciones) y encuestas nacionales de deporte; índice aproximado
+- Tipo: por país · % de la población que lo practica (estimación) · por persona
+- Fuente: Statista/Ausplay (Australia), ISA (Brasil), estimaciones de la industria (Japón, Francia, Portugal); el resto, estimaciones
 
 | # | Zona | Valor | Puntos si el pin cae adentro |
 |---|---|---|---|
-| 1 | China | 100 | 1000 |
-| 2 | Brasil | 80 | 894 |
-| 3 | Estados Unidos | 70 | 837 |
-| 4 | India | 50 | 707 |
-| 5 | Indonesia | 45 | 671 |
-| 6 | Filipinas | 35 | 592 |
-| 7 | Japón | 35 | 592 |
-| 8 | Rusia | 30 | 548 |
-| 9 | Italia | 25 | 500 |
-| 10 | Turquía | 25 | 500 |
-| 11 | Polonia | 20 | 447 |
-| 12 | Irán | 20 | 447 |
-| 13 | Tailandia | 15 | 387 |
-| 14 | México | 15 | 387 |
-| 15 | Alemania | 15 | 387 |
-| 16 | Francia | 12 | 346 |
-| 17 | Argentina | 10 | 316 |
-| 18 | Corea del Sur | 10 | 316 |
-| 19 | Países Bajos | 8 | 283 |
-| 20 | Perú | 8 | 283 |
-| 21 | Egipto | 8 | 283 |
-| 22 | Canadá | 8 | 283 |
-| 23 | Serbia | 6 | 245 |
-| 24 | Cuba | 6 | 245 |
-| 25 | Venezuela | 6 | 245 |
+| 1 | Portugal | 3,9 | 1000 |
+| 2 | Nueva Zelanda | 3 | 877 |
+| 3 | Australia | 2,8 | 847 |
+| 4 | Costa Rica | 1,5 | 620 |
+| 5 | Brasil | 1,5 | 620 |
+| 6 | Estados Unidos | 1,1 | 531 |
+| 7 | Japón | 1 | 506 |
+| 8 | Perú | 1 | 506 |
+| 9 | Reino Unido | 0,8 | 453 |
+| 10 | Francia | 0,7 | 424 |
+| 11 | Sudáfrica | 0,5 | 358 |
+| 12 | España | 0,4 | 320 |
+| 13 | Chile | 0,3 | 277 |
+| 14 | México | 0,2 | 226 |
+| 15 | Indonesia | 0,1 | 160 |
+| 16 | Argentina | 0,05 | 113 |
 
-## 🏅 ¿Dónde se juega más al básquet?
+## 🏅 ¿Dónde se juega más al rugby por habitante?
 
-- Tipo: por país · millones de jugadores (estimación)
-- Fuente: Asociación China de Básquet y FIBA (~300 millones en China); SFIA (~27 millones en EE. UU.); estimación
+- Tipo: por país · % de la población que lo practica · por persona
+- Fuente: World Rugby, jugadores por unión (tabla de Wikipedia «List of rugby union playing countries», cifras de distintos años) dividido por la población actual
 
 | # | Zona | Valor | Puntos si el pin cae adentro |
 |---|---|---|---|
-| 1 | China | 300 | 1000 |
-| 2 | Estados Unidos | 27 | 300 |
-| 3 | Filipinas | 10 | 183 |
-| 4 | India | 6 | 141 |
-| 5 | Brasil | 5 | 129 |
-| 6 | Turquía | 3 | 100 |
-| 7 | España | 3 | 100 |
-| 8 | Italia | 3 | 100 |
-| 9 | Francia | 3 | 100 |
-| 10 | Alemania | 2 | 82 |
-| 11 | Argentina | 2 | 82 |
-| 12 | México | 2 | 82 |
-| 13 | Japón | 2 | 82 |
-| 14 | Australia | 1,5 | 71 |
-| 15 | Canadá | 1,5 | 71 |
-| 16 | Corea del Sur | 1 | 58 |
-| 17 | Grecia | 0,5 | 41 |
-| 18 | Serbia | 0,4 | 37 |
-| 19 | Lituania | 0,3 | 32 |
+| 1 | Samoa | 26 | 1000 |
+| 2 | Tonga | 17,9 | 830 |
+| 3 | Fiyi | 15,1 | 762 |
+| 4 | Nueva Zelanda | 2,9 | 334 |
+| 5 | Irlanda | 2,1 | 284 |
+| 6 | Georgia | 1,7 | 256 |
+| 7 | Polinesia Francesa | 1,7 | 256 |
+| 8 | Suazilandia | 1,5 | 240 |
+| 9 | Sudáfrica | 1,3 | 224 |
+| 10 | Namibia | 1,1 | 206 |
+| 11 | Francia | 1 | 196 |
+| 12 | Reino Unido | 0,89 | 185 |
+| 13 | Uruguay | 0,86 | 182 |
+| 14 | Luxemburgo | 0,79 | 174 |
+| 15 | Vanuatu | 0,73 | 168 |
+| 16 | Sri Lanka | 0,7 | 164 |
+| 17 | Malta | 0,64 | 157 |
+| 18 | Australia | 0,61 | 153 |
+| 19 | Portugal | 0,46 | 133 |
+| 20 | Islas Salomón | 0,42 | 127 |
+| 21 | Botsuana | 0,37 | 119 |
+| 22 | Trinidad y Tobago | 0,37 | 119 |
+| 23 | Paraguay | 0,37 | 119 |
+| 24 | Argentina | 0,33 | 113 |
+| 25 | Lituania | 0,33 | 113 |
+| 26 | Bélgica | 0,29 | 106 |
+| 27 | Zimbabue | 0,29 | 106 |
+| 28 | Italia | 0,29 | 106 |
+| 29 | Japón | 0,22 | 92 |
+| 30 | Túnez | 0,22 | 92 |
+| 31 | Rumania | 0,21 | 90 |
+| 32 | Chile | 0,21 | 90 |
+| 33 | Suiza | 0,2 | 88 |
+| 34 | Países Bajos | 0,15 | 76 |
+| 35 | España | 0,12 | 68 |
+| 36 | Kenia | 0,12 | 68 |
+| 37 | Canadá | 0,11 | 65 |
+| 38 | Alemania | 0,05 | 44 |
+| 39 | Estados Unidos | 0,04 | 39 |
+| 40 | Brasil | 0,03 | 34 |
+| 41 | Rusia | 0,03 | 34 |
+| 42 | India | 0,02 | 28 |
 
-## 🏅 ¿Dónde se juega más al golf?
+## 🏅 ¿Dónde se juega más al vóley por habitante?
 
-- Tipo: por país · millones de jugadores
-- Fuente: R&A, Golf Around the World; National Golf Foundation (EE. UU.); aproximado
+- Tipo: por país · % de la población que lo practica (estimación) · por persona
+- Fuente: Encuestas nacionales (Polonia 2012, Italia, Alemania 2014, Inglaterra 2015) recopiladas por volleycountry.com; el resto, estimaciones
 
 | # | Zona | Valor | Puntos si el pin cae adentro |
 |---|---|---|---|
-| 1 | Estados Unidos | 26 | 1000 |
-| 2 | Japón | 8 | 555 |
-| 3 | Canadá | 6 | 480 |
-| 4 | Corea del Sur | 5 | 439 |
-| 5 | Reino Unido | 3 | 340 |
-| 6 | Australia | 1,2 | 215 |
-| 7 | China | 1 | 196 |
-| 8 | Alemania | 0,7 | 164 |
-| 9 | Suecia | 0,5 | 139 |
-| 10 | Francia | 0,4 | 124 |
-| 11 | Irlanda | 0,4 | 124 |
-| 12 | Países Bajos | 0,4 | 124 |
-| 13 | Sudáfrica | 0,4 | 124 |
-| 14 | España | 0,3 | 107 |
-| 15 | Nueva Zelanda | 0,3 | 107 |
-| 16 | Dinamarca | 0,15 | 76 |
-| 17 | Argentina | 0,1 | 62 |
-| 18 | México | 0,1 | 62 |
+| 1 | Polonia | 13,8 | 1000 |
+| 2 | Italia | 6,7 | 697 |
+| 3 | Turquía | 6 | 659 |
+| 4 | Filipinas | 6 | 659 |
+| 5 | Brasil | 5 | 602 |
+| 6 | Serbia | 5 | 602 |
+| 7 | Cuba | 5 | 602 |
+| 8 | Alemania | 3,8 | 525 |
+| 9 | Japón | 3 | 466 |
+| 10 | Irán | 3 | 466 |
+| 11 | Estados Unidos | 2 | 381 |
+| 12 | Argentina | 2 | 381 |
+| 13 | China | 1,5 | 330 |
+| 14 | India | 1 | 269 |
+| 15 | Australia | 1 | 269 |
+| 16 | Reino Unido | 0,1 | 85 |
+
+## 🏅 ¿Dónde se juega más al básquet por habitante?
+
+- Tipo: por país · % de la población que lo practica (estimación) · por persona
+- Fuente: FIBA (más de 200 millones de jugadores en China, 2024); SFIA (EE. UU.); el resto, estimaciones
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Filipinas | 30 | 1000 |
+| 2 | China | 14 | 683 |
+| 3 | Estados Unidos | 8,9 | 545 |
+| 4 | Lituania | 8 | 516 |
+| 5 | Serbia | 6 | 447 |
+| 6 | Grecia | 6 | 447 |
+| 7 | Canadá | 6 | 447 |
+| 8 | Australia | 5 | 408 |
+| 9 | España | 5 | 408 |
+| 10 | Japón | 5 | 408 |
+| 11 | Italia | 4 | 365 |
+| 12 | Francia | 4 | 365 |
+| 13 | Turquía | 4 | 365 |
+| 14 | Argentina | 4 | 365 |
+| 15 | Corea del Sur | 4 | 365 |
+| 16 | México | 3 | 316 |
+| 17 | Brasil | 2 | 258 |
+| 18 | Alemania | 2 | 258 |
+| 19 | India | 0,4 | 115 |
+
+## 🏅 ¿Dónde se juega más al golf por habitante?
+
+- Tipo: por país · % de la población que lo practica · por persona
+- Fuente: The R&A (2023, golfistas en cancha: Japón 11,4 M, Corea 8,7 M, Canadá 6,3 M, Inglaterra 4,2 M, Alemania 2,4 M, Australia 2,4 M); NGF (EE. UU.); federaciones europeas; el resto, estimaciones
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Corea del Sur | 16,8 | 1000 |
+| 2 | Canadá | 15,8 | 970 |
+| 3 | Japón | 9,2 | 740 |
+| 4 | Australia | 9 | 732 |
+| 5 | Nueva Zelanda | 9 | 732 |
+| 6 | Estados Unidos | 8 | 690 |
+| 7 | Reino Unido | 7 | 645 |
+| 8 | Suecia | 5,1 | 551 |
+| 9 | Irlanda | 3,5 | 456 |
+| 10 | Alemania | 2,9 | 415 |
+| 11 | Dinamarca | 2,5 | 386 |
+| 12 | Países Bajos | 2,3 | 370 |
+| 13 | Sudáfrica | 1 | 244 |
+| 14 | Francia | 0,6 | 189 |
+| 15 | Tailandia | 0,5 | 173 |
+| 16 | Argentina | 0,3 | 134 |
+| 17 | México | 0,1 | 77 |
+| 18 | China | 0,1 | 77 |
 
 ## 🏭 ¿Dónde se fabrican más zapatos y zapatillas?
 
@@ -1562,27 +1577,27 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 ## 🏭 ¿Dónde se venden más Tesla?
 
 - Tipo: por país · miles de autos vendidos (2024)
-- Fuente: Registros nacionales de patentamientos (CPCA China, Cox Automotive EE. UU., ACEA Europa); aproximado
+- Fuente: CPCA (China), Cox Automotive (EE. UU.), SMMT (Reino Unido), KBA (Alemania), OFV (Noruega), KAIDA (Corea), 2024; mercados chicos, aproximados
 
 | # | Zona | Valor | Puntos si el pin cae adentro |
 |---|---|---|---|
 | 1 | China | 657 | 1000 |
-| 2 | Estados Unidos | 630 | 979 |
-| 3 | Reino Unido | 50 | 276 |
-| 4 | Australia | 38 | 240 |
-| 5 | Alemania | 37 | 237 |
+| 2 | Estados Unidos | 633 | 982 |
+| 3 | Corea del Sur | 60 | 302 |
+| 4 | Reino Unido | 50 | 276 |
+| 5 | Alemania | 38 | 240 |
 | 6 | Francia | 35 | 231 |
-| 7 | Canadá | 30 | 214 |
-| 8 | Corea del Sur | 30 | 214 |
-| 9 | Noruega | 27 | 203 |
-| 10 | Turquía | 26 | 199 |
-| 11 | Países Bajos | 25 | 195 |
-| 12 | Bélgica | 18 | 166 |
-| 13 | Suecia | 15 | 151 |
-| 14 | España | 15 | 151 |
-| 15 | Italia | 15 | 151 |
-| 16 | Taiwán | 15 | 151 |
-| 17 | Dinamarca | 15 | 151 |
+| 7 | Países Bajos | 33 | 224 |
+| 8 | Canadá | 30 | 214 |
+| 9 | Australia | 29 | 210 |
+| 10 | Noruega | 24 | 191 |
+| 11 | Bélgica | 18 | 166 |
+| 12 | Suecia | 15 | 151 |
+| 13 | España | 15 | 151 |
+| 14 | Italia | 15 | 151 |
+| 15 | Taiwán | 15 | 151 |
+| 16 | Dinamarca | 15 | 151 |
+| 17 | Turquía | 13 | 141 |
 | 18 | Suiza | 10 | 123 |
 | 19 | Israel | 10 | 123 |
 | 20 | Japón | 8 | 110 |
@@ -1594,51 +1609,51 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 ## 🏭 ¿Dónde se fabrican más teléfonos celulares?
 
 - Tipo: por país · % de la producción mundial (estimación)
-- Fuente: Counterpoint Research y estimaciones de la industria (≈2023); aproximado
+- Fuente: Counterpoint Research (2024: China, India y Vietnam suman más del 90 %); oficina de estadísticas de Vietnam; aproximado
 
 | # | Zona | Valor | Puntos si el pin cae adentro |
 |---|---|---|---|
-| 1 | China | 65 | 1000 |
-| 2 | India | 17 | 511 |
-| 3 | Vietnam | 12 | 430 |
-| 4 | Brasil | 2 | 175 |
-| 5 | Indonesia | 2 | 175 |
-| 6 | Corea del Sur | 1 | 124 |
-| 7 | Bangladés | 1 | 124 |
+| 1 | China | 62 | 1000 |
+| 2 | India | 18 | 539 |
+| 3 | Vietnam | 14 | 475 |
+| 4 | Brasil | 2 | 180 |
+| 5 | Indonesia | 2 | 180 |
+| 6 | Corea del Sur | 1 | 127 |
+| 7 | Bangladés | 1 | 127 |
 
 ## 🏭 ¿Dónde se fabrican más relojes de lujo?
 
 - Tipo: por país · % del valor mundial de relojes de alta gama (estimación)
-- Fuente: Federación de la Industria Relojera Suiza (FH); Deloitte, Swiss Watch Industry Study; estimación
+- Fuente: Federación de la Industria Relojera Suiza (FH), exportaciones 2024 (CHF 26.000 millones); resto de los países, estimación
 
 | # | Zona | Valor | Puntos si el pin cae adentro |
 |---|---|---|---|
-| 1 | Suiza | 85 | 1000 |
-| 2 | Japón | 4 | 217 |
-| 3 | Alemania | 3 | 188 |
-| 4 | China | 3 | 188 |
-| 5 | Francia | 2 | 153 |
-| 6 | Italia | 1 | 108 |
-| 7 | Reino Unido | 0,5 | 77 |
-| 8 | Austria | 0,3 | 59 |
+| 1 | Suiza | 88 | 1000 |
+| 2 | Japón | 4 | 213 |
+| 3 | Alemania | 3 | 185 |
+| 4 | Francia | 2 | 151 |
+| 5 | China | 1 | 107 |
+| 6 | Italia | 1 | 107 |
+| 7 | Reino Unido | 0,5 | 75 |
+| 8 | Austria | 0,3 | 58 |
 
 ## 🏭 ¿Dónde se fabrican más aviones?
 
-- Tipo: por país · aviones entregados por año (comerciales y ejecutivos, por país de ensamblaje final)
-- Fuente: Boeing, Airbus y Embraer (entregas 2023); GAMA (aviación ejecutiva); estimación
+- Tipo: por país · aviones entregados en 2024 (comerciales, ejecutivos y turbohélices, por país de ensamblaje final)
+- Fuente: GAMA, informe anual de entregas 2024 (Textron, Gulfstream, Cirrus, Piper, Air Tractor, Bombardier, Dassault, Daher, Pilatus, Embraer); Boeing y Airbus 2024; reparto de Airbus por planta (Toulouse, Hamburgo, Tianjin, Mobile), estimado; sin contar avionetas a pistón
 
 | # | Zona | Valor | Puntos si el pin cae adentro |
 |---|---|---|---|
-| 1 | Estados Unidos | 1.100 | 1000 |
-| 2 | Francia | 380 | 588 |
-| 3 | Alemania | 230 | 457 |
-| 4 | Canadá | 200 | 426 |
-| 5 | Brasil | 180 | 405 |
-| 6 | Suiza | 130 | 344 |
-| 7 | China | 80 | 270 |
-| 8 | República Checa | 30 | 165 |
-| 9 | Rusia | 20 | 135 |
-| 10 | España | 15 | 117 |
+| 1 | Estados Unidos | 1.290 | 1000 |
+| 2 | Francia | 380 | 543 |
+| 3 | Alemania | 300 | 482 |
+| 4 | Canadá | 205 | 399 |
+| 5 | Suiza | 150 | 341 |
+| 6 | Brasil | 145 | 335 |
+| 7 | China | 120 | 305 |
+| 8 | España | 15 | 108 |
+| 9 | República Checa | 15 | 108 |
+| 10 | Rusia | 10 | 88 |
 
 ## 🏭 ¿Dónde se producen más perfumes?
 
@@ -1817,23 +1832,26 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 ## 🌋 ¿Dónde hay más tsunamis?
 
 - Tipo: por zonas · densidad relativa de tsunamis registrados
-- Fuente: NOAA NCEI, Global Historical Tsunami Database
+- Fuente: NOAA NCEI, Global Historical Tsunami Database: 1.138 tsunamis confirmados entre 1900 y 2024 según el país de origen (Japón 179, EE. UU. 98, Indonesia 76, Rusia 72, Papúa Nueva Guinea 53…); intensidad = √(eventos / máximo)
 
 | # | Zona | Radio | Puntos si el pin cae adentro |
 |---|---|---|---|
 | 1 | Japón | 600 km | 1000 |
-| 2 | Indonesia | 900 km | 850 |
-| 3 | Chile | 700 km | 650 |
-| 4 | Aleutianas y Alaska | 750 km | 550 |
-| 5 | Kamchatka y Kuriles | 600 km | 550 |
-| 6 | Papúa Nueva Guinea y Salomón | 600 km | 500 |
-| 7 | Perú | 450 km | 450 |
-| 8 | Filipinas | 500 km | 450 |
-| 9 | Hawái | 300 km | 350 |
-| 10 | Mediterráneo oriental (Grecia e Italia) | 600 km | 350 |
-| 11 | Tonga y Nueva Zelanda | 800 km | 350 |
-| 12 | México y Centroamérica | 700 km | 300 |
-| 13 | Caribe | 500 km | 200 |
+| 2 | Aleutianas y Alaska | 750 km | 700 |
+| 3 | Indonesia | 900 km | 650 |
+| 4 | Kamchatka y Kuriles | 600 km | 630 |
+| 5 | Papúa Nueva Guinea y Salomón | 650 km | 600 |
+| 6 | Filipinas | 500 km | 500 |
+| 7 | Chile | 700 km | 490 |
+| 8 | Grecia y el Egeo | 400 km | 470 |
+| 9 | México y Centroamérica | 700 km | 450 |
+| 10 | Vanuatu y Nueva Caledonia | 450 km | 450 |
+| 11 | Nueva Zelanda | 450 km | 440 |
+| 12 | Italia | 350 km | 370 |
+| 13 | Hawái | 300 km | 350 |
+| 14 | Noruega (fiordos) | 300 km | 340 |
+| 15 | Taiwán | 250 km | 300 |
+| 16 | Perú | 450 km | 290 |
 
 ## 🌋 ¿Qué países tienen más islas?
 
@@ -1873,3 +1891,20 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 | 3 | El Tatio (Chile) | 150 km | 350 |
 | 4 | Taupō (Nueva Zelanda) | 150 km | 250 |
 | 5 | Islandia | 150 km | 120 |
+
+## 🌋 ¿Qué países tienen más lagos?
+
+- Tipo: por país · lagos de más de 0,1 km²
+- Fuente: HydroLAKES (Messager et al., Nature Communications 2016)
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Canadá | 879.800 | 1000 |
+| 2 | Rusia | 201.200 | 478 |
+| 3 | Estados Unidos | 102.500 | 341 |
+| 4 | China | 23.800 | 164 |
+| 5 | Suecia | 22.600 | 160 |
+| 6 | Brasil | 20.900 | 154 |
+| 7 | Noruega | 20.000 | 151 |
+| 8 | Argentina | 13.600 | 124 |
+| 9 | Kazajistán | 12.400 | 119 |

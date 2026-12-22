@@ -571,21 +571,30 @@
    "source": "Lucifora, García y Worm (2011), hotspots de diversidad de tiburones; Global FinPrint (MacNeil et al., Nature 2020)",
    "zones": [
     {
+     "name": "Taiwán y sur de Japón",
+     "center": [
+      124,
+      26
+     ],
+     "radiusKm": 450,
+     "weight": 1
+    },
+    {
      "name": "Gran Barrera y Australia oriental",
      "center": [
       150,
       -20
      ],
      "radiusKm": 600,
-     "weight": 1
+     "weight": 0.9
     },
     {
-     "name": "Indonesia (mar de Banda y Célebes)",
+     "name": "Sureste de Australia",
      "center": [
-      125,
-      -5
+      151,
+      -34
      ],
-     "radiusKm": 650,
+     "radiusKm": 400,
      "weight": 0.85
     },
     {
@@ -595,7 +604,7 @@
       -25
      ],
      "radiusKm": 450,
-     "weight": 0.8
+     "weight": 0.75
     },
     {
      "name": "Sudáfrica y Mozambique",
@@ -607,22 +616,13 @@
      "weight": 0.75
     },
     {
-     "name": "Taiwán y sur de Japón",
+     "name": "Indonesia (mar de Banda y Célebes)",
      "center": [
-      124,
-      26
+      125,
+      -5
      ],
-     "radiusKm": 450,
-     "weight": 0.7
-    },
-    {
-     "name": "Bahamas y Florida",
-     "center": [
-      -78,
-      25
-     ],
-     "radiusKm": 400,
-     "weight": 0.6
+     "radiusKm": 650,
+     "weight": 0.75
     },
     {
      "name": "Galápagos y Coco",
@@ -631,7 +631,16 @@
       2
      ],
      "radiusKm": 450,
-     "weight": 0.6
+     "weight": 0.55
+    },
+    {
+     "name": "Bahamas y Florida",
+     "center": [
+      -78,
+      25
+     ],
+     "radiusKm": 400,
+     "weight": 0.5
     },
     {
      "name": "Nueva Caledonia y Fiyi",
@@ -829,7 +838,7 @@
    "question": "¿Dónde se encuentran más grandes simios salvajes?",
    "kind": "zones",
    "unit": "densidad relativa de población (gorilas, chimpancés, bonobos y orangutanes)",
-   "source": "UICN Lista Roja; Strindberg et al. (2018), gorilas y chimpancés del oeste; Voigt et al. (2018), orangutanes de Borneo",
+   "source": "WCS (2018: 362.000 gorilas del oeste, 60 % en Congo y 27 % en Gabón); Instituto Max Planck (chimpancés del este, 200.000-250.000); UICN (orangutanes y bonobos)",
    "zones": [
     {
      "name": "Norte del Congo, sureste de Camerún y Centroafricana",
@@ -850,13 +859,22 @@
      "weight": 0.8
     },
     {
+     "name": "Este de la R. D. del Congo, Uganda y Ruanda",
+     "center": [
+      27.5,
+      -1
+     ],
+     "radiusKm": 450,
+     "weight": 0.7
+    },
+    {
      "name": "Borneo (orangutanes)",
      "center": [
       114,
       1
      ],
      "radiusKm": 450,
-     "weight": 0.65
+     "weight": 0.55
     },
     {
      "name": "Cuenca central del Congo (bonobos)",
@@ -866,15 +884,6 @@
      ],
      "radiusKm": 450,
      "weight": 0.45
-    },
-    {
-     "name": "Este del Congo, Uganda y Ruanda",
-     "center": [
-      29,
-      -1
-     ],
-     "radiusKm": 300,
-     "weight": 0.4
     },
     {
      "name": "Guinea, Sierra Leona y Liberia",
@@ -892,7 +901,7 @@
       3.5
      ],
      "radiusKm": 200,
-     "weight": 0.35
+     "weight": 0.3
     },
     {
      "name": "Oeste de Tanzania",
@@ -911,8 +920,17 @@
    "question": "¿Dónde viven más pumas salvajes?",
    "kind": "zones",
    "unit": "densidad relativa (estimada)",
-   "source": "UICN Lista Roja (Puma concolor, 2015); Panthera; estudios de densidad en Torres del Paine y el oeste de EE. UU.",
+   "source": "Panthera (Torres del Paine, ~5 pumas cada 100 km², la mayor densidad conocida); UICN Lista Roja (Puma concolor, 2015); estudios del oeste de EE. UU.",
    "zones": [
+    {
+     "name": "Torres del Paine y Patagonia austral",
+     "center": [
+      -72,
+      -50
+     ],
+     "radiusKm": 350,
+     "weight": 1
+    },
     {
      "name": "Montañas Rocosas y oeste de EE. UU.",
      "center": [
@@ -920,22 +938,13 @@
       42
      ],
      "radiusKm": 900,
-     "weight": 1
+     "weight": 0.85
     },
     {
      "name": "Columbia Británica",
      "center": [
       -122,
       51
-     ],
-     "radiusKm": 350,
-     "weight": 0.75
-    },
-    {
-     "name": "Torres del Paine y Patagonia austral",
-     "center": [
-      -72,
-      -50
      ],
      "radiusKm": 350,
      "weight": 0.8
@@ -948,15 +957,6 @@
      ],
      "radiusKm": 550,
      "weight": 0.6
-    },
-    {
-     "name": "Pantanal",
-     "center": [
-      -57,
-      -18
-     ],
-     "radiusKm": 400,
-     "weight": 0.5
     },
     {
      "name": "Sierra Madre Occidental",
@@ -977,15 +977,6 @@
      "weight": 0.4
     },
     {
-     "name": "Amazonía",
-     "center": [
-      -62,
-      -6
-     ],
-     "radiusKm": 900,
-     "weight": 0.25
-    },
-    {
      "name": "Andes centrales",
      "center": [
       -70,
@@ -993,6 +984,24 @@
      ],
      "radiusKm": 500,
      "weight": 0.3
+    },
+    {
+     "name": "Pantanal",
+     "center": [
+      -57,
+      -18
+     ],
+     "radiusKm": 400,
+     "weight": 0.3
+    },
+    {
+     "name": "Amazonía",
+     "center": [
+      -62,
+      -6
+     ],
+     "radiusKm": 900,
+     "weight": 0.25
     }
    ]
   },
@@ -1002,7 +1011,7 @@
    "question": "¿Dónde viven más camellos salvajes?",
    "kind": "zones",
    "unit": "densidad relativa de población",
-   "source": "Australian Feral Camel Management Project (~300.000 dromedarios cimarrones); UICN (Camelus ferus, ~1.000 en el Gobi)",
+   "source": "CSIRO y gobierno del Territorio del Norte (entre 300.000 y 1 millón de dromedarios cimarrones en Australia); UICN (camello bactriano salvaje, unos 1.000 en el Gobi)",
    "note": "Trampa: los camellos del Sahara y de Arabia son domésticos. La mayor población salvaje del mundo son los dromedarios cimarrones de Australia, llevados en el siglo XIX.",
    "zones": [
     {
@@ -1450,13 +1459,13 @@
    "question": "¿Dónde se produce más vodka?",
    "kind": "countries",
    "unit": "millones de litros por año (estimación)",
-   "source": "Rosstat; IWSR; datos de productores (Absolut, Finlandia, Grey Goose); estimación",
+   "source": "Rosstat 2024 (Rusia), GUS 2023 (Polonia, convertido a 40 %), ventas de Absolut (Suecia); el resto, estimaciones",
    "values": {
-    "RUS": 800,
-    "POL": 260,
+    "RUS": 780,
+    "POL": 220,
     "USA": 250,
     "UKR": 120,
-    "SWE": 110,
+    "SWE": 100,
     "BLR": 90,
     "KAZ": 60,
     "GBR": 60,
@@ -1478,12 +1487,12 @@
    "kind": "countries",
    "unit": "litros de vodka por persona por año (estimación)",
    "perCapita": true,
-   "source": "OMS (consumo de destilados por país) e IWSR; estimación",
+   "source": "Euromonitor (tragos por mes, convertidos a litros: Rusia, Polonia, Ucrania, Bulgaria, Eslovaquia, Finlandia); el resto, estimaciones",
    "values": {
-    "RUS": 6,
+    "RUS": 6.2,
     "BLR": 5.5,
-    "UKR": 3.5,
-    "POL": 3.5,
+    "UKR": 3.6,
+    "POL": 4.9,
     "KAZ": 3,
     "LVA": 3,
     "LTU": 3,
@@ -1491,18 +1500,18 @@
     "MNG": 2.5,
     "USA": 2,
     "MDA": 1.5,
-    "FIN": 1.5,
+    "FIN": 1.15,
     "KGZ": 1.5,
     "CAN": 1.2,
     "GBR": 1,
     "CZE": 1,
-    "SVK": 1,
+    "SVK": 1.5,
     "ARM": 1,
     "SWE": 0.8,
     "IRL": 0.8,
     "NOR": 0.8,
     "GEO": 0.8,
-    "BGR": 0.8,
+    "BGR": 1.9,
     "DEU": 0.6,
     "AUS": 0.6,
     "NZL": 0.6,
@@ -1863,103 +1872,99 @@
   {
    "id": "tenis",
    "category": "deportes",
-   "question": "¿Dónde se juega más al tenis?",
+   "question": "¿Dónde se juega más al tenis por habitante?",
    "kind": "countries",
-   "unit": "% de los jugadores del mundo",
-   "source": "ITF, Global Tennis Report (2019 y 2021); países fuera del podio, aproximados",
+   "unit": "% de la población que lo practica",
+   "perCapita": true,
+   "source": "ITF, Global Tennis Report 2024 (Reino Unido 13,4 %, Canadá 12,8 %, EE. UU. 23,8 millones); el resto, a partir de la participación por país del informe 2021, aproximado",
    "values": {
-    "CHN": 22.5,
-    "USA": 20.7,
-    "IND": 9.2,
-    "GBR": 7.6,
-    "JPN": 7.4,
-    "DEU": 7.0,
-    "FRA": 5.0,
-    "ITA": 4.0,
-    "ESP": 3.5,
-    "CAN": 2.5,
-    "AUS": 2.5,
-    "BRA": 2.0,
-    "RUS": 1.5,
-    "ARG": 1.2,
-    "KOR": 1.0,
-    "MEX": 1.0,
-    "NLD": 0.9,
-    "CZE": 0.6,
-    "SWE": 0.5,
-    "BEL": 0.5,
-    "CHE": 0.5,
-    "AUT": 0.5,
-    "POL": 0.5,
-    "CHL": 0.4,
-    "COL": 0.4,
-    "ZAF": 0.4,
-    "TUR": 0.4,
-    "UKR": 0.3
+    "GBR": 13.4,
+    "CAN": 12.8,
+    "AUS": 8.4,
+    "DEU": 7.3,
+    "USA": 7.1,
+    "FRA": 6.4,
+    "ESP": 6.3,
+    "ITA": 5.9,
+    "JPN": 5.2,
+    "CHE": 4.9,
+    "AUT": 4.8,
+    "CZE": 4.8,
+    "NLD": 4.4,
+    "SWE": 4.1,
+    "BEL": 3.7,
+    "ARG": 2.3,
+    "CHL": 1.8,
+    "KOR": 1.7,
+    "CHN": 1.4,
+    "POL": 1.2,
+    "RUS": 0.9,
+    "BRA": 0.8,
+    "MEX": 0.7,
+    "COL": 0.7,
+    "UKR": 0.7,
+    "ZAF": 0.6,
+    "IND": 0.56,
+    "TUR": 0.4
    }
   },
   {
    "id": "criquet",
    "category": "deportes",
-   "question": "¿Dónde se juega más al críquet?",
+   "question": "¿Dónde se juega más al críquet por habitante?",
    "kind": "countries",
-   "unit": "índice relativo de jugadores (estimado)",
-   "source": "ICC, Global Market Research y federaciones nacionales (índice aproximado)",
+   "unit": "% de la población que lo practica (estimación)",
+   "perCapita": true,
+   "source": "Cricket Australia (censo 2022-23), ECB (Inglaterra); India y Pakistán, cifras difundidas por sus federaciones; el resto, estimaciones",
    "values": {
-    "IND": 100,
-    "PAK": 45,
-    "BGD": 30,
-    "GBR": 20,
-    "AUS": 20,
-    "LKA": 15,
-    "AFG": 10,
-    "ZAF": 10,
-    "NZL": 6,
-    "NPL": 5,
-    "ARE": 4,
-    "ZWE": 3,
+    "PAK": 12,
+    "IND": 8,
+    "BRB": 6,
+    "BGD": 5,
+    "LKA": 5,
+    "TTO": 4,
+    "GUY": 4,
+    "AFG": 3,
     "JAM": 3,
-    "TTO": 3,
-    "IRL": 2,
-    "BRB": 2,
-    "GUY": 2,
-    "NLD": 1,
-    "KEN": 1,
-    "OMN": 1,
-    "NAM": 1,
-    "USA": 2,
-    "CAN": 1
+    "NZL": 2.5,
+    "AUS": 2.4,
+    "NPL": 2,
+    "ARE": 2,
+    "GBR": 1.8,
+    "ZAF": 1.5,
+    "ZWE": 1,
+    "IRL": 0.6,
+    "CAN": 0.3,
+    "USA": 0.06,
+    "NLD": 0.05
    }
   },
   {
    "id": "beisbol",
    "category": "deportes",
-   "question": "¿Dónde se juega más al béisbol?",
+   "question": "¿Dónde se juega más al béisbol por habitante?",
    "kind": "countries",
-   "unit": "índice relativo de jugadores (estimado)",
-   "source": "WBSC y ligas nacionales (índice aproximado)",
+   "unit": "% de la población que lo practica (estimación)",
+   "perCapita": true,
+   "source": "SFIA 2024 (EE. UU., 16,7 millones); el resto, estimaciones según la popularidad local y la cantidad de jugadores en las Grandes Ligas",
    "values": {
-    "USA": 100,
-    "JPN": 60,
-    "DOM": 30,
-    "VEN": 30,
-    "CUB": 30,
-    "KOR": 25,
-    "TWN": 25,
-    "MEX": 25,
-    "PRI": 20,
-    "CAN": 15,
-    "PAN": 12,
-    "NIC": 12,
-    "COL": 8,
-    "AUS": 5,
-    "NLD": 4,
-    "ITA": 3,
-    "CHN": 5,
-    "PHL": 3,
-    "CZE": 2,
-    "BRA": 2,
-    "DEU": 1
+    "DOM": 8,
+    "CUW": 6,
+    "CUB": 6,
+    "USA": 5,
+    "JPN": 5,
+    "VEN": 5,
+    "PRI": 5,
+    "PAN": 4,
+    "NIC": 4,
+    "TWN": 2,
+    "CAN": 1.5,
+    "KOR": 1,
+    "MEX": 1,
+    "COL": 0.5,
+    "AUS": 0.3,
+    "NLD": 0.15,
+    "ITA": 0.06
    }
   },
   {
@@ -2005,196 +2010,223 @@
   {
    "id": "futbol",
    "category": "deportes",
-   "question": "¿Dónde se juega más al fútbol?",
+   "question": "¿Dónde se juega más al fútbol por habitante?",
    "kind": "countries",
-   "unit": "millones de jugadores",
-   "source": "FIFA Big Count 2006 (el último censo mundial de jugadores, federados y no federados)",
-   "note": "En números absolutos ganan los países más poblados: en China, EE. UU. e India hay más jugadores que en Brasil o Argentina.",
+   "unit": "% de la población que lo practica",
+   "perCapita": true,
+   "source": "FIFA Big Count 2006 (último censo mundial): ranking oficial por % de población y totales por país divididos por la población de 2006 (Reino Unido, con el total de Inglaterra); Argentina y Uruguay, estimados",
+   "note": "Por habitante gana Costa Rica (27 %), seguida de Alemania (20 %). En cantidad total ganaría China, con 26 millones de jugadores, pero son apenas el 2 % de su población.",
    "values": {
-    "CHN": 26.2,
-    "USA": 24.5,
-    "IND": 20.6,
-    "DEU": 16.3,
-    "BRA": 13.2,
-    "MEX": 8.5,
-    "IDN": 7.1,
-    "NGA": 6.7,
-    "BGD": 6.3,
-    "RUS": 5.8,
-    "ITA": 5.0,
-    "JPN": 4.8,
-    "ETH": 4.6,
-    "ZAF": 4.5,
-    "FRA": 4.2,
-    "GBR": 4.1,
-    "COL": 3.0,
-    "EGY": 3.0,
-    "PAK": 2.9,
-    "ESP": 2.8,
-    "ARG": 2.6,
-    "IRN": 1.5,
-    "KOR": 1.1,
-    "NLD": 1.1
+    "CRI": 27,
+    "DEU": 20,
+    "FRO": 17,
+    "GTM": 16,
+    "CHL": 16,
+    "PRY": 16,
+    "ABW": 15,
+    "BRB": 13,
+    "VUT": 13,
+    "MLI": 12,
+    "AIA": 12,
+    "AUT": 12,
+    "NOR": 12,
+    "SVK": 11,
+    "SWE": 11,
+    "BMU": 11,
+    "ISL": 11,
+    "NLD": 11,
+    "IRL": 10,
+    "COK": 10,
+    "ZAF": 9.7,
+    "ITA": 8.6,
+    "GBR": 8,
+    "URY": 8,
+    "USA": 8.2,
+    "MEX": 8.1,
+    "BRA": 7.1,
+    "COL": 6.9,
+    "ARG": 6.8,
+    "FRA": 6.7,
+    "ESP": 6.4,
+    "NGA": 4.6,
+    "ETH": 4.5,
+    "BGD": 4.2,
+    "EGY": 4.2,
+    "RUS": 4.1,
+    "JPN": 3.8,
+    "IDN": 3.1,
+    "CHN": 2.0,
+    "IND": 1.9,
+    "PAK": 1.9
    }
   },
   {
    "id": "surf",
    "category": "deportes",
-   "question": "¿Dónde se practica más surf?",
+   "question": "¿Dónde se practica más surf por habitante?",
    "kind": "countries",
-   "unit": "millones de surfistas (estimación)",
-   "source": "SFIA (EE. UU.), Surfing Australia, International Surfing Association y estimaciones de la industria; aproximado",
+   "unit": "% de la población que lo practica (estimación)",
+   "perCapita": true,
+   "source": "Statista/Ausplay (Australia), ISA (Brasil), estimaciones de la industria (Japón, Francia, Portugal); el resto, estimaciones",
    "values": {
-    "USA": 3.3,
-    "BRA": 2.5,
-    "AUS": 2.5,
-    "JPN": 2,
+    "PRT": 3.9,
+    "NZL": 3,
+    "AUS": 2.8,
+    "CRI": 1.5,
+    "BRA": 1.5,
+    "USA": 1.1,
+    "JPN": 1.0,
+    "PER": 1.0,
+    "GBR": 0.8,
     "FRA": 0.7,
-    "ESP": 0.6,
-    "GBR": 0.5,
-    "ZAF": 0.4,
-    "MEX": 0.4,
-    "PRT": 0.3,
-    "PER": 0.3,
-    "NZL": 0.3,
-    "IDN": 0.3,
-    "CHL": 0.2,
-    "CRI": 0.1,
-    "ARG": 0.1
+    "ZAF": 0.5,
+    "ESP": 0.4,
+    "CHL": 0.3,
+    "MEX": 0.2,
+    "IDN": 0.1,
+    "ARG": 0.05
    }
   },
   {
    "id": "rugby",
    "category": "deportes",
-   "question": "¿Dónde se juega más al rugby?",
+   "question": "¿Dónde se juega más al rugby por habitante?",
    "kind": "countries",
-   "unit": "índice relativo de jugadores",
-   "source": "World Rugby, informes anuales (jugadores registrados, ≈2019); índice aproximado",
-   "note": "Por habitante, Nueva Zelanda, Fiyi y Samoa están muy por encima; en cantidad total gana el Reino Unido.",
+   "unit": "% de la población que lo practica",
+   "perCapita": true,
+   "source": "World Rugby, jugadores por unión (tabla de Wikipedia «List of rugby union playing countries», cifras de distintos años) dividido por la población actual",
+   "note": "Por habitante dominan las islas del Pacífico: Samoa, Tonga y Fiyi. En cantidad total ganaría Sudáfrica, con unos 800.000 jugadores.",
    "values": {
-    "GBR": 100,
-    "ZAF": 70,
-    "FRA": 60,
-    "NZL": 40,
-    "AUS": 40,
-    "IRL": 25,
-    "JPN": 25,
-    "USA": 25,
-    "ARG": 20,
-    "ITA": 15,
-    "FJI": 12,
-    "CAN": 8,
-    "KEN": 8,
-    "GEO": 6,
-    "ESP": 6,
-    "ROU": 5,
-    "MDG": 5,
-    "WSM": 4,
-    "CHL": 4,
-    "RUS": 4,
-    "URY": 3,
-    "TON": 3,
-    "BRA": 3,
-    "CHN": 3,
-    "ZWE": 3,
-    "NAM": 2,
-    "PRT": 2,
-    "DEU": 2,
-    "UGA": 2
+    "WSM": 26,
+    "TON": 17.9,
+    "FJI": 15.1,
+    "NZL": 2.9,
+    "IRL": 2.1,
+    "GEO": 1.7,
+    "PYF": 1.7,
+    "SWZ": 1.5,
+    "ZAF": 1.3,
+    "NAM": 1.1,
+    "FRA": 1.0,
+    "GBR": 0.89,
+    "URY": 0.86,
+    "LUX": 0.79,
+    "VUT": 0.73,
+    "LKA": 0.7,
+    "MLT": 0.64,
+    "AUS": 0.61,
+    "PRT": 0.46,
+    "SLB": 0.42,
+    "BWA": 0.37,
+    "TTO": 0.37,
+    "PRY": 0.37,
+    "ARG": 0.33,
+    "LTU": 0.33,
+    "BEL": 0.29,
+    "ZWE": 0.29,
+    "ITA": 0.29,
+    "JPN": 0.22,
+    "TUN": 0.22,
+    "ROU": 0.21,
+    "CHL": 0.21,
+    "CHE": 0.2,
+    "NLD": 0.15,
+    "ESP": 0.12,
+    "KEN": 0.12,
+    "CAN": 0.11,
+    "DEU": 0.05,
+    "USA": 0.04,
+    "BRA": 0.03,
+    "RUS": 0.03,
+    "IND": 0.02
    }
   },
   {
    "id": "voley",
    "category": "deportes",
-   "question": "¿Dónde se juega más al vóley?",
+   "question": "¿Dónde se juega más al vóley por habitante?",
    "kind": "countries",
-   "unit": "índice relativo de jugadores",
-   "source": "FIVB (estimaciones de las federaciones) y encuestas nacionales de deporte; índice aproximado",
+   "unit": "% de la población que lo practica (estimación)",
+   "perCapita": true,
+   "source": "Encuestas nacionales (Polonia 2012, Italia, Alemania 2014, Inglaterra 2015) recopiladas por volleycountry.com; el resto, estimaciones",
    "values": {
-    "CHN": 100,
-    "BRA": 80,
-    "USA": 70,
-    "IND": 50,
-    "IDN": 45,
-    "PHL": 35,
-    "JPN": 35,
-    "RUS": 30,
-    "ITA": 25,
-    "TUR": 25,
-    "POL": 20,
-    "IRN": 20,
-    "THA": 15,
-    "MEX": 15,
-    "DEU": 15,
-    "FRA": 12,
-    "ARG": 10,
-    "KOR": 10,
-    "NLD": 8,
-    "PER": 8,
-    "EGY": 8,
-    "CAN": 8,
-    "SRB": 6,
-    "CUB": 6,
-    "VEN": 6
+    "POL": 13.8,
+    "ITA": 6.7,
+    "TUR": 6,
+    "PHL": 6,
+    "BRA": 5,
+    "SRB": 5,
+    "CUB": 5,
+    "DEU": 3.8,
+    "JPN": 3,
+    "IRN": 3,
+    "USA": 2,
+    "ARG": 2,
+    "CHN": 1.5,
+    "IND": 1,
+    "AUS": 1,
+    "GBR": 0.1
    }
   },
   {
    "id": "basquet",
    "category": "deportes",
-   "question": "¿Dónde se juega más al básquet?",
+   "question": "¿Dónde se juega más al básquet por habitante?",
    "kind": "countries",
-   "unit": "millones de jugadores (estimación)",
-   "source": "Asociación China de Básquet y FIBA (~300 millones en China); SFIA (~27 millones en EE. UU.); estimación",
-   "note": "Trampa: la NBA está en EE. UU., pero en China juegan al básquet unas diez veces más personas.",
+   "unit": "% de la población que lo practica (estimación)",
+   "perCapita": true,
+   "source": "FIBA (más de 200 millones de jugadores en China, 2024); SFIA (EE. UU.); el resto, estimaciones",
+   "note": "Trampa: la NBA está en EE. UU., pero Filipinas es el país más fanático del básquet (casi un tercio de la población juega) y China tiene más jugadores en proporción que EE. UU.",
    "values": {
-    "CHN": 300,
-    "USA": 27,
-    "PHL": 10,
-    "IND": 6,
-    "BRA": 5,
-    "TUR": 3,
-    "ESP": 3,
-    "ITA": 3,
-    "FRA": 3,
+    "PHL": 30,
+    "CHN": 14,
+    "USA": 8.9,
+    "LTU": 8,
+    "SRB": 6,
+    "GRC": 6,
+    "CAN": 6,
+    "AUS": 5,
+    "ESP": 5,
+    "JPN": 5,
+    "ITA": 4,
+    "FRA": 4,
+    "TUR": 4,
+    "ARG": 4,
+    "KOR": 4,
+    "MEX": 3,
+    "BRA": 2,
     "DEU": 2,
-    "ARG": 2,
-    "MEX": 2,
-    "LTU": 0.3,
-    "SRB": 0.4,
-    "GRC": 0.5,
-    "AUS": 1.5,
-    "CAN": 1.5,
-    "JPN": 2,
-    "KOR": 1
+    "IND": 0.4
    }
   },
   {
    "id": "golf",
    "category": "deportes",
-   "question": "¿Dónde se juega más al golf?",
+   "question": "¿Dónde se juega más al golf por habitante?",
    "kind": "countries",
-   "unit": "millones de jugadores",
-   "source": "R&A, Golf Around the World; National Golf Foundation (EE. UU.); aproximado",
-   "note": "Escocia es la cuna del golf, pero los que más juegan son EE. UU., Japón, Canadá y Corea del Sur.",
+   "unit": "% de la población que lo practica",
+   "perCapita": true,
+   "source": "The R&A (2023, golfistas en cancha: Japón 11,4 M, Corea 8,7 M, Canadá 6,3 M, Inglaterra 4,2 M, Alemania 2,4 M, Australia 2,4 M); NGF (EE. UU.); federaciones europeas; el resto, estimaciones",
+   "note": "Escocia es la cuna del golf, pero en proporción juegan más en Corea del Sur y Canadá.",
    "values": {
-    "USA": 26,
-    "JPN": 8,
-    "CAN": 6,
-    "KOR": 5,
-    "GBR": 3,
-    "AUS": 1.2,
-    "CHN": 1,
-    "DEU": 0.7,
-    "SWE": 0.5,
-    "FRA": 0.4,
-    "IRL": 0.4,
-    "NLD": 0.4,
-    "ZAF": 0.4,
-    "ESP": 0.3,
-    "DNK": 0.15,
-    "ARG": 0.1,
+    "KOR": 16.8,
+    "CAN": 15.8,
+    "JPN": 9.2,
+    "AUS": 9.0,
+    "NZL": 9,
+    "USA": 8,
+    "GBR": 7.0,
+    "SWE": 5.1,
+    "IRL": 3.5,
+    "DEU": 2.9,
+    "DNK": 2.5,
+    "NLD": 2.3,
+    "ZAF": 1.0,
+    "FRA": 0.6,
+    "THA": 0.5,
+    "ARG": 0.3,
     "MEX": 0.1,
-    "NZL": 0.3
+    "CHN": 0.1
    }
   },
   {
@@ -2556,19 +2588,19 @@
    "question": "¿Dónde se venden más Tesla?",
    "kind": "countries",
    "unit": "miles de autos vendidos (2024)",
-   "source": "Registros nacionales de patentamientos (CPCA China, Cox Automotive EE. UU., ACEA Europa); aproximado",
+   "source": "CPCA (China), Cox Automotive (EE. UU.), SMMT (Reino Unido), KBA (Alemania), OFV (Noruega), KAIDA (Corea), 2024; mercados chicos, aproximados",
    "values": {
     "CHN": 657,
-    "USA": 630,
+    "USA": 633,
     "GBR": 50,
-    "DEU": 37,
-    "AUS": 38,
+    "DEU": 38,
+    "AUS": 29,
     "FRA": 35,
     "CAN": 30,
-    "KOR": 30,
-    "NOR": 27,
-    "TUR": 26,
-    "NLD": 25,
+    "KOR": 60,
+    "NOR": 24,
+    "TUR": 13,
+    "NLD": 33,
     "BEL": 18,
     "SWE": 15,
     "ESP": 15,
@@ -2590,11 +2622,11 @@
    "question": "¿Dónde se fabrican más teléfonos celulares?",
    "kind": "countries",
    "unit": "% de la producción mundial (estimación)",
-   "source": "Counterpoint Research y estimaciones de la industria (≈2023); aproximado",
+   "source": "Counterpoint Research (2024: China, India y Vietnam suman más del 90 %); oficina de estadísticas de Vietnam; aproximado",
    "values": {
-    "CHN": 65,
-    "IND": 17,
-    "VNM": 12,
+    "CHN": 62,
+    "IND": 18,
+    "VNM": 14,
     "BRA": 2,
     "IDN": 2,
     "KOR": 1,
@@ -2607,12 +2639,12 @@
    "question": "¿Dónde se fabrican más relojes de lujo?",
    "kind": "countries",
    "unit": "% del valor mundial de relojes de alta gama (estimación)",
-   "source": "Federación de la Industria Relojera Suiza (FH); Deloitte, Swiss Watch Industry Study; estimación",
+   "source": "Federación de la Industria Relojera Suiza (FH), exportaciones 2024 (CHF 26.000 millones); resto de los países, estimación",
    "values": {
-    "CHE": 85,
+    "CHE": 88,
     "JPN": 4,
     "DEU": 3,
-    "CHN": 3,
+    "CHN": 1,
     "FRA": 2,
     "ITA": 1,
     "GBR": 0.5,
@@ -2624,19 +2656,19 @@
    "category": "industria",
    "question": "¿Dónde se fabrican más aviones?",
    "kind": "countries",
-   "unit": "aviones entregados por año (comerciales y ejecutivos, por país de ensamblaje final)",
-   "source": "Boeing, Airbus y Embraer (entregas 2023); GAMA (aviación ejecutiva); estimación",
+   "unit": "aviones entregados en 2024 (comerciales, ejecutivos y turbohélices, por país de ensamblaje final)",
+   "source": "GAMA, informe anual de entregas 2024 (Textron, Gulfstream, Cirrus, Piper, Air Tractor, Bombardier, Dassault, Daher, Pilatus, Embraer); Boeing y Airbus 2024; reparto de Airbus por planta (Toulouse, Hamburgo, Tianjin, Mobile), estimado; sin contar avionetas a pistón",
    "values": {
-    "USA": 1100,
+    "USA": 1290,
     "FRA": 380,
-    "DEU": 230,
-    "CAN": 200,
-    "BRA": 180,
-    "CHE": 130,
-    "CHN": 80,
-    "CZE": 30,
-    "RUS": 20,
-    "ESP": 15
+    "DEU": 300,
+    "CAN": 205,
+    "CHE": 150,
+    "BRA": 145,
+    "CHN": 120,
+    "ESP": 15,
+    "CZE": 15,
+    "RUS": 10
    }
   },
   {
@@ -3257,7 +3289,7 @@
    "question": "¿Dónde hay más tsunamis?",
    "kind": "zones",
    "unit": "densidad relativa de tsunamis registrados",
-   "source": "NOAA NCEI, Global Historical Tsunami Database",
+   "source": "NOAA NCEI, Global Historical Tsunami Database: 1.138 tsunamis confirmados entre 1900 y 2024 según el país de origen (Japón 179, EE. UU. 98, Indonesia 76, Rusia 72, Papúa Nueva Guinea 53…); intensidad = √(eventos / máximo)",
    "zones": [
     {
      "name": "Japón",
@@ -3269,31 +3301,22 @@
      "weight": 1
     },
     {
-     "name": "Indonesia",
-     "center": [
-      115,
-      -4
-     ],
-     "radiusKm": 900,
-     "weight": 0.85
-    },
-    {
-     "name": "Chile",
-     "center": [
-      -72,
-      -30
-     ],
-     "radiusKm": 700,
-     "weight": 0.65
-    },
-    {
      "name": "Aleutianas y Alaska",
      "center": [
       -160,
       56
      ],
      "radiusKm": 750,
-     "weight": 0.55
+     "weight": 0.7
+    },
+    {
+     "name": "Indonesia",
+     "center": [
+      115,
+      -4
+     ],
+     "radiusKm": 900,
+     "weight": 0.65
     },
     {
      "name": "Kamchatka y Kuriles",
@@ -3302,25 +3325,16 @@
       48
      ],
      "radiusKm": 600,
-     "weight": 0.55
+     "weight": 0.63
     },
     {
      "name": "Papúa Nueva Guinea y Salomón",
      "center": [
-      152,
-      -6
+      153,
+      -7
      ],
-     "radiusKm": 600,
-     "weight": 0.5
-    },
-    {
-     "name": "Perú",
-     "center": [
-      -77,
-      -12
-     ],
-     "radiusKm": 450,
-     "weight": 0.45
+     "radiusKm": 650,
+     "weight": 0.6
     },
     {
      "name": "Filipinas",
@@ -3329,7 +3343,61 @@
       11
      ],
      "radiusKm": 500,
+     "weight": 0.5
+    },
+    {
+     "name": "Chile",
+     "center": [
+      -72,
+      -30
+     ],
+     "radiusKm": 700,
+     "weight": 0.49
+    },
+    {
+     "name": "Grecia y el Egeo",
+     "center": [
+      24,
+      38
+     ],
+     "radiusKm": 400,
+     "weight": 0.47
+    },
+    {
+     "name": "México y Centroamérica",
+     "center": [
+      -100,
+      16
+     ],
+     "radiusKm": 700,
      "weight": 0.45
+    },
+    {
+     "name": "Vanuatu y Nueva Caledonia",
+     "center": [
+      167,
+      -18
+     ],
+     "radiusKm": 450,
+     "weight": 0.45
+    },
+    {
+     "name": "Nueva Zelanda",
+     "center": [
+      175,
+      -40
+     ],
+     "radiusKm": 450,
+     "weight": 0.44
+    },
+    {
+     "name": "Italia",
+     "center": [
+      14,
+      40
+     ],
+     "radiusKm": 350,
+     "weight": 0.37
     },
     {
      "name": "Hawái",
@@ -3341,40 +3409,31 @@
      "weight": 0.35
     },
     {
-     "name": "Mediterráneo oriental (Grecia e Italia)",
+     "name": "Noruega (fiordos)",
      "center": [
-      22,
-      38
+      7,
+      62
      ],
-     "radiusKm": 600,
-     "weight": 0.35
+     "radiusKm": 300,
+     "weight": 0.34
     },
     {
-     "name": "Tonga y Nueva Zelanda",
+     "name": "Taiwán",
      "center": [
-      -178,
-      -30
+      121,
+      23.5
      ],
-     "radiusKm": 800,
-     "weight": 0.35
-    },
-    {
-     "name": "México y Centroamérica",
-     "center": [
-      -95,
-      15
-     ],
-     "radiusKm": 700,
+     "radiusKm": 250,
      "weight": 0.3
     },
     {
-     "name": "Caribe",
+     "name": "Perú",
      "center": [
-      -68,
-      17
+      -77,
+      -12
      ],
-     "radiusKm": 500,
-     "weight": 0.2
+     "radiusKm": 450,
+     "weight": 0.29
     }
    ]
   },
@@ -3462,6 +3521,26 @@
      "weight": 0.12
     }
    ]
+  },
+  {
+   "id": "lagos",
+   "category": "naturaleza",
+   "question": "¿Qué países tienen más lagos?",
+   "kind": "countries",
+   "unit": "lagos de más de 0,1 km²",
+   "source": "HydroLAKES (Messager et al., Nature Communications 2016)",
+   "note": "Trampa: Finlandia es «el país de los mil lagos», pero Canadá tiene el 62 % de todos los lagos del mundo.",
+   "values": {
+    "CAN": 879800,
+    "RUS": 201200,
+    "USA": 102500,
+    "CHN": 23800,
+    "SWE": 22600,
+    "BRA": 20900,
+    "NOR": 20000,
+    "ARG": 13600,
+    "KAZ": 12400
+   }
   }
  ]
 }
