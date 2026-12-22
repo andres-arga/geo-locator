@@ -6,7 +6,7 @@ import {
   type CountryFeature, type HeatQuestion, type HeatScore, type HeatSpot,
 } from "../game/heat";
 import { recordScore, type BestScore } from "../game/records";
-import { addHeatLayers, clearHeat, showHeat } from "../map/heatOverlay";
+import { addHeatLayers, clearHeat, removeHeat, showHeat } from "../map/heatOverlay";
 import { esc, formatPoints } from "./format";
 
 type Phase = "placing" | "adjusting" | "result" | "finished";
@@ -53,7 +53,7 @@ export class HeatGameController {
     this.map.getCanvas().classList.remove("heat-cursor");
     this.marker?.remove();
     this.marker = null;
-    clearHeat(this.map);
+    removeHeat(this.map);
     this.panel.innerHTML = "";
   }
 

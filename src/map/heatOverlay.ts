@@ -61,6 +61,11 @@ export function showHeat(map: MlMap, spots: HeatSpot[], countries: Map<string, C
 
 export function clearHeat(map: MlMap) {
   (map.getSource("heat") as GeoJSONSource | undefined)?.setData(EMPTY);
+}
+
+/** Leaving the heat game: clear the heat and hide the borders. */
+export function removeHeat(map: MlMap) {
+  clearHeat(map);
   setBorders(map, false);
 }
 
