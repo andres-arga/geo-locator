@@ -601,67 +601,6 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 | 37 | China | 0,1 | 91 |
 | 38 | India | 0,1 | 91 |
 
-## 🍽️ ¿Dónde se produce más vodka?
-
-- Tipo: por país · millones de litros por año (estimación)
-- Fuente: Rosstat 2024 (Rusia), GUS 2023 (Polonia, convertido a 40 %), ventas de Absolut (Suecia); el resto, estimaciones
-
-| # | Zona | Valor | Puntos si el pin cae adentro |
-|---|---|---|---|
-| 1 | Rusia | 780 | 1000 |
-| 2 | Estados Unidos | 250 | 566 |
-| 3 | Polonia | 220 | 531 |
-| 4 | Ucrania | 120 | 392 |
-| 5 | Suecia | 100 | 358 |
-| 6 | Bielorrusia | 90 | 340 |
-| 7 | Kazajistán | 60 | 277 |
-| 8 | Reino Unido | 60 | 277 |
-| 9 | Alemania | 40 | 226 |
-| 10 | Finlandia | 30 | 196 |
-| 11 | Francia | 30 | 196 |
-| 12 | Letonia | 25 | 179 |
-| 13 | Lituania | 15 | 139 |
-| 14 | Países Bajos | 15 | 139 |
-| 15 | Canadá | 15 | 139 |
-| 16 | Mongolia | 10 | 113 |
-| 17 | Estonia | 10 | 113 |
-
-## 🍽️ ¿Dónde se toma más vodka por persona?
-
-- Tipo: por país · litros de vodka por persona por año (estimación) · por persona
-- Fuente: Euromonitor (tragos por mes, convertidos a litros: Rusia, Polonia, Ucrania, Bulgaria, Eslovaquia, Finlandia); el resto, estimaciones
-
-| # | Zona | Valor | Puntos si el pin cae adentro |
-|---|---|---|---|
-| 1 | Rusia | 6,2 | 1000 |
-| 2 | Bielorrusia | 5,5 | 942 |
-| 3 | Polonia | 4,9 | 889 |
-| 4 | Ucrania | 3,6 | 762 |
-| 5 | Kazajistán | 3 | 696 |
-| 6 | Letonia | 3 | 696 |
-| 7 | Lituania | 3 | 696 |
-| 8 | Estonia | 2,5 | 635 |
-| 9 | Mongolia | 2,5 | 635 |
-| 10 | Estados Unidos | 2 | 568 |
-| 11 | Bulgaria | 1,9 | 554 |
-| 12 | Moldavia | 1,5 | 492 |
-| 13 | Kirguistán | 1,5 | 492 |
-| 14 | Eslovaquia | 1,5 | 492 |
-| 15 | Canadá | 1,2 | 440 |
-| 16 | Finlandia | 1,15 | 431 |
-| 17 | Reino Unido | 1 | 402 |
-| 18 | República Checa | 1 | 402 |
-| 19 | Armenia | 1 | 402 |
-| 20 | Suecia | 0,8 | 359 |
-| 21 | Irlanda | 0,8 | 359 |
-| 22 | Noruega | 0,8 | 359 |
-| 23 | Georgia | 0,8 | 359 |
-| 24 | Alemania | 0,6 | 311 |
-| 25 | Australia | 0,6 | 311 |
-| 26 | Nueva Zelanda | 0,6 | 311 |
-| 27 | Francia | 0,5 | 284 |
-| 28 | Israel | 0,5 | 284 |
-
 ## 🍽️ ¿Dónde se toman más bebidas alcohólicas por persona?
 
 - Tipo: por país · litros de alcohol puro por persona mayor de 15 años · por persona
@@ -1044,59 +983,6 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 | 27 | India | 0,56 | 204 |
 | 28 | Turquía | 0,4 | 173 |
 
-## 🏅 ¿Dónde se juega más al críquet por habitante?
-
-- Tipo: por país · % de la población que lo practica (estimación) · por persona
-- Fuente: Cricket Australia (censo 2022-23), ECB (Inglaterra); India y Pakistán, cifras difundidas por sus federaciones; el resto, estimaciones
-
-| # | Zona | Valor | Puntos si el pin cae adentro |
-|---|---|---|---|
-| 1 | Pakistán | 12 | 1000 |
-| 2 | India | 8 | 816 |
-| 3 | Barbados | 6 | 707 |
-| 4 | Bangladés | 5 | 645 |
-| 5 | Sri Lanka | 5 | 645 |
-| 6 | Trinidad y Tobago | 4 | 577 |
-| 7 | Guyana | 4 | 577 |
-| 8 | Afganistán | 3 | 500 |
-| 9 | Jamaica | 3 | 500 |
-| 10 | Nueva Zelanda | 2,5 | 456 |
-| 11 | Australia | 2,4 | 447 |
-| 12 | Nepal | 2 | 408 |
-| 13 | Emiratos Árabes Unidos | 2 | 408 |
-| 14 | Reino Unido | 1,8 | 387 |
-| 15 | Sudáfrica | 1,5 | 354 |
-| 16 | Zimbabue | 1 | 289 |
-| 17 | Irlanda | 0,6 | 224 |
-| 18 | Canadá | 0,3 | 158 |
-| 19 | Estados Unidos | 0,06 | 71 |
-| 20 | Países Bajos | 0,05 | 65 |
-
-## 🏅 ¿Dónde se juega más al béisbol por habitante?
-
-- Tipo: por país · % de la población que lo practica (estimación) · por persona
-- Fuente: SFIA 2024 (EE. UU., 16,7 millones); el resto, estimaciones según la popularidad local y la cantidad de jugadores en las Grandes Ligas
-
-| # | Zona | Valor | Puntos si el pin cae adentro |
-|---|---|---|---|
-| 1 | República Dominicana | 8 | 1000 |
-| 2 | Curazao | 6 | 866 |
-| 3 | Cuba | 6 | 866 |
-| 4 | Estados Unidos | 5 | 791 |
-| 5 | Japón | 5 | 791 |
-| 6 | Venezuela | 5 | 791 |
-| 7 | Puerto Rico | 5 | 791 |
-| 8 | Panamá | 4 | 707 |
-| 9 | Nicaragua | 4 | 707 |
-| 10 | Taiwán | 2 | 500 |
-| 11 | Canadá | 1,5 | 433 |
-| 12 | Corea del Sur | 1 | 354 |
-| 13 | México | 1 | 354 |
-| 14 | Colombia | 0,5 | 250 |
-| 15 | Australia | 0,3 | 194 |
-| 16 | Países Bajos | 0,15 | 137 |
-| 17 | Italia | 0,06 | 87 |
-
 ## 🏅 ¿Dónde hay más centros de esquí?
 
 - Tipo: por país · cantidad de centros de esquí
@@ -1184,30 +1070,6 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 | 40 | India | 1,9 | 265 |
 | 41 | Pakistán | 1,9 | 265 |
 
-## 🏅 ¿Dónde se practica más surf por habitante?
-
-- Tipo: por país · % de la población que lo practica (estimación) · por persona
-- Fuente: Statista/Ausplay (Australia), ISA (Brasil), estimaciones de la industria (Japón, Francia, Portugal); el resto, estimaciones
-
-| # | Zona | Valor | Puntos si el pin cae adentro |
-|---|---|---|---|
-| 1 | Portugal | 3,9 | 1000 |
-| 2 | Nueva Zelanda | 3 | 877 |
-| 3 | Australia | 2,8 | 847 |
-| 4 | Costa Rica | 1,5 | 620 |
-| 5 | Brasil | 1,5 | 620 |
-| 6 | Estados Unidos | 1,1 | 531 |
-| 7 | Japón | 1 | 506 |
-| 8 | Perú | 1 | 506 |
-| 9 | Reino Unido | 0,8 | 453 |
-| 10 | Francia | 0,7 | 424 |
-| 11 | Sudáfrica | 0,5 | 358 |
-| 12 | España | 0,4 | 320 |
-| 13 | Chile | 0,3 | 277 |
-| 14 | México | 0,2 | 226 |
-| 15 | Indonesia | 0,1 | 160 |
-| 16 | Argentina | 0,05 | 113 |
-
 ## 🏅 ¿Dónde se juega más al rugby por habitante?
 
 - Tipo: por país · % de la población que lo practica · por persona
@@ -1257,57 +1119,6 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 | 40 | Brasil | 0,03 | 34 |
 | 41 | Rusia | 0,03 | 34 |
 | 42 | India | 0,02 | 28 |
-
-## 🏅 ¿Dónde se juega más al vóley por habitante?
-
-- Tipo: por país · % de la población que lo practica (estimación) · por persona
-- Fuente: Encuestas nacionales (Polonia 2012, Italia, Alemania 2014, Inglaterra 2015) recopiladas por volleycountry.com; el resto, estimaciones
-
-| # | Zona | Valor | Puntos si el pin cae adentro |
-|---|---|---|---|
-| 1 | Polonia | 13,8 | 1000 |
-| 2 | Italia | 6,7 | 697 |
-| 3 | Turquía | 6 | 659 |
-| 4 | Filipinas | 6 | 659 |
-| 5 | Brasil | 5 | 602 |
-| 6 | Serbia | 5 | 602 |
-| 7 | Cuba | 5 | 602 |
-| 8 | Alemania | 3,8 | 525 |
-| 9 | Japón | 3 | 466 |
-| 10 | Irán | 3 | 466 |
-| 11 | Estados Unidos | 2 | 381 |
-| 12 | Argentina | 2 | 381 |
-| 13 | China | 1,5 | 330 |
-| 14 | India | 1 | 269 |
-| 15 | Australia | 1 | 269 |
-| 16 | Reino Unido | 0,1 | 85 |
-
-## 🏅 ¿Dónde se juega más al básquet por habitante?
-
-- Tipo: por país · % de la población que lo practica (estimación) · por persona
-- Fuente: FIBA (más de 200 millones de jugadores en China, 2024); SFIA (EE. UU.); el resto, estimaciones
-
-| # | Zona | Valor | Puntos si el pin cae adentro |
-|---|---|---|---|
-| 1 | Filipinas | 30 | 1000 |
-| 2 | China | 14 | 683 |
-| 3 | Estados Unidos | 8,9 | 545 |
-| 4 | Lituania | 8 | 516 |
-| 5 | Serbia | 6 | 447 |
-| 6 | Grecia | 6 | 447 |
-| 7 | Canadá | 6 | 447 |
-| 8 | Australia | 5 | 408 |
-| 9 | España | 5 | 408 |
-| 10 | Japón | 5 | 408 |
-| 11 | Italia | 4 | 365 |
-| 12 | Francia | 4 | 365 |
-| 13 | Turquía | 4 | 365 |
-| 14 | Argentina | 4 | 365 |
-| 15 | Corea del Sur | 4 | 365 |
-| 16 | México | 3 | 316 |
-| 17 | Brasil | 2 | 258 |
-| 18 | Alemania | 2 | 258 |
-| 19 | India | 0,4 | 115 |
 
 ## 🏅 ¿Dónde se juega más al golf por habitante?
 
@@ -1643,22 +1454,6 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 | 5 | Indonesia | 2 | 180 |
 | 6 | Corea del Sur | 1 | 127 |
 | 7 | Bangladés | 1 | 127 |
-
-## 🏭 ¿Dónde se fabrican más relojes de lujo?
-
-- Tipo: por país · % del valor mundial de relojes de alta gama (estimación)
-- Fuente: Federación de la Industria Relojera Suiza (FH), exportaciones 2024 (CHF 26.000 millones); resto de los países, estimación
-
-| # | Zona | Valor | Puntos si el pin cae adentro |
-|---|---|---|---|
-| 1 | Suiza | 88 | 1000 |
-| 2 | Japón | 4 | 213 |
-| 3 | Alemania | 3 | 185 |
-| 4 | Francia | 2 | 151 |
-| 5 | China | 1 | 107 |
-| 6 | Italia | 1 | 107 |
-| 7 | Reino Unido | 0,5 | 75 |
-| 8 | Austria | 0,3 | 58 |
 
 ## 🏭 ¿Dónde se fabrican más aviones?
 
@@ -2102,19 +1897,6 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 | 10 | Italia | 1.078 | 631 |
 | 11 | Estados Unidos | 1.043 | 620 |
 | 12 | China | 335 | 352 |
-
-## 🎭 ¿Dónde hay más gente con perro?
-
-- Tipo: por país · % de la población que vive con un perro (2016) · por persona
-- Fuente: GfK, encuesta mundial de mascotas 2016 (22 países, población online); solo se publicaron los países destacados
-
-| # | Zona | Valor | Puntos si el pin cae adentro |
-|---|---|---|---|
-| 1 | Argentina | 66 | 1000 |
-| 2 | México | 64 | 985 |
-| 3 | Brasil | 58 | 937 |
-| 4 | Estados Unidos | 50 | 870 |
-| 5 | Hong Kong | 14 | 461 |
 
 ## 🎭 ¿Dónde se trabajan más horas por año?
 

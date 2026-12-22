@@ -1454,72 +1454,6 @@
    }
   },
   {
-   "id": "vodka",
-   "category": "comida",
-   "question": "¿Dónde se produce más vodka?",
-   "kind": "countries",
-   "unit": "millones de litros por año (estimación)",
-   "source": "Rosstat 2024 (Rusia), GUS 2023 (Polonia, convertido a 40 %), ventas de Absolut (Suecia); el resto, estimaciones",
-   "values": {
-    "RUS": 780,
-    "POL": 220,
-    "USA": 250,
-    "UKR": 120,
-    "SWE": 100,
-    "BLR": 90,
-    "KAZ": 60,
-    "GBR": 60,
-    "DEU": 40,
-    "FIN": 30,
-    "FRA": 30,
-    "LVA": 25,
-    "LTU": 15,
-    "NLD": 15,
-    "CAN": 15,
-    "MNG": 10,
-    "EST": 10
-   }
-  },
-  {
-   "id": "vodka-consumo",
-   "category": "comida",
-   "question": "¿Dónde se toma más vodka por persona?",
-   "kind": "countries",
-   "unit": "litros de vodka por persona por año (estimación)",
-   "perCapita": true,
-   "source": "Euromonitor (tragos por mes, convertidos a litros: Rusia, Polonia, Ucrania, Bulgaria, Eslovaquia, Finlandia); el resto, estimaciones",
-   "values": {
-    "RUS": 6.2,
-    "BLR": 5.5,
-    "UKR": 3.6,
-    "POL": 4.9,
-    "KAZ": 3,
-    "LVA": 3,
-    "LTU": 3,
-    "EST": 2.5,
-    "MNG": 2.5,
-    "USA": 2,
-    "MDA": 1.5,
-    "FIN": 1.15,
-    "KGZ": 1.5,
-    "CAN": 1.2,
-    "GBR": 1,
-    "CZE": 1,
-    "SVK": 1.5,
-    "ARM": 1,
-    "SWE": 0.8,
-    "IRL": 0.8,
-    "NOR": 0.8,
-    "GEO": 0.8,
-    "BGR": 1.9,
-    "DEU": 0.6,
-    "AUS": 0.6,
-    "NZL": 0.6,
-    "FRA": 0.5,
-    "ISR": 0.5
-   }
-  },
-  {
    "id": "alcohol",
    "category": "comida",
    "question": "¿Dónde se toman más bebidas alcohólicas por persona?",
@@ -1936,65 +1870,6 @@
    }
   },
   {
-   "id": "criquet",
-   "category": "deportes",
-   "question": "¿Dónde se juega más al críquet por habitante?",
-   "kind": "countries",
-   "unit": "% de la población que lo practica (estimación)",
-   "perCapita": true,
-   "source": "Cricket Australia (censo 2022-23), ECB (Inglaterra); India y Pakistán, cifras difundidas por sus federaciones; el resto, estimaciones",
-   "values": {
-    "PAK": 12,
-    "IND": 8,
-    "BRB": 6,
-    "BGD": 5,
-    "LKA": 5,
-    "TTO": 4,
-    "GUY": 4,
-    "AFG": 3,
-    "JAM": 3,
-    "NZL": 2.5,
-    "AUS": 2.4,
-    "NPL": 2,
-    "ARE": 2,
-    "GBR": 1.8,
-    "ZAF": 1.5,
-    "ZWE": 1,
-    "IRL": 0.6,
-    "CAN": 0.3,
-    "USA": 0.06,
-    "NLD": 0.05
-   }
-  },
-  {
-   "id": "beisbol",
-   "category": "deportes",
-   "question": "¿Dónde se juega más al béisbol por habitante?",
-   "kind": "countries",
-   "unit": "% de la población que lo practica (estimación)",
-   "perCapita": true,
-   "source": "SFIA 2024 (EE. UU., 16,7 millones); el resto, estimaciones según la popularidad local y la cantidad de jugadores en las Grandes Ligas",
-   "values": {
-    "DOM": 8,
-    "CUW": 6,
-    "CUB": 6,
-    "USA": 5,
-    "JPN": 5,
-    "VEN": 5,
-    "PRI": 5,
-    "PAN": 4,
-    "NIC": 4,
-    "TWN": 2,
-    "CAN": 1.5,
-    "KOR": 1,
-    "MEX": 1,
-    "COL": 0.5,
-    "AUS": 0.3,
-    "NLD": 0.15,
-    "ITA": 0.06
-   }
-  },
-  {
    "id": "esqui",
    "category": "deportes",
    "question": "¿Dónde hay más centros de esquí?",
@@ -2088,33 +1963,6 @@
    }
   },
   {
-   "id": "surf",
-   "category": "deportes",
-   "question": "¿Dónde se practica más surf por habitante?",
-   "kind": "countries",
-   "unit": "% de la población que lo practica (estimación)",
-   "perCapita": true,
-   "source": "Statista/Ausplay (Australia), ISA (Brasil), estimaciones de la industria (Japón, Francia, Portugal); el resto, estimaciones",
-   "values": {
-    "PRT": 3.9,
-    "NZL": 3,
-    "AUS": 2.8,
-    "CRI": 1.5,
-    "BRA": 1.5,
-    "USA": 1.1,
-    "JPN": 1.0,
-    "PER": 1.0,
-    "GBR": 0.8,
-    "FRA": 0.7,
-    "ZAF": 0.5,
-    "ESP": 0.4,
-    "CHL": 0.3,
-    "MEX": 0.2,
-    "IDN": 0.1,
-    "ARG": 0.05
-   }
-  },
-  {
    "id": "rugby",
    "category": "deportes",
    "question": "¿Dónde se juega más al rugby por habitante?",
@@ -2166,64 +2014,6 @@
     "BRA": 0.03,
     "RUS": 0.03,
     "IND": 0.02
-   }
-  },
-  {
-   "id": "voley",
-   "category": "deportes",
-   "question": "¿Dónde se juega más al vóley por habitante?",
-   "kind": "countries",
-   "unit": "% de la población que lo practica (estimación)",
-   "perCapita": true,
-   "source": "Encuestas nacionales (Polonia 2012, Italia, Alemania 2014, Inglaterra 2015) recopiladas por volleycountry.com; el resto, estimaciones",
-   "values": {
-    "POL": 13.8,
-    "ITA": 6.7,
-    "TUR": 6,
-    "PHL": 6,
-    "BRA": 5,
-    "SRB": 5,
-    "CUB": 5,
-    "DEU": 3.8,
-    "JPN": 3,
-    "IRN": 3,
-    "USA": 2,
-    "ARG": 2,
-    "CHN": 1.5,
-    "IND": 1,
-    "AUS": 1,
-    "GBR": 0.1
-   }
-  },
-  {
-   "id": "basquet",
-   "category": "deportes",
-   "question": "¿Dónde se juega más al básquet por habitante?",
-   "kind": "countries",
-   "unit": "% de la población que lo practica (estimación)",
-   "perCapita": true,
-   "source": "FIBA (más de 200 millones de jugadores en China, 2024); SFIA (EE. UU.); el resto, estimaciones",
-   "note": "Trampa: la NBA está en EE. UU., pero Filipinas es el país más fanático del básquet (casi un tercio de la población juega) y China tiene más jugadores en proporción que EE. UU.",
-   "values": {
-    "PHL": 30,
-    "CHN": 14,
-    "USA": 8.9,
-    "LTU": 8,
-    "SRB": 6,
-    "GRC": 6,
-    "CAN": 6,
-    "AUS": 5,
-    "ESP": 5,
-    "JPN": 5,
-    "ITA": 4,
-    "FRA": 4,
-    "TUR": 4,
-    "ARG": 4,
-    "KOR": 4,
-    "MEX": 3,
-    "BRA": 2,
-    "DEU": 2,
-    "IND": 0.4
    }
   },
   {
@@ -2658,24 +2448,6 @@
     "IDN": 2,
     "KOR": 1,
     "BGD": 1
-   }
-  },
-  {
-   "id": "relojes",
-   "category": "industria",
-   "question": "¿Dónde se fabrican más relojes de lujo?",
-   "kind": "countries",
-   "unit": "% del valor mundial de relojes de alta gama (estimación)",
-   "source": "Federación de la Industria Relojera Suiza (FH), exportaciones 2024 (CHF 26.000 millones); resto de los países, estimación",
-   "values": {
-    "CHE": 88,
-    "JPN": 4,
-    "DEU": 3,
-    "CHN": 1,
-    "FRA": 2,
-    "ITA": 1,
-    "GBR": 0.5,
-    "AUT": 0.3
    }
   },
   {
@@ -3766,23 +3538,6 @@
     "ITA": 1078,
     "USA": 1043,
     "CHN": 335
-   }
-  },
-  {
-   "id": "perros",
-   "category": "sociedad",
-   "question": "¿Dónde hay más gente con perro?",
-   "kind": "countries",
-   "unit": "% de la población que vive con un perro (2016)",
-   "perCapita": true,
-   "source": "GfK, encuesta mundial de mascotas 2016 (22 países, población online); solo se publicaron los países destacados",
-   "note": "Argentina tiene el porcentaje más alto de personas con perro de los 22 países de la encuesta, seguida de México y Brasil.",
-   "values": {
-    "ARG": 66,
-    "MEX": 64,
-    "BRA": 58,
-    "USA": 50,
-    "HKG": 14
    }
   },
   {
