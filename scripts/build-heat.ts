@@ -45,14 +45,14 @@ const report = [
   "# Mapas de calor: preguntas y datos",
   "",
   "Generado por `scripts/build-heat.ts` a partir de `scripts/sources/heat.questions.json`.",
-  "Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país, intensidad = √(valor / máximo).",
+  "Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país, intensidad = √(valor / máximo), o √((valor − piso) / (máximo − piso)) si la pregunta tiene piso.",
   "",
   ...src.questions.flatMap((q) => {
     const spots = heatSpots(q, index);
     return [
       `## ${HEAT_CATEGORIES[q.category].emoji} ${q.question}`,
       "",
-      `- Tipo: ${q.kind === "countries" ? "por país" : "por zonas"} · ${q.unit}${q.perCapita ? " · por persona" : ""}`,
+      `- Tipo: ${q.kind === "countries" ? "por país" : "por zonas"} · ${q.unit}${q.perCapita ? " · por persona" : ""}${q.floor !== undefined ? ` · piso ${fmt(q.floor)}` : ""}`,
       `- Fuente: ${q.source}`,
       "",
       "| # | Zona | " + (q.kind === "countries" ? "Valor | " : "Radio | ") + "Puntos si el pin cae adentro |",

@@ -34,6 +34,8 @@ export interface HeatQuestion {
   /** What the values mean (shown in the answer). */
   unit: string;
   perCapita?: boolean;
+  /** kind "countries": value that maps to zero heat, for metrics that never get near 0 (e.g. hours worked). */
+  floor?: number;
   source: string;
   /** Optional fact shown with the answer (e.g. why a tricky question is tricky). */
   note?: string;
@@ -81,8 +83,10 @@ export function heatSpots(q: HeatQuestion, countries: Map<string, CountryFeature
   }
   const entries = Object.entries(q.values ?? {}).filter(([code, v]) => v > 0 && countries.has(code));
   const max = Math.max(...entries.map(([, v]) => v));
+  const floor = q.floor ?? 0;
   return entries
-    .map(([code, v]) => ({ name: countries.get(code)!.properties.name, intensity: Math.sqrt(v / max), value: v, code }))
+    .map(([code, v]) => ({ name: countries.get(code)!.properties.name, intensity: Math.sqrt(Math.max(0, v - floor) / (max - floor)), value: v, code }))
+    .filter((s) => s.intensity > 0)
     .sort((a, b) => b.intensity - a.intensity);
 }
 

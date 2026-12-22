@@ -105,7 +105,9 @@ Cada una tiene `category`, `question`, `unit`, `source` y, según `kind`:
 - `"zones"`: `zones` con círculos `{ name, center: [lon, lat], radiusKm, weight }` (weight
   de 0 a 1). Sirve para lo que no sigue fronteras (animales, rayos, volcanes).
 
-Opcional: `note`, un dato que se muestra con la respuesta (útil para las preguntas trampa).
+Opcional: `note`, un dato que se muestra con la respuesta (útil para las preguntas trampa), y
+`floor` (solo por país), el valor que equivale a calor cero, para datos que nunca se acercan a 0
+(por ejemplo, horas trabajadas por año).
 
 ```bash
 npx tsx scripts/build-heat.ts                              # valida y genera public/data/heat/ + scripts/reports/heat.md

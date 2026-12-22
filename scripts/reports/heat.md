@@ -1,7 +1,7 @@
 # Mapas de calor: preguntas y datos
 
 Generado por `scripts/build-heat.ts` a partir de `scripts/sources/heat.questions.json`.
-Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país, intensidad = √(valor / máximo).
+Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país, intensidad = √(valor / máximo), o √((valor − piso) / (máximo − piso)) si la pregunta tiene piso.
 
 ## 🐾 ¿Dónde viven más elefantes salvajes?
 
@@ -2115,3 +2115,399 @@ Puntaje: 1000 × intensidad de la zona × exp(−distancia / 500 km). Por país,
 | 3 | Brasil | 58 | 937 |
 | 4 | Estados Unidos | 50 | 870 |
 | 5 | Hong Kong | 14 | 461 |
+
+## 🎭 ¿Dónde se trabajan más horas por año?
+
+- Tipo: por país · horas trabajadas por año por trabajador (países de la OCDE y asociados) · por persona · piso 1.300
+- Fuente: OCDE, horas efectivamente trabajadas por trabajador (último dato: 2025 en casi todos; Rusia 2020, Colombia y Turquía 2015)
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | México | 2.205 | 1000 |
+| 2 | Colombia | 2.194 | 994 |
+| 3 | Costa Rica | 2.183 | 988 |
+| 4 | Croacia | 1.946 | 845 |
+| 5 | Chile | 1.912 | 822 |
+| 6 | Grecia | 1.874 | 796 |
+| 7 | Rusia | 1.874 | 796 |
+| 8 | Israel | 1.870 | 794 |
+| 9 | Chipre | 1.851 | 780 |
+| 10 | Malta | 1.844 | 775 |
+| 11 | Rumania | 1.836 | 770 |
+| 12 | Corea del Sur | 1.833 | 767 |
+| 13 | República Checa | 1.824 | 761 |
+| 14 | Turquía | 1.811 | 751 |
+| 15 | Estados Unidos | 1.800 | 743 |
+| 16 | Polonia | 1.776 | 725 |
+| 17 | Portugal | 1.764 | 716 |
+| 18 | Nueva Zelanda | 1.723 | 684 |
+| 19 | Italia | 1.716 | 678 |
+| 20 | Canadá | 1.687 | 654 |
+| 21 | Lituania | 1.673 | 642 |
+| 22 | Hungría | 1.671 | 640 |
+| 23 | Bulgaria | 1.641 | 614 |
+| 24 | Irlanda | 1.639 | 612 |
+| 25 | Australia | 1.633 | 607 |
+| 26 | España | 1.633 | 607 |
+| 27 | Eslovaquia | 1.619 | 594 |
+| 28 | Estonia | 1.610 | 585 |
+| 29 | Eslovenia | 1.599 | 575 |
+| 30 | Japón | 1.598 | 574 |
+| 31 | Letonia | 1.588 | 564 |
+| 32 | Bélgica | 1.586 | 562 |
+| 33 | Reino Unido | 1.533 | 507 |
+| 34 | Suiza | 1.512 | 484 |
+| 35 | Francia | 1.498 | 468 |
+| 36 | Finlandia | 1.492 | 461 |
+| 37 | Luxemburgo | 1.459 | 419 |
+| 38 | Austria | 1.442 | 396 |
+| 39 | Países Bajos | 1.436 | 388 |
+| 40 | Islandia | 1.421 | 366 |
+| 41 | Suecia | 1.421 | 366 |
+| 42 | Noruega | 1.386 | 308 |
+| 43 | Dinamarca | 1.369 | 276 |
+| 44 | Alemania | 1.332 | 188 |
+
+## 🎭 ¿Dónde trabaja más gente en la economía informal?
+
+- Tipo: por país · % del empleo total que es informal · por persona
+- Fuente: OIT, indicador ODS 8.3.1 (proporción de empleo informal), vía Our World in Data; último dato de cada país desde 2015
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Níger | 98,49 | 1000 |
+| 2 | Chad | 96,92 | 992 |
+| 3 | Benín | 96,35 | 989 |
+| 4 | R. D. del Congo | 96,3 | 989 |
+| 5 | Madagascar | 96,08 | 988 |
+| 6 | Mozambique | 95,51 | 985 |
+| 7 | Angola | 95,28 | 984 |
+| 8 | Guinea-Bisáu | 94,77 | 981 |
+| 9 | Uganda | 94,48 | 979 |
+| 10 | Malí | 94,42 | 979 |
+| 11 | Sudán | 94,22 | 978 |
+| 12 | Burkina Faso | 93,75 | 976 |
+| 13 | Nigeria | 93,14 | 972 |
+| 14 | Sierra Leona | 93,11 | 972 |
+| 15 | Malaui | 92,65 | 970 |
+| 16 | Togo | 92,34 | 968 |
+| 17 | Costa de Marfil | 92,12 | 967 |
+| 18 | Tanzania | 90,78 | 960 |
+| 19 | Laos | 90,49 | 959 |
+| 20 | Camboya | 89,39 | 953 |
+| 21 | Liberia | 89,35 | 952 |
+| 22 | Mauritania | 89,31 | 952 |
+| 23 | Senegal | 89,21 | 952 |
+| 24 | Lesoto | 89,13 | 951 |
+| 25 | Comoras | 88,81 | 950 |
+| 26 | Pakistán | 88,69 | 949 |
+| 27 | India | 88,13 | 946 |
+| 28 | Kenia | 86,49 | 937 |
+| 29 | Afganistán | 86,13 | 935 |
+| 30 | Zimbabue | 85 | 929 |
+| 31 | Ruanda | 84,27 | 925 |
+| 32 | Bangladés | 84,04 | 924 |
+| 33 | Bolivia | 83,88 | 923 |
+| 34 | Gambia | 83,88 | 923 |
+| 35 | Zambia | 82,73 | 917 |
+| 36 | Honduras | 82,61 | 916 |
+| 37 | Somalia | 81,93 | 912 |
+| 38 | Nepal | 81,52 | 910 |
+| 39 | Indonesia | 80,98 | 907 |
+| 40 | Birmania | 80,71 | 905 |
+| 41 | Timor Oriental | 80,57 | 904 |
+| 42 | Ghana | 78,05 | 890 |
+| 43 | Etiopía | 77,65 | 888 |
+| 44 | Armenia | 76,14 | 879 |
+| 45 | Guatemala | 75,93 | 878 |
+| 46 | Botsuana | 75,58 | 876 |
+| 47 | Vanuatu | 72,36 | 857 |
+| 48 | Perú | 70,46 | 846 |
+| 49 | Egipto | 68,61 | 835 |
+| 50 | Ecuador | 68,45 | 834 |
+| 51 | Irak | 67,64 | 829 |
+| 52 | Sri Lanka | 67,57 | 828 |
+| 53 | Vietnam | 67,03 | 825 |
+| 54 | Paraguay | 64,46 | 809 |
+| 55 | El Salvador | 63,95 | 806 |
+| 56 | Tayikistán | 63,63 | 804 |
+| 57 | Tailandia | 63,17 | 801 |
+| 58 | Barbados | 61,78 | 792 |
+| 59 | Kiribati | 61,52 | 790 |
+| 60 | Cabo Verde | 60,59 | 784 |
+| 61 | Tonga | 59,21 | 775 |
+| 62 | Panamá | 58,69 | 772 |
+| 63 | Venezuela | 58,31 | 769 |
+| 64 | Kirguistán | 57,55 | 764 |
+| 65 | México | 56,41 | 757 |
+| 66 | Colombia | 56,01 | 754 |
+| 67 | Namibia | 55,64 | 752 |
+| 68 | Líbano | 55,45 | 750 |
+| 69 | Jordania | 55,12 | 748 |
+| 70 | República Dominicana | 54,7 | 745 |
+| 71 | Jamaica | 54,64 | 745 |
+| 72 | Suazilandia | 53,3 | 736 |
+| 73 | Moldavia | 52,22 | 728 |
+| 74 | Argentina | 51,58 | 724 |
+| 75 | Samoa | 51,51 | 723 |
+| 76 | Georgia | 51,46 | 723 |
+| 77 | Guyana | 50,97 | 719 |
+| 78 | Surinam | 50,94 | 719 |
+| 79 | Palestina | 48,8 | 704 |
+| 80 | Granada | 48,05 | 698 |
+| 81 | Nauru | 47,94 | 698 |
+| 82 | Yibuti | 47,62 | 695 |
+| 83 | Maldivas | 47,33 | 693 |
+| 84 | Fiyi | 45,7 | 681 |
+| 85 | Islas Cook | 40,18 | 639 |
+| 86 | Túnez | 36,9 | 612 |
+| 87 | Costa Rica | 36,11 | 606 |
+| 88 | Wallis y Futuna | 35,99 | 604 |
+| 89 | Brasil | 35,61 | 601 |
+| 90 | Sudáfrica | 34,81 | 595 |
+| 91 | Islas Marshall | 32,58 | 575 |
+| 92 | Corea del Sur | 29,12 | 544 |
+| 93 | Uruguay | 28,54 | 538 |
+| 94 | Santa Lucía | 28,26 | 536 |
+| 95 | Turquía | 27,71 | 530 |
+| 96 | Mongolia | 27,15 | 525 |
+| 97 | Chile | 26,37 | 517 |
+| 98 | Mauricio | 23,45 | 488 |
+| 99 | Brunéi | 21,39 | 466 |
+| 100 | Tuvalu | 20,09 | 452 |
+| 101 | Rusia | 19,33 | 443 |
+| 102 | Bahamas | 18,25 | 430 |
+| 103 | Serbia | 17,81 | 425 |
+| 104 | Bosnia y Herzegovina | 16,57 | 410 |
+| 105 | Seychelles | 14,22 | 380 |
+| 106 | Antigua y Barbuda | 12,76 | 360 |
+| 107 | Macedonia del Norte | 11,09 | 336 |
+| 108 | Polonia | 8,62 | 296 |
+| 109 | Palaos | 7,27 | 272 |
+| 110 | Reino Unido | 6,51 | 257 |
+| 111 | Portugal | 4,73 | 219 |
+| 112 | Eslovaquia | 4,37 | 211 |
+| 113 | Grecia | 3,58 | 191 |
+| 114 | Italia | 3,42 | 186 |
+| 115 | Lituania | 3,2 | 180 |
+| 116 | Francia | 3,15 | 179 |
+| 117 | Suecia | 2,83 | 170 |
+| 118 | Dinamarca | 2,82 | 169 |
+| 119 | Países Bajos | 2,63 | 163 |
+| 120 | Alemania | 2,49 | 159 |
+| 121 | Estonia | 2,4 | 156 |
+| 122 | República Checa | 2,26 | 151 |
+| 123 | Rumania | 2,21 | 150 |
+| 124 | España | 2,2 | 149 |
+| 125 | Finlandia | 2,19 | 149 |
+| 126 | Letonia | 2,17 | 148 |
+| 127 | Islandia | 1,97 | 141 |
+| 128 | Luxemburgo | 1,93 | 140 |
+| 129 | Irlanda | 1,9 | 139 |
+| 130 | Chipre | 1,68 | 131 |
+| 131 | Suiza | 1,48 | 123 |
+| 132 | Noruega | 1,43 | 120 |
+| 133 | Bélgica | 1,37 | 118 |
+| 134 | Austria | 1,32 | 116 |
+| 135 | Hungría | 1,31 | 115 |
+| 136 | Bulgaria | 1,2 | 110 |
+| 137 | Croacia | 1,17 | 109 |
+| 138 | Eslovenia | 0,7 | 84 |
+| 139 | Malta | 0,63 | 80 |
+
+## 🎭 ¿Dónde hay más médicos por habitante?
+
+- Tipo: por país · médicos cada 1.000 habitantes · por persona
+- Fuente: OMS / Banco Mundial (indicador SH.MED.PHYS.ZS), vía Our World in Data; último dato de cada país desde 2015
+
+| # | Zona | Valor | Puntos si el pin cae adentro |
+|---|---|---|---|
+| 1 | Cuba | 9,54 | 1000 |
+| 2 | Mónaco | 8,61 | 950 |
+| 3 | Seychelles | 6,6 | 832 |
+| 4 | Grecia | 6,58 | 830 |
+| 5 | Portugal | 5,85 | 783 |
+| 6 | Georgia | 5,64 | 769 |
+| 7 | Austria | 5,51 | 760 |
+| 8 | Argentina | 5,11 | 732 |
+| 9 | Rusia | 5,11 | 732 |
+| 10 | Andorra | 5,07 | 729 |
+| 11 | Noruega | 4,97 | 722 |
+| 12 | Bielorrusia | 4,72 | 703 |
+| 13 | Uruguay | 4,67 | 700 |
+| 14 | San Marino | 4,63 | 697 |
+| 15 | Alemania | 4,53 | 689 |
+| 16 | Malta | 4,51 | 688 |
+| 17 | Dinamarca | 4,5 | 687 |
+| 18 | Suiza | 4,48 | 685 |
+| 19 | Lituania | 4,47 | 685 |
+| 20 | Suecia | 4,41 | 680 |
+| 21 | Islandia | 4,37 | 677 |
+| 22 | República Checa | 4,35 | 675 |
+| 23 | Bulgaria | 4,33 | 674 |
+| 24 | España | 4,29 | 671 |
+| 25 | Santa Lucía | 4,23 | 666 |
+| 26 | Italia | 4,19 | 663 |
+| 27 | Trinidad y Tobago | 4,16 | 660 |
+| 28 | Mongolia | 4,13 | 658 |
+| 29 | Australia | 4,09 | 655 |
+| 30 | Polonia | 4,03 | 650 |
+| 31 | Moldavia | 4,02 | 649 |
+| 32 | Croacia | 3,91 | 640 |
+| 33 | Paraguay | 3,89 | 639 |
+| 34 | Irlanda | 3,88 | 638 |
+| 35 | Países Bajos | 3,88 | 638 |
+| 36 | Israel | 3,8 | 631 |
+| 37 | Kazajistán | 3,75 | 627 |
+| 38 | Eslovaquia | 3,7 | 623 |
+| 39 | Estados Unidos | 3,68 | 621 |
+| 40 | Corea del Norte | 3,63 | 617 |
+| 41 | Rumania | 3,62 | 616 |
+| 42 | Finlandia | 3,61 | 615 |
+| 43 | Nueva Zelanda | 3,61 | 615 |
+| 44 | Bélgica | 3,57 | 612 |
+| 45 | Chipre | 3,56 | 611 |
+| 46 | Ucrania | 3,53 | 608 |
+| 47 | Estonia | 3,47 | 603 |
+| 48 | Hungría | 3,46 | 602 |
+| 49 | Arabia Saudita | 3,41 | 598 |
+| 50 | Letonia | 3,4 | 597 |
+| 51 | Eslovenia | 3,37 | 594 |
+| 52 | Armenia | 3,36 | 593 |
+| 53 | Chile | 3,33 | 591 |
+| 54 | Reino Unido | 3,3 | 588 |
+| 55 | Francia | 3,28 | 586 |
+| 56 | Azerbaiyán | 3,19 | 578 |
+| 57 | China | 3,11 | 571 |
+| 58 | Serbia | 3,1 | 570 |
+| 59 | San Cristóbal y Nieves | 3,08 | 568 |
+| 60 | Catar | 3,02 | 563 |
+| 61 | Emiratos Árabes Unidos | 2,99 | 560 |
+| 62 | Luxemburgo | 2,98 | 559 |
+| 63 | Barbados | 2,96 | 557 |
+| 64 | Macedonia del Norte | 2,94 | 555 |
+| 65 | Antigua y Barbuda | 2,92 | 553 |
+| 66 | Jordania | 2,85 | 547 |
+| 67 | Singapur | 2,83 | 545 |
+| 68 | Canadá | 2,82 | 544 |
+| 69 | Uzbekistán | 2,81 | 543 |
+| 70 | Montenegro | 2,78 | 540 |
+| 71 | Costa Rica | 2,69 | 531 |
+| 72 | Líbano | 2,68 | 530 |
+| 73 | Japón | 2,65 | 527 |
+| 74 | Corea del Sur | 2,61 | 523 |
+| 75 | México | 2,59 | 521 |
+| 76 | Bosnia y Herzegovina | 2,58 | 520 |
+| 77 | Colombia | 2,54 | 516 |
+| 78 | República Dominicana | 2,43 | 505 |
+| 79 | Brasil | 2,36 | 497 |
+| 80 | Malasia | 2,34 | 495 |
+| 81 | Ecuador | 2,31 | 492 |
+| 82 | Kuwait | 2,27 | 488 |
+| 83 | Turquía | 2,24 | 485 |
+| 84 | Maldivas | 2,23 | 483 |
+| 85 | Palestina | 2,17 | 477 |
+| 86 | Libia | 2,04 | 462 |
+| 87 | Omán | 1,99 | 457 |
+| 88 | Turkmenistán | 1,93 | 450 |
+| 89 | Bahamas | 1,9 | 446 |
+| 90 | Brunéi | 1,89 | 445 |
+| 91 | Albania | 1,88 | 444 |
+| 92 | Tayikistán | 1,87 | 443 |
+| 93 | Irán | 1,81 | 436 |
+| 94 | Palaos | 1,81 | 436 |
+| 95 | Perú | 1,69 | 421 |
+| 96 | Argelia | 1,66 | 417 |
+| 97 | Venezuela | 1,66 | 417 |
+| 98 | El Salvador | 1,62 | 412 |
+| 99 | Panamá | 1,62 | 412 |
+| 100 | Kirguistán | 1,57 | 406 |
+| 101 | Siria | 1,52 | 399 |
+| 102 | Mauricio | 1,44 | 389 |
+| 103 | Guyana | 1,39 | 382 |
+| 104 | Granada | 1,38 | 380 |
+| 105 | Surinam | 1,35 | 376 |
+| 106 | Tuvalu | 1,35 | 376 |
+| 107 | Túnez | 1,31 | 371 |
+| 108 | Bolivia | 1,28 | 366 |
+| 109 | Guatemala | 1,28 | 366 |
+| 110 | Nauru | 1,27 | 365 |
+| 111 | Dominica | 1,16 | 349 |
+| 112 | Pakistán | 1,16 | 349 |
+| 113 | Sri Lanka | 1,14 | 346 |
+| 114 | Vietnam | 1,11 | 341 |
+| 115 | Belice | 1,09 | 338 |
+| 116 | Irak | 1,02 | 327 |
+| 117 | Nepal | 1,01 | 325 |
+| 118 | Tonga | 1,01 | 325 |
+| 119 | Estados Federados de Micronesia | 0,97 | 319 |
+| 120 | Fiyi | 0,81 | 291 |
+| 121 | Filipinas | 0,79 | 288 |
+| 122 | Sudáfrica | 0,79 | 288 |
+| 123 | Birmania | 0,76 | 282 |
+| 124 | Timor Oriental | 0,75 | 280 |
+| 125 | Baréin | 0,74 | 279 |
+| 126 | Marruecos | 0,74 | 279 |
+| 127 | Cabo Verde | 0,73 | 277 |
+| 128 | Bangladés | 0,72 | 275 |
+| 129 | India | 0,72 | 275 |
+| 130 | Nicaragua | 0,68 | 267 |
+| 131 | Egipto | 0,67 | 265 |
+| 132 | Suazilandia | 0,56 | 242 |
+| 133 | Samoa | 0,56 | 242 |
+| 134 | Bután | 0,55 | 240 |
+| 135 | Namibia | 0,55 | 240 |
+| 136 | Tailandia | 0,54 | 238 |
+| 137 | Gabón | 0,52 | 233 |
+| 138 | Indonesia | 0,52 | 233 |
+| 139 | Honduras | 0,49 | 227 |
+| 140 | Jamaica | 0,46 | 220 |
+| 141 | Santo Tomé y Príncipe | 0,46 | 220 |
+| 142 | Comoras | 0,42 | 210 |
+| 143 | Botsuana | 0,38 | 200 |
+| 144 | Nigeria | 0,38 | 200 |
+| 145 | Laos | 0,33 | 186 |
+| 146 | Afganistán | 0,32 | 183 |
+| 147 | Zambia | 0,32 | 183 |
+| 148 | Haití | 0,29 | 174 |
+| 149 | Kenia | 0,29 | 174 |
+| 150 | Ghana | 0,27 | 168 |
+| 151 | Mauritania | 0,26 | 165 |
+| 152 | Guinea-Bisáu | 0,25 | 162 |
+| 153 | Sudán | 0,25 | 162 |
+| 154 | Angola | 0,24 | 159 |
+| 155 | Islas Salomón | 0,24 | 159 |
+| 156 | Lesoto | 0,23 | 155 |
+| 157 | Benín | 0,22 | 152 |
+| 158 | Camboya | 0,21 | 148 |
+| 159 | R. D. del Congo | 0,21 | 148 |
+| 160 | Yibuti | 0,21 | 148 |
+| 161 | Guinea | 0,21 | 148 |
+| 162 | Malí | 0,19 | 141 |
+| 163 | Uganda | 0,19 | 141 |
+| 164 | Liberia | 0,18 | 137 |
+| 165 | República del Congo | 0,17 | 133 |
+| 166 | Costa de Marfil | 0,17 | 133 |
+| 167 | Madagascar | 0,17 | 133 |
+| 168 | Mozambique | 0,17 | 133 |
+| 169 | Vanuatu | 0,16 | 130 |
+| 170 | Burkina Faso | 0,15 | 125 |
+| 171 | Guinea Ecuatorial | 0,15 | 125 |
+| 172 | Camerún | 0,14 | 121 |
+| 173 | Etiopía | 0,14 | 121 |
+| 174 | Zimbabue | 0,14 | 121 |
+| 175 | Sierra Leona | 0,13 | 117 |
+| 176 | Tanzania | 0,13 | 117 |
+| 177 | Senegal | 0,11 | 107 |
+| 178 | Yemen | 0,1 | 102 |
+| 179 | Chad | 0,09 | 97 |
+| 180 | Eritrea | 0,09 | 97 |
+| 181 | Gambia | 0,09 | 97 |
+| 182 | Ruanda | 0,09 | 97 |
+| 183 | Burundi | 0,08 | 92 |
+| 184 | Togo | 0,08 | 92 |
+| 185 | República Centroafricana | 0,07 | 86 |
+| 186 | Papúa Nueva Guinea | 0,06 | 79 |
+| 187 | Malaui | 0,05 | 72 |
+| 188 | Níger | 0,04 | 65 |
+| 189 | Sudán del Sur | 0,04 | 65 |

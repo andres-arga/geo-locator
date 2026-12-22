@@ -54,6 +54,17 @@ describe("scoreHeat", () => {
     expect(out.points).toBeGreaterThan(640);
     expect(out.points).toBeLessThan(690);
   });
+
+  it("measures heat above the floor when a question has one", () => {
+    const horas: HeatQuestion = {
+      id: "t", category: "sociedad", question: "?", kind: "countries", unit: "", source: "", floor: 1200,
+      values: { MEX: 2200, DEU: 1325, ARG: 1100 },
+    };
+    const spots = heatSpots(horas, countries);
+    expect(spots.map((s) => s.code)).toEqual(["MEX", "DEU"]); // below the floor → no heat
+    expect(spots[0].intensity).toBe(1);
+    expect(spots[1].intensity).toBeCloseTo(Math.sqrt(125 / 1000), 5);
+  });
 });
 
 describe("heat game helpers", () => {
