@@ -12,8 +12,17 @@ const HEAT_COLOR = ["interpolate", ["linear"], ["get", "i"], 0, "#fde68a", 0.45,
  * Heat-map layers (countries filled by intensity, zones as soft concentric discs).
  * Added once per map; the data is swapped per question.
  */
-export function addHeatLayers(map: MlMap) {
+export function addHeatLayers(map: MlMap, countries: Map<string, CountryFeature>) {
+  setBorders(map, true);
   if (map.getSource("heat")) return;
+  // Country borders as a placing aid (only while the heat game runs: the world places mode hides them on purpose).
+  map.addSource("heat-borders", { type: "geojson", data: { type: "FeatureCollection", features: [...countries.values()] } });
+  map.addLayer({
+    id: "heat-borders",
+    type: "line",
+    source: "heat-borders",
+    paint: { "line-color": "#8a7f6a", "line-opacity": 0.7, "line-width": ["interpolate", ["linear"], ["zoom"], 1, 0.5, 5, 1.2] as never },
+  });
   map.addSource("heat", { type: "geojson", data: EMPTY });
   map.addLayer({
     id: "heat-fill",
@@ -52,4 +61,9 @@ export function showHeat(map: MlMap, spots: HeatSpot[], countries: Map<string, C
 
 export function clearHeat(map: MlMap) {
   (map.getSource("heat") as GeoJSONSource | undefined)?.setData(EMPTY);
+  setBorders(map, false);
+}
+
+function setBorders(map: MlMap, visible: boolean) {
+  if (map.getLayer("heat-borders")) map.setLayoutProperty("heat-borders", "visibility", visible ? "visible" : "none");
 }

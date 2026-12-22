@@ -42,7 +42,7 @@ export class HeatGameController {
   ) {
     const picked = shuffle(questions, random).slice(0, Math.min(rounds, questions.length));
     this.rounds = picked.map((q) => ({ question: q, spots: heatSpots(q, countries), pin: null, score: null }));
-    addHeatLayers(map);
+    addHeatLayers(map, countries);
     map.on("click", this.onMapClick);
     this.map.getCanvas().classList.add("heat-cursor");
     this.render();
@@ -187,7 +187,7 @@ export class HeatGameController {
     if (this.phase === "placing") {
       return `${card}
         <p class="hint">Tocá el mapa donde creas que hay más concentración. Podés hacer zoom y mover el mapa.</p>
-        <button class="btn link" data-action="pin-center">Poner el pin en el centro del mapa</button>`;
+        <button class="btn link" data-action="pin-center">Ubicá el pin en el mapa</button>`;
     }
     if (this.phase === "adjusting") {
       return `${card}
